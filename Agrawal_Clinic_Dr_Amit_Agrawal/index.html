@@ -1,815 +1,1087 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agrawal Clinic — Dr. Amit Agrawal | General Practitioner, Sector 78, Noida</title>
-<meta name="description" content="Agrawal Clinic — Dr. Amit Agrawal (MBBS, MD), General Practitioner &amp; Diabetologist at L-303, Tower L, Antriksh Golf View-1, Sector 78, Noida. 4.5★ (441 Google reviews). Open till 11:30 PM. Call 085273 12555.">
-<meta name="robots" content="noindex, nofollow, noarchive">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Agrawal Clinic — Dr. Amit Agrawal | Sector 78, Noida">
-<meta property="og:description" content="General Physician &amp; Diabetologist near Sector 101 Metro Station, Antriksh Golf View-1, Sector 78, Noida. 4.5★ across 441 Google reviews. Open till 11:30 PM.">
-<meta property="og:image" content="images/hero-still.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js" defer></script>
-<style>
-  :root {
-    --ink: #0f172a;
-    --ink-soft: #475569;
-    --navy: #0b2239;
-    --navy-deep: #071728;
-    --blue: #0f5ec4;
-    --blue-hover: #0b499c;
-    --blue-tint: #eaf2fd;
-    --blue-tint-hover: #dbe9fc;
-    --wa-bg: #e8f6f3;
-    --wa-bg-hover: #d5efe9;
-    --wa-ink: #095c4e;
-    --bg: #ffffff;
-    --surface: #f4f8fc;
-    --line-subtle: rgba(15, 23, 42, 0.08);
-    --shadow-sm: 0 1px 3px rgba(11, 34, 57, 0.05), 0 6px 18px -8px rgba(11, 34, 57, 0.08);
-    --shadow-md: 0 6px 16px rgba(11, 34, 57, 0.06), 0 20px 40px -16px rgba(11, 34, 57, 0.14);
-    --radius: 12px;
-    --radius-lg: 16px;
-    --maxw: 1120px;
-  }
-
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; scroll-padding-top: 7.5rem; }
-  body {
-    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-    color: var(--ink);
-    background: var(--bg);
-    line-height: 1.6;
-    font-size: 1rem;
-    font-variant-numeric: tabular-nums;
-    -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
-  }
-  img { max-width: 100%; display: block; }
-  a { color: inherit; text-decoration: none; }
-  iconify-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; flex-shrink: 0; }
-
-  h1, h2, h3, h4 {
-    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-    font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-    color: var(--navy);
-    text-wrap: balance;
-  }
-  p { text-wrap: pretty; }
-
-  a:focus-visible, button:focus-visible, summary:focus-visible {
-    outline: 3px solid var(--blue);
-    outline-offset: 2px;
-    border-radius: 6px;
-  }
-
-  .skip-link {
-    position: absolute;
-    left: -9999px;
-    top: 0;
-    background: var(--navy);
-    color: #fff;
-    padding: 0.625rem 1rem;
-    font-weight: 600;
-    z-index: 100;
-  }
-  .skip-link:focus { left: 1rem; top: 1rem; }
-
-  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
-
-  /* Top Utility Strip + Two-Tier Editorial Masthead */
-  .top-strip {
-    background: var(--navy);
-    color: #e2e8f0;
-    font-size: 0.8125rem;
-    padding: 0.45rem 0;
-  }
-  .top-strip-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-  .top-strip-item {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-    color: #e2e8f0;
-  }
-  .top-strip-item iconify-icon { color: #7dd3fc; }
-  .top-strip-right {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    flex-wrap: wrap;
-  }
-  .top-strip-link {
-    color: #ffffff;
-    font-weight: 600;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-  }
-  .top-strip-link:hover { color: #bae6fd; }
-
-  header {
-    position: sticky;
-    top: 0;
-    z-index: 40;
-    background: rgba(255, 255, 255, 0.96);
-    backdrop-filter: blur(10px);
-    box-shadow: 0 2px 14px rgba(11, 34, 57, 0.06);
-  }
-  .masthead {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.78rem 0;
-  }
-  .brand {
-    display: flex;
-    align-items: center;
-    gap: 0.65rem;
-    min-width: 0;
-  }
-  .brand-accent {
-    width: 3px;
-    height: 2.1rem;
-    border-radius: 3px;
-    background: var(--blue);
-    flex-shrink: 0;
-  }
-  .brand-text strong {
-    display: flex;
-    align-items: center;
-    gap: 0.4rem;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 1.125rem;
-    color: var(--navy);
-    line-height: 1.2;
-    letter-spacing: -0.02em;
-  }
-  .brand-text strong iconify-icon { color: var(--blue); font-size: 1rem; }
-  .brand-text span {
-    display: block;
-    font-size: 0.8125rem;
-    color: var(--ink-soft);
-    line-height: 1.3;
-  }
-  .masthead-actions {
-    display: flex;
-    align-items: center;
-    gap: 0.55rem;
-  }
-  .menu-toggle {
-    display: none;
-    align-items: center;
-    justify-content: center;
-    gap: 0.4rem;
-    padding: 9px 14px;
-    border-radius: 10px;
-    border: none;
-    background: var(--surface);
-    color: var(--navy);
-    font-family: inherit;
-    font-weight: 600;
-    font-size: 0.875rem;
-    cursor: pointer;
-  }
-  .menu-toggle:hover { background: var(--blue-tint); }
-
-  .subnav-wrap {
-    background: var(--surface);
-    border-top: 1px solid var(--line-subtle);
-  }
-  .subnav-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: 0.45rem 0;
-  }
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 0.3rem;
-    flex-wrap: wrap;
-    font-size: 0.85625rem;
-    font-weight: 600;
-    color: var(--ink-soft);
-  }
-  .nav-links a {
-    padding: 0.38rem 0.82rem;
-    border-radius: 999px;
-    transition: background-color 0.15s ease, color 0.15s ease;
-  }
-  .nav-links a:hover {
-    background: var(--bg);
-    color: var(--blue);
-    box-shadow: 0 1px 3px rgba(11, 34, 57, 0.06);
-  }
-  .subnav-note {
-    font-size: 0.8125rem;
-    color: var(--ink-soft);
-    white-space: nowrap;
-  }
-  .subnav-note strong { color: var(--navy); }
-
-  /* Buttons */
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 0.45rem;
-    padding: 11px 18px;
-    border-radius: 10px;
-    font-weight: 600;
-    font-size: 0.90625rem;
-    line-height: 1.2;
-    white-space: nowrap;
-    cursor: pointer;
-    transition: background-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
-  }
-  .btn:active { transform: translateY(1px); }
-  .btn-primary { background: var(--blue); color: #ffffff; }
-  .btn-primary:hover { background: var(--blue-hover); }
-  .btn-whatsapp { background: var(--wa-bg); color: var(--wa-ink); }
-  .btn-whatsapp:hover { background: var(--wa-bg-hover); }
-  .btn-tonal { background: var(--blue-tint); color: var(--navy); }
-  .btn-tonal:hover { background: var(--blue-tint-hover); }
-
-  /* Hero */
-  .hero {
-    padding: 3rem 0 3.25rem;
-    background: var(--bg);
-  }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 1.12fr 0.88fr;
-    gap: 2.5rem;
-    align-items: center;
-  }
-  .hero-meta-line {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem 0.85rem;
-    font-size: 0.875rem;
-    font-weight: 600;
-    color: var(--navy);
-    margin-bottom: 0.95rem;
-  }
-  .rating-inline {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.4rem;
-  }
-  .open-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    padding: 0.25rem 0.65rem;
-    border-radius: 999px;
-    background: var(--wa-bg);
-    color: var(--wa-ink);
-    font-size: 0.8125rem;
-    font-weight: 600;
-  }
-  .hero h1 {
-    font-size: clamp(2rem, 3.6vw, 2.85rem);
-    margin-bottom: 0.45rem;
-  }
-  .hero-role {
-    font-size: clamp(1rem, 1.5vw, 1.15rem);
-    font-weight: 600;
-    color: var(--blue);
-    margin-bottom: 1rem;
-  }
-  .hero-lead {
-    color: var(--ink-soft);
-    font-size: 1.015rem;
-    max-width: 58ch;
-    margin-bottom: 1.35rem;
-  }
-  .hero-address-line {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.55rem;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius);
-    background: var(--surface);
-    color: var(--navy);
-    font-size: 0.90625rem;
-    max-width: 58ch;
-    margin-bottom: 1.5rem;
-  }
-  .hero-address-line iconify-icon {
-    margin-top: 0.22rem;
-    color: var(--blue);
-    font-size: 1.05rem;
-  }
-  .hero-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-    align-items: center;
-  }
-  .hero-media {
-    position: relative;
-  }
-  .hero-photo {
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-md);
-    background: var(--surface);
-  }
-  .hero-photo img {
-    width: 100%;
-    height: auto;
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
-  }
-  .hero-caption {
-    margin-top: 0.75rem;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem;
-    font-size: 0.84375rem;
-    color: var(--ink-soft);
-    padding: 0 0.2rem;
-  }
-  .hero-caption strong { color: var(--navy); }
-
-  /* Sections */
-  .section { padding: 3.75rem 0; }
-  .section-alt { background: var(--surface); }
-  .section-head {
-    max-width: 64ch;
-    margin-bottom: 2rem;
-  }
-  .section-head h2 {
-    font-size: clamp(1.5rem, 2.6vw, 2.05rem);
-    margin-bottom: 0.55rem;
-  }
-  .section-head p {
-    color: var(--ink-soft);
-    font-size: 0.9875rem;
-  }
-
-  .ico-heading {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.5rem;
-  }
-  .ico-heading iconify-icon {
-    color: var(--blue);
-    font-size: 1.08em;
-  }
-
-  /* Profile & Key Facts */
-  .profile-grid {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 2rem;
-    align-items: start;
-  }
-  .profile-card, .facts-card {
-    background: var(--bg);
-    border-radius: var(--radius-lg);
-    padding: 1.75rem;
-    box-shadow: var(--shadow-sm);
-  }
-  .profile-card h3, .facts-card h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.85rem;
-  }
-  .profile-card p {
-    color: var(--ink-soft);
-    max-width: 60ch;
-    margin-bottom: 1rem;
-  }
-  .cred-list {
-    list-style: none;
-    display: grid;
-    gap: 0.65rem;
-    margin-top: 1rem;
-  }
-  .cred-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.6rem;
-    font-size: 0.9375rem;
-    color: var(--ink);
-  }
-  .cred-list iconify-icon {
-    color: var(--blue);
-    margin-top: 0.25rem;
-    font-size: 1rem;
-  }
-  .facts-dl {
-    display: grid;
-  }
-  .fact-row {
-    display: grid;
-    grid-template-columns: 9.5rem 1fr;
-    gap: 0.75rem;
-    padding: 0.8rem 0;
-    border-bottom: 1px solid var(--line-subtle);
-    font-size: 0.925rem;
-  }
-  .fact-row:last-child { border-bottom: none; padding-bottom: 0; }
-  .fact-row:first-child { padding-top: 0; }
-  .fact-row dt {
-    color: var(--ink-soft);
-    font-weight: 500;
-  }
-  .fact-row dd {
-    color: var(--navy);
-    font-weight: 600;
-  }
-  .fact-note {
-    display: block;
-    margin-top: 0.2rem;
-    font-weight: 400;
-    font-size: 0.84375rem;
-    color: var(--ink-soft);
-  }
-  .inline-link {
-    color: var(--blue);
-    text-decoration: underline;
-    text-underline-offset: 2px;
-  }
-  .inline-link:hover { color: var(--blue-hover); }
-
-  /* Specialties 3-Column Directory */
-  .spec-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.5rem;
-  }
-  .spec-col {
-    background: var(--surface);
-    border-radius: var(--radius-lg);
-    padding: 1.65rem;
-    box-shadow: var(--shadow-sm);
-  }
-  .spec-col h3 {
-    font-size: 1.1rem;
-    margin-bottom: 0.5rem;
-  }
-  .spec-col > p {
-    font-size: 0.90625rem;
-    color: var(--ink-soft);
-    margin-bottom: 1rem;
-    max-width: 54ch;
-  }
-  .spec-list {
-    list-style: none;
-    display: grid;
-    gap: 0.55rem;
-  }
-  .spec-list li {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.5rem;
-    font-size: 0.925rem;
-    color: var(--ink);
-  }
-  .spec-list iconify-icon {
-    color: var(--blue);
-    margin-top: 0.26rem;
-    font-size: 0.95rem;
-  }
-
-  /* Location & Hours */
-  .visit-grid {
-    display: grid;
-    grid-template-columns: 0.95fr 1.05fr;
-    gap: 1.75rem;
-    align-items: stretch;
-  }
-  .visit-card {
-    background: var(--bg);
-    border-radius: var(--radius-lg);
-    padding: 1.75rem;
-    box-shadow: var(--shadow-sm);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 1.25rem;
-  }
-  .visit-card h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.65rem;
-  }
-  .hours-list {
-    width: 100%;
-    border-collapse: collapse;
-    font-size: 0.925rem;
-    margin-bottom: 1.15rem;
-  }
-  .hours-list th, .hours-list td {
-    text-align: left;
-    padding: 0.65rem 0;
-    border-bottom: 1px solid var(--line-subtle);
-    vertical-align: top;
-  }
-  .hours-list th {
-    color: var(--ink-soft);
-    font-weight: 500;
-    width: 44%;
-  }
-  .hours-list td {
-    color: var(--navy);
-    font-weight: 600;
-  }
-  .hours-list tr:last-child th,
-  .hours-list tr:last-child td { border-bottom: none; }
-
-  .entry-guide {
-    background: var(--surface);
-    border-radius: var(--radius);
-    padding: 1rem 1.1rem;
-    font-size: 0.90625rem;
-    color: var(--ink-soft);
-  }
-  .entry-guide strong { color: var(--navy); }
-  .visit-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.65rem;
-  }
-
-  .map-panel {
-    background: var(--bg);
-    border-radius: var(--radius-lg);
-    padding: 1rem;
-    box-shadow: var(--shadow-sm);
-    display: flex;
-    flex-direction: column;
-    gap: 0.85rem;
-  }
-  .map-frame {
-    border-radius: var(--radius);
-    overflow: hidden;
-    flex: 1;
-    min-height: 310px;
-    background: var(--surface);
-  }
-  .map-frame iframe {
-    width: 100%;
-    height: 100%;
-    min-height: 310px;
-    border: 0;
-    display: block;
-  }
-  .map-bar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 0.75rem;
-    flex-wrap: wrap;
-    padding: 0.15rem 0.25rem;
-    font-size: 0.875rem;
-    color: var(--ink-soft);
-  }
-
-  /* Reviews */
-  .reviews-head {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 1.5rem;
-    flex-wrap: wrap;
-    margin-bottom: 2rem;
-  }
-  .reviews-head .section-head { margin-bottom: 0; }
-  .rating-summary {
-    display: flex;
-    align-items: center;
-    gap: 0.9rem;
-    background: var(--surface);
-    padding: 0.85rem 1.15rem;
-    border-radius: var(--radius);
-  }
-  .rating-score {
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 1.65rem;
-    font-weight: 700;
-    color: var(--navy);
-    line-height: 1;
-  }
-  .rating-detail {
-    font-size: 0.84375rem;
-    color: var(--ink-soft);
-    line-height: 1.35;
-  }
-  .rating-detail strong { color: var(--navy); display: block; }
-  .review-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1.35rem;
-  }
-  .review-card {
-    background: var(--surface);
-    border-radius: var(--radius-lg);
-    padding: 1.55rem;
-    box-shadow: var(--shadow-sm);
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-  .stars {
-    color: #c27803;
-    letter-spacing: 0.08em;
-    font-size: 0.9375rem;
-    margin-bottom: 0.55rem;
-  }
-  .review-card blockquote {
-    font-size: 0.96875rem;
-    color: var(--navy);
-    font-weight: 500;
-    line-height: 1.58;
-  }
-  .review-card cite {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.45rem;
-    font-style: normal;
-    font-size: 0.84375rem;
-    color: var(--ink-soft);
-    font-weight: 500;
-  }
-
-  /* FAQ */
-  .faq-list {
-    display: grid;
-    gap: 0.85rem;
-    max-width: 78ch;
-  }
-  .faq-list details {
-    background: var(--bg);
-    border-radius: var(--radius);
-    padding: 1.1rem 1.35rem;
-    box-shadow: var(--shadow-sm);
-  }
-  .faq-list summary {
-    cursor: pointer;
-    font-family: 'Plus Jakarta Sans', sans-serif;
-    font-weight: 700;
-    font-size: 1rem;
-    color: var(--navy);
-    list-style: none;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-  .faq-list summary::-webkit-details-marker { display: none; }
-  .faq-list summary::after {
-    content: "+";
-    font-size: 1.25rem;
-    font-weight: 500;
-    color: var(--blue);
-    line-height: 1;
-    flex-shrink: 0;
-  }
-  .faq-list details[open] summary::after { content: "−"; }
-  .faq-list details p {
-    margin-top: 0.75rem;
-    font-size: 0.9375rem;
-    color: var(--ink-soft);
-    max-width: 66ch;
-  }
-
-  /* Footer */
-  footer {
-    background: var(--navy-deep);
-    color: #cbd5e1;
-    padding: 3rem 0 2rem;
-    font-size: 0.875rem;
-  }
-  .foot-grid {
-    display: grid;
-    grid-template-columns: 1.35fr 0.9fr 1fr;
-    gap: 2rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-  }
-  footer h3 {
-    color: #ffffff;
-    font-size: 1rem;
-    margin-bottom: 0.7rem;
-  }
-  footer p {
-    color: #cbd5e1;
-    margin-bottom: 0.45rem;
-    max-width: 46ch;
-  }
-  .foot-links {
-    display: grid;
-    gap: 0.45rem;
-  }
-  .foot-links a:hover, footer a:hover {
-    color: #ffffff;
-    text-decoration: underline;
-    text-underline-offset: 2px;
-  }
-  .foot-bottom {
-    padding-top: 1.25rem;
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 0.75rem;
-    color: #94a3b8;
-    font-size: 0.8125rem;
-  }
-
-  /* Mobile sticky bar */
-  .mobile-bar {
-    display: none;
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 45;
-    background: rgba(255, 255, 255, 0.97);
-    backdrop-filter: blur(8px);
-    box-shadow: 0 -2px 14px rgba(11, 34, 57, 0.1);
-    padding: 0.65rem 0.9rem;
-    gap: 0.55rem;
-  }
-  .mobile-bar .btn {
-    flex: 1;
-    padding: 10px 12px;
-    font-size: 0.875rem;
-  }
-
-  @media (max-width: 960px) {
-    .hero-grid,
-    .profile-grid,
-    .visit-grid {
-      grid-template-columns: 1fr;
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agrawal Clinic - Dr. Amit Agrawal | General Practitioner, Sector 78, Noida</title>
+  <meta name="description"
+    content="Agrawal Clinic - Dr. Amit Agrawal (MBBS, MD), General Practitioner &amp; Diabetologist at L-303, Tower L, Antriksh Golf View-1, Sector 78, Noida. 4.5★ (441 Google reviews). Open till 11:30 PM. Call 085273 12555.">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Agrawal Clinic - Dr. Amit Agrawal | Sector 78, Noida">
+  <meta property="og:description"
+    content="General Physician &amp; Diabetologist near Sector 101 Metro Station, Antriksh Golf View-1, Sector 78, Noida. 4.5★ across 441 Google reviews. Open till 11:30 PM.">
+  <meta property="og:image" content="images/hero-still.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+    rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js" defer></script>
+  <style>
+    :root {
+      --ink: #0f172a;
+      --ink-soft: #475569;
+      --navy: #0b2239;
+      --navy-deep: #071728;
+      --blue: #0f5ec4;
+      --blue-hover: #0b499c;
+      --blue-tint: #eaf2fd;
+      --blue-tint-hover: #dbe9fc;
+      --wa-bg: #e8f6f3;
+      --wa-bg-hover: #d5efe9;
+      --wa-ink: #095c4e;
+      --bg: #ffffff;
+      --surface: #f4f8fc;
+      --line-subtle: rgba(15, 23, 42, 0.08);
+      --shadow-sm: 0 1px 3px rgba(11, 34, 57, 0.05), 0 6px 18px -8px rgba(11, 34, 57, 0.08);
+      --shadow-md: 0 6px 16px rgba(11, 34, 57, 0.06), 0 20px 40px -16px rgba(11, 34, 57, 0.14);
+      --radius: 12px;
+      --radius-lg: 16px;
+      --maxw: 1120px;
     }
-    .spec-grid,
-    .review-grid {
-      grid-template-columns: 1fr;
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
     }
-    .foot-grid {
-      grid-template-columns: 1fr;
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 7.5rem;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      line-height: 1.6;
+      font-size: 1rem;
+      font-variant-numeric: tabular-nums;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    iconify-icon {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      vertical-align: -0.125em;
+      flex-shrink: 0;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--navy);
+      text-wrap: balance;
+    }
+
+    p {
+      text-wrap: pretty;
+    }
+
+    a:focus-visible,
+    button:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid var(--blue);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--navy);
+      color: #fff;
+      padding: 0.625rem 1rem;
+      font-weight: 600;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      left: 1rem;
+      top: 1rem;
+    }
+
+    .wrap {
+      max-width: var(--maxw);
+      margin: 0 auto;
+      padding: 0 1.25rem;
+    }
+
+    /* Top Utility Strip + Two-Tier Editorial Masthead */
+    .top-strip {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 0.8125rem;
+      padding: 0.45rem 0;
+    }
+
+    .top-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .top-strip-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      color: #e2e8f0;
+    }
+
+    .top-strip-item iconify-icon {
+      color: #7dd3fc;
+    }
+
+    .top-strip-right {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .top-strip-link {
+      color: #ffffff;
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .top-strip-link:hover {
+      color: #bae6fd;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 14px rgba(11, 34, 57, 0.06);
+    }
+
+    .masthead {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.78rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      min-width: 0;
+    }
+
+    .brand-accent {
+      width: 3px;
+      height: 2.1rem;
+      border-radius: 3px;
+      background: var(--blue);
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.125rem;
+      color: var(--navy);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-text strong iconify-icon {
+      color: var(--blue);
+      font-size: 1rem;
+    }
+
+    .brand-text span {
+      display: block;
+      font-size: 0.8125rem;
+      color: var(--ink-soft);
+      line-height: 1.3;
+    }
+
+    .masthead-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    .menu-toggle {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: none;
+      background: var(--surface);
+      color: var(--navy);
+      font-family: inherit;
+      font-weight: 600;
+      font-size: 0.875rem;
+      cursor: pointer;
+    }
+
+    .menu-toggle:hover {
+      background: var(--blue-tint);
+    }
+
+    .subnav-wrap {
+      background: var(--surface);
+      border-top: 1px solid var(--line-subtle);
+    }
+
+    .subnav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.45rem 0;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+      flex-wrap: wrap;
+      font-size: 0.85625rem;
+      font-weight: 600;
+      color: var(--ink-soft);
+    }
+
+    .nav-links a {
+      padding: 0.38rem 0.82rem;
+      border-radius: 999px;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .nav-links a:hover {
+      background: var(--bg);
+      color: var(--blue);
+      box-shadow: 0 1px 3px rgba(11, 34, 57, 0.06);
+    }
+
+    .subnav-note {
+      font-size: 0.8125rem;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+
+    .subnav-note strong {
+      color: var(--navy);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 11px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.90625rem;
+      line-height: 1.2;
+      white-space: nowrap;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.14s ease, box-shadow 0.16s ease;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--blue);
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: var(--blue-hover);
+    }
+
+    .btn-whatsapp {
+      background: var(--wa-bg);
+      color: var(--wa-ink);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--wa-bg-hover);
+    }
+
+    .btn-tonal {
+      background: var(--blue-tint);
+      color: var(--navy);
+    }
+
+    .btn-tonal:hover {
+      background: var(--blue-tint-hover);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 3rem 0 3.25rem;
+      background: var(--bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem 0.85rem;
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0.95rem;
+    }
+
+    .rating-inline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .open-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      background: var(--wa-bg);
+      color: var(--wa-ink);
+      font-size: 0.8125rem;
+      font-weight: 600;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 3.6vw, 2.85rem);
+      margin-bottom: 0.45rem;
+    }
+
+    .hero-role {
+      font-size: clamp(1rem, 1.5vw, 1.15rem);
+      font-weight: 600;
+      color: var(--blue);
+      margin-bottom: 1rem;
+    }
+
+    .hero-lead {
+      color: var(--ink-soft);
+      font-size: 1.015rem;
+      max-width: 58ch;
+      margin-bottom: 1.35rem;
+    }
+
+    .hero-address-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.55rem;
+      padding: 0.85rem 1rem;
+      border-radius: var(--radius);
+      background: var(--surface);
+      color: var(--navy);
+      font-size: 0.90625rem;
+      max-width: 58ch;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero-address-line iconify-icon {
+      margin-top: 0.22rem;
+      color: var(--blue);
+      font-size: 1.05rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      align-items: center;
+    }
+
+    .hero-media {
+      position: relative;
+    }
+
+    .hero-photo {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-md);
+      background: var(--surface);
+    }
+
+    .hero-photo img {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+    }
+
+    .hero-caption {
+      margin-top: 0.75rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.84375rem;
+      color: var(--ink-soft);
+      padding: 0 0.2rem;
+    }
+
+    .hero-caption strong {
+      color: var(--navy);
+    }
+
+    /* Sections */
+    .section {
+      padding: 3.75rem 0;
+    }
+
+    .section-alt {
+      background: var(--surface);
+    }
+
+    .section-head {
+      max-width: 64ch;
+      margin-bottom: 2rem;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.5rem, 2.6vw, 2.05rem);
+      margin-bottom: 0.55rem;
+    }
+
+    .section-head p {
+      color: var(--ink-soft);
+      font-size: 0.9875rem;
+    }
+
+    .ico-heading {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .ico-heading iconify-icon {
+      color: var(--blue);
+      font-size: 1.08em;
+    }
+
+    /* Profile & Key Facts */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 2rem;
+      align-items: start;
+    }
+
+    .profile-card,
+    .facts-card {
+      background: var(--bg);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .profile-card h3,
+    .facts-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .profile-card p {
+      color: var(--ink-soft);
+      max-width: 60ch;
+      margin-bottom: 1rem;
+    }
+
+    .cred-list {
+      list-style: none;
+      display: grid;
+      gap: 0.65rem;
+      margin-top: 1rem;
+    }
+
+    .cred-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.6rem;
+      font-size: 0.9375rem;
+      color: var(--ink);
+    }
+
+    .cred-list iconify-icon {
+      color: var(--blue);
+      margin-top: 0.25rem;
+      font-size: 1rem;
+    }
+
+    .facts-dl {
+      display: grid;
+    }
+
+    .fact-row {
+      display: grid;
+      grid-template-columns: 9.5rem 1fr;
+      gap: 0.75rem;
+      padding: 0.8rem 0;
+      border-bottom: 1px solid var(--line-subtle);
+      font-size: 0.925rem;
+    }
+
+    .fact-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .fact-row:first-child {
+      padding-top: 0;
+    }
+
+    .fact-row dt {
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    .fact-row dd {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .fact-note {
+      display: block;
+      margin-top: 0.2rem;
+      font-weight: 400;
+      font-size: 0.84375rem;
+      color: var(--ink-soft);
+    }
+
+    .inline-link {
+      color: var(--blue);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .inline-link:hover {
+      color: var(--blue-hover);
+    }
+
+    /* Specialties 3-Column Directory */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 1.5rem;
     }
-    .subnav-note { display: none; }
-    .masthead-eka { display: none; }
-    .menu-toggle { display: inline-flex; }
-    .subnav-wrap { display: none; }
-    .subnav-wrap.is-open { display: block; }
-    .nav-links {
-      flex-direction: column;
+
+    .spec-col {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 1.65rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .spec-col h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .spec-col>p {
+      font-size: 0.90625rem;
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+      max-width: 54ch;
+    }
+
+    .spec-list {
+      list-style: none;
+      display: grid;
+      gap: 0.55rem;
+    }
+
+    .spec-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      font-size: 0.925rem;
+      color: var(--ink);
+    }
+
+    .spec-list iconify-icon {
+      color: var(--blue);
+      margin-top: 0.26rem;
+      font-size: 0.95rem;
+    }
+
+    /* Location & Hours */
+    .visit-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 1.75rem;
       align-items: stretch;
+    }
+
+    .visit-card {
+      background: var(--bg);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .visit-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .hours-list {
       width: 100%;
-      padding: 0.35rem 0;
+      border-collapse: collapse;
+      font-size: 0.925rem;
+      margin-bottom: 1.15rem;
     }
-    .nav-links a { border-radius: 8px; padding: 0.55rem 0.75rem; }
-  }
 
-  @media (max-width: 640px) {
-    body { padding-bottom: 4.5rem; }
-    .top-strip { display: none; }
-    .masthead-call { display: none; }
-    .hero { padding: 2rem 0 2.5rem; }
-    .section { padding: 2.75rem 0; }
-    .fact-row { grid-template-columns: 1fr; gap: 0.2rem; }
-    .hero-actions .btn { width: 100%; }
-    .mobile-bar { display: flex; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    *, *::before, *::after { transition: none !important; animation: none !important; }
-  }
-
-  @media (forced-colors: active) {
-    .profile-card, .facts-card, .spec-col, .visit-card, .map-panel, .review-card, .faq-list details, .btn {
-      border: 1px solid ButtonText;
+    .hours-list th,
+    .hours-list td {
+      text-align: left;
+      padding: 0.65rem 0;
+      border-bottom: 1px solid var(--line-subtle);
+      vertical-align: top;
     }
-  }
-</style>
 
-<script type="application/ld+json">
+    .hours-list th {
+      color: var(--ink-soft);
+      font-weight: 500;
+      width: 44%;
+    }
+
+    .hours-list td {
+      color: var(--navy);
+      font-weight: 600;
+    }
+
+    .hours-list tr:last-child th,
+    .hours-list tr:last-child td {
+      border-bottom: none;
+    }
+
+    .entry-guide {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+      font-size: 0.90625rem;
+      color: var(--ink-soft);
+    }
+
+    .entry-guide strong {
+      color: var(--navy);
+    }
+
+    .visit-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .map-panel {
+      background: var(--bg);
+      border-radius: var(--radius-lg);
+      padding: 1rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .map-frame {
+      border-radius: var(--radius);
+      overflow: hidden;
+      flex: 1;
+      min-height: 310px;
+      background: var(--surface);
+    }
+
+    .map-frame iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 310px;
+      border: 0;
+      display: block;
+    }
+
+    .map-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+      padding: 0.15rem 0.25rem;
+      font-size: 0.875rem;
+      color: var(--ink-soft);
+    }
+
+    /* Reviews */
+    .reviews-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-bottom: 2rem;
+    }
+
+    .reviews-head .section-head {
+      margin-bottom: 0;
+    }
+
+    .rating-summary {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+      background: var(--surface);
+      padding: 0.85rem 1.15rem;
+      border-radius: var(--radius);
+    }
+
+    .rating-score {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+    }
+
+    .rating-detail {
+      font-size: 0.84375rem;
+      color: var(--ink-soft);
+      line-height: 1.35;
+    }
+
+    .rating-detail strong {
+      color: var(--navy);
+      display: block;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.35rem;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      padding: 1.55rem;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .stars {
+      color: #c27803;
+      letter-spacing: 0.08em;
+      font-size: 0.9375rem;
+      margin-bottom: 0.55rem;
+    }
+
+    .review-card blockquote {
+      font-size: 0.96875rem;
+      color: var(--navy);
+      font-weight: 500;
+      line-height: 1.58;
+    }
+
+    .review-card cite {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-style: normal;
+      font-size: 0.84375rem;
+      color: var(--ink-soft);
+      font-weight: 500;
+    }
+
+    /* FAQ */
+    .faq-list {
+      display: grid;
+      gap: 0.85rem;
+      max-width: 78ch;
+    }
+
+    .faq-list details {
+      background: var(--bg);
+      border-radius: var(--radius);
+      padding: 1.1rem 1.35rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-list summary {
+      cursor: pointer;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--navy);
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .faq-list summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-list summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 500;
+      color: var(--blue);
+      line-height: 1;
+      flex-shrink: 0;
+    }
+
+    .faq-list details[open] summary::after {
+      content: "−";
+    }
+
+    .faq-list details p {
+      margin-top: 0.75rem;
+      font-size: 0.9375rem;
+      color: var(--ink-soft);
+      max-width: 66ch;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-deep);
+      color: #cbd5e1;
+      padding: 3rem 0 2rem;
+      font-size: 0.875rem;
+    }
+
+    .foot-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.9fr 1fr;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    footer h3 {
+      color: #ffffff;
+      font-size: 1rem;
+      margin-bottom: 0.7rem;
+    }
+
+    footer p {
+      color: #cbd5e1;
+      margin-bottom: 0.45rem;
+      max-width: 46ch;
+    }
+
+    .foot-links {
+      display: grid;
+      gap: 0.45rem;
+    }
+
+    .foot-links a:hover,
+    footer a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .foot-bottom {
+      padding-top: 1.25rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      color: #94a3b8;
+      font-size: 0.8125rem;
+    }
+
+    /* Mobile sticky bar */
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 45;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 -2px 14px rgba(11, 34, 57, 0.1);
+      padding: 0.65rem 0.9rem;
+      gap: 0.55rem;
+    }
+
+    .mobile-bar .btn {
+      flex: 1;
+      padding: 10px 12px;
+      font-size: 0.875rem;
+    }
+
+    @media (max-width: 960px) {
+
+      .hero-grid,
+      .profile-grid,
+      .visit-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .spec-grid,
+      .review-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .foot-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+      }
+
+      .subnav-note {
+        display: none;
+      }
+
+      .masthead-eka {
+        display: none;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .subnav-wrap {
+        display: none;
+      }
+
+      .subnav-wrap.is-open {
+        display: block;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        width: 100%;
+        padding: 0.35rem 0;
+      }
+
+      .nav-links a {
+        border-radius: 8px;
+        padding: 0.55rem 0.75rem;
+      }
+    }
+
+    @media (max-width: 640px) {
+      body {
+        padding-bottom: 4.5rem;
+      }
+
+      .top-strip {
+        display: none;
+      }
+
+      .masthead-call {
+        display: none;
+      }
+
+      .hero {
+        padding: 2rem 0 2.5rem;
+      }
+
+      .section {
+        padding: 2.75rem 0;
+      }
+
+      .fact-row {
+        grid-template-columns: 1fr;
+        gap: 0.2rem;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .mobile-bar {
+        display: flex;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+    }
+
+    @media (forced-colors: active) {
+
+      .profile-card,
+      .facts-card,
+      .spec-col,
+      .visit-card,
+      .map-panel,
+      .review-card,
+      .faq-list details,
+      .btn {
+        border: 1px solid ButtonText;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": ["Physician", "MedicalClinic"],
-  "name": "Agrawal Clinic — Dr. Amit Agrawal",
+  "name": "Agrawal Clinic - Dr. Amit Agrawal",
   "description": "General Practitioner, Internal Medicine Specialist & Certified Diabetologist at Antriksh Golf View-1, Sector 78, Noida.",
   "medicalSpecialty": ["GeneralPractice", "InternalMedicine", "Endocrinology"],
   "telephone": "+91-8527312555",
@@ -848,475 +1120,578 @@
 }
 </script>
 </head>
+
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+  <a class="skip-link" href="#main">Skip to main content</a>
 
-<div class="top-strip">
-  <div class="wrap top-strip-inner">
-    <span class="top-strip-item">
-      <iconify-icon icon="lucide:map-pin" width="14" height="14" aria-hidden="true"></iconify-icon>
-      Antriksh Golf View-1 (Gate-1), Tower L-303, Sector 78, Noida · Near Sec 101 Metro
-    </span>
-    <div class="top-strip-right">
+  <div class="top-strip">
+    <div class="wrap top-strip-inner">
       <span class="top-strip-item">
-        <iconify-icon icon="lucide:clock-3" width="14" height="14" aria-hidden="true"></iconify-icon>
-        Open · Closes 11:30 PM
+        <iconify-icon icon="lucide:map-pin" width="14" height="14" aria-hidden="true"></iconify-icon>
+        Antriksh Golf View-1 (Gate-1), Tower L-303, Sector 78, Noida · Near Sec 101 Metro
       </span>
-      <a class="top-strip-link" href="https://www.eka.care/" target="_blank" rel="noopener">Appointments · ekacare.com</a>
-    </div>
-  </div>
-</div>
-
-<header>
-  <div class="wrap masthead">
-    <a href="#top" class="brand" aria-label="Agrawal Clinic home">
-      <span class="brand-accent" aria-hidden="true"></span>
-      <span class="brand-text">
-        <strong>
-          <iconify-icon icon="lucide:stethoscope" aria-hidden="true"></iconify-icon>
-          Agrawal Clinic
-        </strong>
-        <span>Dr. Amit Agrawal · MBBS, MD · General Practitioner &amp; Diabetologist</span>
-      </span>
-    </a>
-
-    <div class="masthead-actions">
-      <a class="btn btn-tonal masthead-eka" href="https://www.eka.care/" target="_blank" rel="noopener">
-        <iconify-icon icon="lucide:calendar-check" width="16" height="16" aria-hidden="true"></iconify-icon>
-        <span>Eka Care</span>
-      </a>
-      <a class="btn btn-primary masthead-call" href="tel:+918527312555">
-        <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
-        <span>085273 12555</span>
-      </a>
-      <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="clinicSubnav">
-        <iconify-icon icon="lucide:menu" width="17" height="17" aria-hidden="true"></iconify-icon>
-        <span>Menu</span>
-      </button>
+      <div class="top-strip-right">
+        <span class="top-strip-item">
+          <iconify-icon icon="lucide:clock-3" width="14" height="14" aria-hidden="true"></iconify-icon>
+          Open · Closes 11:30 PM
+        </span>
+        <a class="top-strip-link" href="https://www.eka.care/" target="_blank" rel="noopener">Appointments ·
+          ekacare.com</a>
+      </div>
     </div>
   </div>
 
-  <div class="subnav-wrap" id="clinicSubnav">
-    <div class="wrap subnav-inner">
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#profile">Doctor Profile</a>
-        <a href="#specialties">Clinical Specialties</a>
-        <a href="#location">Hours &amp; Entry Guide</a>
-        <a href="#reviews">Patient Reviews (4.5★)</a>
-        <a href="#faq">FAQ</a>
-      </nav>
-      <div class="subnav-note">In-clinic consultation: <strong>~₹800</strong> (confirm via call)</div>
-    </div>
-  </div>
-</header>
-
-<main id="main">
-  <section class="hero" id="top">
-    <div class="wrap hero-grid">
-      <div>
-        <div class="hero-meta-line">
-          <span class="rating-inline">
-            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>
-            4.5 ★ · 441 Google Reviews
-          </span>
-          <span class="open-pill">
-            <iconify-icon icon="lucide:clock-3" width="14" height="14" aria-hidden="true"></iconify-icon>
-            Open · Closes 11:30 PM
-          </span>
-        </div>
-
-        <h1>Agrawal Clinic</h1>
-        <p class="hero-role">Dr. Amit Agrawal · General Practitioner &amp; Diabetologist</p>
-        <p class="hero-lead">Senior general medicine and diabetology residence clinic in Antriksh Golf View-1, Sector 78, Noida, offering extended daily consultation hours up to 11:30 PM for acute illnesses and chronic care.</p>
-
-        <div class="hero-address-line">
-          <iconify-icon icon="lucide:map-pin" aria-hidden="true"></iconify-icon>
-          <span><strong>L-303 (Residence Clinic), Tower L, 3rd Floor</strong>, Antriksh Golf View-1 Society (Entry from Gate-1), Near Sector 101 Metro Station, Sector 78, Noida 201305</span>
-        </div>
-
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="tel:+918527312555">
-            <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
-            Call 085273 12555
-          </a>
-          <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B918527312555&text=Hello%20Dr.%20Amit%20Agrawal%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Agrawal%20Clinic." target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg>
-            WhatsApp
-          </a>
-          <a class="btn btn-tonal" href="https://maps.google.com/?q=Agrawal+Clinic+Dr+Amit+Agrawal+Antriksh+Golf+View+1+Sector+78+Noida+201305" target="_blank" rel="noopener">
-            <iconify-icon icon="lucide:navigation" width="16" height="16" aria-hidden="true"></iconify-icon>
-            Directions
-          </a>
-        </div>
-      </div>
-
-      <figure class="hero-media">
-        <div class="hero-photo">
-          <img src="images/hero-still.jpg" alt="Private medical consultation and examination room representing Agrawal Clinic in Sector 78, Noida" width="1200" height="800">
-        </div>
-        <figcaption class="hero-caption">
-          <span><strong>Residence Clinic · Tower L-303</strong></span>
-          <span>Appointments via phone &amp; ekacare.com</span>
-        </figcaption>
-      </figure>
-    </div>
-  </section>
-
-  <section class="section section-alt" id="profile">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Doctor Profile &amp; Clinic Overview</h2>
-        <p>Verified credentials and practice details compiled from Google Business listings and healthcare directories (Practo, Eka Care, Lybrate).</p>
-      </div>
-
-      <div class="profile-grid">
-        <article class="profile-card">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:user-round-check" aria-hidden="true"></iconify-icon>
-            Qualifications &amp; Training
-          </h3>
-          <p>Dr. Amit Agrawal practices as a Senior Consultant General Physician and Diabetologist in Sector 78, Noida, with over 20 years of clinical experience across acute general medicine and long-term metabolic care.</p>
-          <ul class="cred-list">
-            <li>
-              <iconify-icon icon="lucide:graduation-cap" aria-hidden="true"></iconify-icon>
-              <span><strong>MBBS, MD (Physician)</strong> — Listed on Practo and healthcare directories</span>
-            </li>
-            <li>
-              <iconify-icon icon="lucide:award" aria-hidden="true"></iconify-icon>
-              <span><strong>Certified Diabetologist &amp; ACLS</strong> — Diploma in Diabetology and Advanced Cardiac Life Support listed on Eka Care &amp; Lybrate</span>
-            </li>
-            <li>
-              <iconify-icon icon="lucide:building-2" aria-hidden="true"></iconify-icon>
-              <span><strong>Clinical Experience (20+ Years)</strong> — Prior hospital association with Fortis Hospital noted in public directory profiles</span>
-            </li>
-            <li>
-              <iconify-icon icon="lucide:info" aria-hidden="true"></iconify-icon>
-              <span><strong>Registration Details:</strong> Specific NMC/State Medical Council registration numbers are not published on open directories; patients may verify directly at the clinic.</span>
-            </li>
-          </ul>
-        </article>
-
-        <aside class="facts-card" aria-label="Clinic visit summary">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:clipboard-list" aria-hidden="true"></iconify-icon>
-            At-a-Glance Visit Details
-          </h3>
-          <dl class="facts-dl">
-            <div class="fact-row">
-              <dt>Consultation Fee</dt>
-              <dd>
-                ₹800 (Approx.)
-                <span class="fact-note">Listed on Practo &amp; Lybrate; confirm current fee when booking.</span>
-              </dd>
-            </div>
-            <div class="fact-row">
-              <dt>Clinic Timings</dt>
-              <dd>
-                Open · Closes 11:30 PM
-                <span class="fact-note">Extended daily hours (7:00 AM – 11:30 PM listed on directories; call ahead to confirm slot).</span>
-              </dd>
-            </div>
-            <div class="fact-row">
-              <dt>Appointments</dt>
-              <dd>
-                <a class="inline-link" href="https://www.eka.care/" target="_blank" rel="noopener">ekacare.com</a> or Call
-                <span class="fact-note">Direct desk &amp; phone booking at <a class="inline-link" href="tel:+918527312555">085273 12555</a>.</span>
-              </dd>
-            </div>
-            <div class="fact-row">
-              <dt>Nearest Metro</dt>
-              <dd>Sector 101 Metro Station</dd>
-            </div>
-            <div class="fact-row">
-              <dt>Society Entry</dt>
-              <dd>Gate-1 · Antriksh Golf View-1, Tower L, 3rd Floor, L-303</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="specialties">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Clinical Specialties &amp; Conditions Treated</h2>
-        <p>Focused adult and family primary care organized across acute illnesses, chronic metabolic conditions, and digestive or general health concerns.</p>
-      </div>
-
-      <div class="spec-grid">
-        <article class="spec-col">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:thermometer" aria-hidden="true"></iconify-icon>
-            Acute &amp; Infectious Care
-          </h3>
-          <p>Prompt evaluation and symptom management for seasonal fevers, respiratory infections, and minor injuries.</p>
-          <ul class="spec-list">
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Viral &amp; seasonal fever management</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Common cold, cough &amp; throat infections</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Pneumonia &amp; chest infections</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Urinary tract infections (UTIs)</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Minor cuts &amp; wound care</span></li>
-          </ul>
-        </article>
-
-        <article class="spec-col">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:activity" aria-hidden="true"></iconify-icon>
-            Chronic &amp; Diabetology Care
-          </h3>
-          <p>Structured monitoring and medication management for blood sugar, blood pressure, and breathing conditions.</p>
-          <ul class="spec-list">
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Type 2 diabetes &amp; glycemic monitoring</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Hypertension &amp; cardiovascular risk care</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Asthma &amp; COPD management</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Routine preventive health evaluations</span></li>
-          </ul>
-        </article>
-
-        <article class="spec-col">
-          <h3 class="ico-heading">
+  <header>
+    <div class="wrap masthead">
+      <a href="#top" class="brand" aria-label="Agrawal Clinic home">
+        <span class="brand-accent" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>
             <iconify-icon icon="lucide:stethoscope" aria-hidden="true"></iconify-icon>
-            Digestive &amp; General Medicine
-          </h3>
-          <p>Diagnostic workup and practical treatment plans for everyday gastrointestinal and general medical complaints.</p>
-          <ul class="spec-list">
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Stomach disorders &amp; IBS</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Loose motion &amp; hydration support</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Body weakness &amp; fatigue evaluation</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>General pain management</span></li>
-          </ul>
-        </article>
+            Agrawal Clinic
+          </strong>
+          <span>Dr. Amit Agrawal · MBBS, MD · General Practitioner &amp; Diabetologist</span>
+        </span>
+      </a>
+
+      <div class="masthead-actions">
+        <a class="btn btn-tonal masthead-eka" href="https://www.eka.care/" target="_blank" rel="noopener">
+          <iconify-icon icon="lucide:calendar-check" width="16" height="16" aria-hidden="true"></iconify-icon>
+          <span>Eka Care</span>
+        </a>
+        <a class="btn btn-primary masthead-call" href="tel:+918527312555">
+          <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
+          <span>085273 12555</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="clinicSubnav">
+          <iconify-icon icon="lucide:menu" width="17" height="17" aria-hidden="true"></iconify-icon>
+          <span>Menu</span>
+        </button>
       </div>
     </div>
-  </section>
 
-  <section class="section section-alt" id="location">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>Consultation Hours &amp; Clinic Location</h2>
-        <p>Located inside Antriksh Golf View-1 Society in Sector 78, Noida, with extended evening availability until 11:30 PM.</p>
+    <div class="subnav-wrap" id="clinicSubnav">
+      <div class="wrap subnav-inner">
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#profile">Doctor Profile</a>
+          <a href="#specialties">Clinical Specialties</a>
+          <a href="#location">Hours &amp; Entry Guide</a>
+          <a href="#reviews">Patient Reviews (4.5★)</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="subnav-note">In-clinic consultation: <strong>~₹800</strong> (confirm via call)</div>
       </div>
+    </div>
+  </header>
 
-      <div class="visit-grid">
-        <div class="visit-card">
-          <div>
-            <h3 class="ico-heading">
-              <iconify-icon icon="lucide:clock-3" aria-hidden="true"></iconify-icon>
-              Consultation Schedule
-            </h3>
-            <table class="hours-list">
-              <tbody>
-                <tr>
-                  <th>Google Listing</th>
-                  <td>Open · Closes 11:30 PM</td>
-                </tr>
-                <tr>
-                  <th>Monday – Sunday</th>
-                  <td>7:00 AM – 11:30 PM (Directory hours; confirm slot by call)</td>
-                </tr>
-                <tr>
-                  <th>Online Booking</th>
-                  <td>Appointments available via <a class="inline-link" href="https://www.eka.care/" target="_blank" rel="noopener">ekacare.com</a></td>
-                </tr>
-                <tr>
-                  <th>Clinic Phone</th>
-                  <td><a class="inline-link" href="tel:+918527312555">085273 12555</a></td>
-                </tr>
-              </tbody>
-            </table>
-
-            <div class="entry-guide">
-              <strong>Visitor Entry Guide:</strong> Enter Antriksh Golf View-1 Society from <strong>Gate-1</strong> (near Sector 101 Metro Station) and take the lift in <strong>Tower L</strong> to the <strong>3rd Floor, Flat L-303</strong> (Residence Clinic).
-            </div>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="hero-meta-line">
+            <span class="rating-inline">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+              </svg>
+              4.5 ★ · 441 Google Reviews
+            </span>
+            <span class="open-pill">
+              <iconify-icon icon="lucide:clock-3" width="14" height="14" aria-hidden="true"></iconify-icon>
+              Open · Closes 11:30 PM
+            </span>
           </div>
 
-          <div class="visit-actions">
+          <h1>Agrawal Clinic</h1>
+          <p class="hero-role">Dr. Amit Agrawal · General Practitioner &amp; Diabetologist</p>
+          <p class="hero-lead">Senior general medicine and diabetology residence clinic in Antriksh Golf View-1, Sector
+            78, Noida, offering extended daily consultation hours up to 11:30 PM for acute illnesses and chronic care.
+          </p>
+
+          <div class="hero-address-line">
+            <iconify-icon icon="lucide:map-pin" aria-hidden="true"></iconify-icon>
+            <span><strong>L-303 (Residence Clinic), Tower L, 3rd Floor</strong>, Antriksh Golf View-1 Society (Entry
+              from Gate-1), Near Sector 101 Metro Station, Sector 78, Noida 201305</span>
+          </div>
+
+          <div class="hero-actions">
             <a class="btn btn-primary" href="tel:+918527312555">
               <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
               Call 085273 12555
             </a>
-            <a class="btn btn-tonal" href="https://www.eka.care/" target="_blank" rel="noopener">
-              <iconify-icon icon="lucide:calendar-check" width="16" height="16" aria-hidden="true"></iconify-icon>
-              Book on Eka Care
+            <a class="btn btn-whatsapp"
+              href="https://api.whatsapp.com/send/?phone=%2B918527312555&text=Hello%20Dr.%20Amit%20Agrawal%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Agrawal%20Clinic."
+              target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path
+                  d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z" />
+              </svg>
+              WhatsApp
+            </a>
+            <a class="btn btn-tonal"
+              href="https://maps.google.com/?q=Agrawal+Clinic+Dr+Amit+Agrawal+Antriksh+Golf+View+1+Sector+78+Noida+201305"
+              target="_blank" rel="noopener">
+              <iconify-icon icon="lucide:navigation" width="16" height="16" aria-hidden="true"></iconify-icon>
+              Directions
             </a>
           </div>
         </div>
 
-        <div class="map-panel">
-          <div class="map-frame">
-            <iframe
-              title="Map showing Agrawal Clinic, Antriksh Golf View-1, Sector 78, Noida"
-              src="https://www.google.com/maps?q=Antriksh+Golf+View+1%2C+Sector+78%2C+Noida%2C+Uttar+Pradesh+201305&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
+        <figure class="hero-media">
+          <div class="hero-photo">
+            <img src="images/hero-still.jpg"
+              alt="Private medical consultation and examination room representing Agrawal Clinic in Sector 78, Noida"
+              width="1200" height="800">
           </div>
-          <div class="map-bar">
-            <span>Near Sector 101 Metro Station · Sector 78, Noida 201305</span>
-            <a class="inline-link" href="https://maps.google.com/?q=Agrawal+Clinic+Dr+Amit+Agrawal+Antriksh+Golf+View+1+Sector+78+Noida+201305" target="_blank" rel="noopener">Open in Google Maps</a>
-          </div>
-        </div>
+          <figcaption class="hero-caption">
+            <span><strong>Residence Clinic · Tower L-303</strong></span>
+            <span>Appointments via phone &amp; ekacare.com</span>
+          </figcaption>
+        </figure>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section" id="reviews">
-    <div class="wrap">
-      <div class="reviews-head">
+    <section class="section section-alt" id="profile">
+      <div class="wrap">
         <div class="section-head">
-          <h2 class="ico-heading">
-            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>
-            Patient Reviews
-          </h2>
-          <p>Feedback highlights shared by patients visiting Agrawal Clinic in Sector 78, Noida.</p>
+          <h2>Doctor Profile &amp; Clinic Overview</h2>
+          <p>Verified credentials and practice details compiled from Google Business listings and healthcare directories
+            (Practo, Eka Care, Lybrate).</p>
         </div>
 
-        <div class="rating-summary">
-          <div class="rating-score">4.5</div>
-          <div class="rating-detail">
-            <strong>441 Google Reviews</strong>
-            <span>★★★★★ Verified Google rating summary</span>
+        <div class="profile-grid">
+          <article class="profile-card">
+            <h3 class="ico-heading">
+              <iconify-icon icon="lucide:user-round-check" aria-hidden="true"></iconify-icon>
+              Qualifications &amp; Training
+            </h3>
+            <p>Dr. Amit Agrawal practices as a Senior Consultant General Physician and Diabetologist in Sector 78,
+              Noida, with over 20 years of clinical experience across acute general medicine and long-term metabolic
+              care.</p>
+            <ul class="cred-list">
+              <li>
+                <iconify-icon icon="lucide:graduation-cap" aria-hidden="true"></iconify-icon>
+                <span><strong>MBBS, MD (Physician)</strong> - Listed on Practo and healthcare directories</span>
+              </li>
+              <li>
+                <iconify-icon icon="lucide:award" aria-hidden="true"></iconify-icon>
+                <span><strong>Certified Diabetologist &amp; ACLS</strong> - Diploma in Diabetology and Advanced Cardiac
+                  Life Support listed on Eka Care &amp; Lybrate</span>
+              </li>
+              <li>
+                <iconify-icon icon="lucide:building-2" aria-hidden="true"></iconify-icon>
+                <span><strong>Clinical Experience (20+ Years)</strong> - Prior hospital association with Fortis Hospital
+                  noted in public directory profiles</span>
+              </li>
+              <li>
+                <iconify-icon icon="lucide:info" aria-hidden="true"></iconify-icon>
+                <span><strong>Registration Details:</strong> Specific NMC/State Medical Council registration numbers are
+                  not published on open directories; patients may verify directly at the clinic.</span>
+              </li>
+            </ul>
+          </article>
+
+          <aside class="facts-card" aria-label="Clinic visit summary">
+            <h3 class="ico-heading">
+              <iconify-icon icon="lucide:clipboard-list" aria-hidden="true"></iconify-icon>
+              At-a-Glance Visit Details
+            </h3>
+            <dl class="facts-dl">
+              <div class="fact-row">
+                <dt>Consultation Fee</dt>
+                <dd>
+                  ₹800 (Approx.)
+                  <span class="fact-note">Listed on Practo &amp; Lybrate; confirm current fee when booking.</span>
+                </dd>
+              </div>
+              <div class="fact-row">
+                <dt>Clinic Timings</dt>
+                <dd>
+                  Open · Closes 11:30 PM
+                  <span class="fact-note">Extended daily hours (7:00 AM – 11:30 PM listed on directories; call ahead to
+                    confirm slot).</span>
+                </dd>
+              </div>
+              <div class="fact-row">
+                <dt>Appointments</dt>
+                <dd>
+                  <a class="inline-link" href="https://www.eka.care/" target="_blank" rel="noopener">ekacare.com</a> or
+                  Call
+                  <span class="fact-note">Direct desk &amp; phone booking at <a class="inline-link"
+                      href="tel:+918527312555">085273 12555</a>.</span>
+                </dd>
+              </div>
+              <div class="fact-row">
+                <dt>Nearest Metro</dt>
+                <dd>Sector 101 Metro Station</dd>
+              </div>
+              <div class="fact-row">
+                <dt>Society Entry</dt>
+                <dd>Gate-1 · Antriksh Golf View-1, Tower L, 3rd Floor, L-303</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="specialties">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Clinical Specialties &amp; Conditions Treated</h2>
+          <p>Focused adult and family primary care organized across acute illnesses, chronic metabolic conditions, and
+            digestive or general health concerns.</p>
+        </div>
+
+        <div class="spec-grid">
+          <article class="spec-col">
+            <h3 class="ico-heading">
+              <iconify-icon icon="lucide:thermometer" aria-hidden="true"></iconify-icon>
+              Acute &amp; Infectious Care
+            </h3>
+            <p>Prompt evaluation and symptom management for seasonal fevers, respiratory infections, and minor injuries.
+            </p>
+            <ul class="spec-list">
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Viral &amp; seasonal fever
+                  management</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Common cold, cough &amp;
+                  throat infections</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Pneumonia &amp; chest
+                  infections</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Urinary tract infections
+                  (UTIs)</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Minor cuts &amp; wound
+                  care</span></li>
+            </ul>
+          </article>
+
+          <article class="spec-col">
+            <h3 class="ico-heading">
+              <iconify-icon icon="lucide:activity" aria-hidden="true"></iconify-icon>
+              Chronic &amp; Diabetology Care
+            </h3>
+            <p>Structured monitoring and medication management for blood sugar, blood pressure, and breathing
+              conditions.</p>
+            <ul class="spec-list">
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Type 2 diabetes &amp;
+                  glycemic monitoring</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Hypertension &amp;
+                  cardiovascular risk care</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Asthma &amp; COPD
+                  management</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Routine preventive health
+                  evaluations</span></li>
+            </ul>
+          </article>
+
+          <article class="spec-col">
+            <h3 class="ico-heading">
+              <iconify-icon icon="lucide:stethoscope" aria-hidden="true"></iconify-icon>
+              Digestive &amp; General Medicine
+            </h3>
+            <p>Diagnostic workup and practical treatment plans for everyday gastrointestinal and general medical
+              complaints.</p>
+            <ul class="spec-list">
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Stomach disorders &amp;
+                  IBS</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Loose motion &amp; hydration
+                  support</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Body weakness &amp; fatigue
+                  evaluation</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>General pain
+                  management</span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="location">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Consultation Hours &amp; Clinic Location</h2>
+          <p>Located inside Antriksh Golf View-1 Society in Sector 78, Noida, with extended evening availability until
+            11:30 PM.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card">
+            <div>
+              <h3 class="ico-heading">
+                <iconify-icon icon="lucide:clock-3" aria-hidden="true"></iconify-icon>
+                Consultation Schedule
+              </h3>
+              <table class="hours-list">
+                <tbody>
+                  <tr>
+                    <th>Google Listing</th>
+                    <td>Open · Closes 11:30 PM</td>
+                  </tr>
+                  <tr>
+                    <th>Monday – Sunday</th>
+                    <td>7:00 AM – 11:30 PM (Directory hours; confirm slot by call)</td>
+                  </tr>
+                  <tr>
+                    <th>Online Booking</th>
+                    <td>Appointments available via <a class="inline-link" href="https://www.eka.care/" target="_blank"
+                        rel="noopener">ekacare.com</a></td>
+                  </tr>
+                  <tr>
+                    <th>Clinic Phone</th>
+                    <td><a class="inline-link" href="tel:+918527312555">085273 12555</a></td>
+                  </tr>
+                </tbody>
+              </table>
+
+              <div class="entry-guide">
+                <strong>Visitor Entry Guide:</strong> Enter Antriksh Golf View-1 Society from <strong>Gate-1</strong>
+                (near Sector 101 Metro Station) and take the lift in <strong>Tower L</strong> to the <strong>3rd Floor,
+                  Flat L-303</strong> (Residence Clinic).
+              </div>
+            </div>
+
+            <div class="visit-actions">
+              <a class="btn btn-primary" href="tel:+918527312555">
+                <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
+                Call 085273 12555
+              </a>
+              <a class="btn btn-tonal" href="https://www.eka.care/" target="_blank" rel="noopener">
+                <iconify-icon icon="lucide:calendar-check" width="16" height="16" aria-hidden="true"></iconify-icon>
+                Book on Eka Care
+              </a>
+            </div>
+          </div>
+
+          <div class="map-panel">
+            <div class="map-frame">
+              <iframe title="Map showing Agrawal Clinic, Antriksh Golf View-1, Sector 78, Noida"
+                src="https://www.google.com/maps?q=Antriksh+Golf+View+1%2C+Sector+78%2C+Noida%2C+Uttar+Pradesh+201305&output=embed"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+              </iframe>
+            </div>
+            <div class="map-bar">
+              <span>Near Sector 101 Metro Station · Sector 78, Noida 201305</span>
+              <a class="inline-link"
+                href="https://maps.google.com/?q=Agrawal+Clinic+Dr+Amit+Agrawal+Antriksh+Golf+View+1+Sector+78+Noida+201305"
+                target="_blank" rel="noopener">Open in Google Maps</a>
+            </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <div class="review-grid">
-        <article class="review-card">
-          <div>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“I am thrilled with the diagnostic service at Agrawal Clinic.”</blockquote>
+    <section class="section" id="reviews">
+      <div class="wrap">
+        <div class="reviews-head">
+          <div class="section-head">
+            <h2 class="ico-heading">
+              <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+              </svg>
+              Patient Reviews
+            </h2>
+            <p>Feedback highlights shared by patients visiting Agrawal Clinic in Sector 78, Noida.</p>
           </div>
-          <cite>
-            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>
-            Google Review Summary
-          </cite>
-        </article>
 
-        <article class="review-card">
-          <div>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“The clinic's reassuring atmosphere made me feel supported and valued.”</blockquote>
+          <div class="rating-summary">
+            <div class="rating-score">4.5</div>
+            <div class="rating-detail">
+              <strong>441 Google Reviews</strong>
+              <span>★★★★★ Verified Google rating summary</span>
+            </div>
           </div>
-          <cite>
-            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>
-            Google Review Summary
-          </cite>
-        </article>
+        </div>
 
-        <article class="review-card">
-          <div>
-            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
-            <blockquote>“Good man good place Very good doctor God bless them all God bless you all”</blockquote>
-          </div>
-          <cite>
-            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z"/><path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z"/><path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z"/><path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z"/></svg>
-            Google Review Summary
-          </cite>
-        </article>
+        <div class="review-grid">
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>“I am thrilled with the diagnostic service at Agrawal Clinic.”</blockquote>
+            </div>
+            <cite>
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+              </svg>
+              Google Review Summary
+            </cite>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>“The clinic's reassuring atmosphere made me feel supported and valued.”</blockquote>
+            </div>
+            <cite>
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+              </svg>
+              Google Review Summary
+            </cite>
+          </article>
+
+          <article class="review-card">
+            <div>
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <blockquote>“Good man good place Very good doctor God bless them all God bless you all”</blockquote>
+            </div>
+            <cite>
+              <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">
+                <path fill="#4285F4"
+                  d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17Z" />
+                <path fill="#34A853"
+                  d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24Z" />
+                <path fill="#FBBC05"
+                  d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14Z" />
+                <path fill="#EA4335"
+                  d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96Z" />
+              </svg>
+              Google Review Summary
+            </cite>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section section-alt" id="faq">
+    <section class="section section-alt" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+          <p>Practical information on reaching L-303, booking appointments, and verifying consultation fees.</p>
+        </div>
+
+        <div class="faq-list">
+          <details open>
+            <summary>How do I reach Agrawal Clinic inside Antriksh Golf View-1?</summary>
+            <p>Enter Antriksh Golf View-1 Society from Gate-1 (near Sector 101 Metro Station, Sector 78, Noida) and go
+              to Tower L, 3rd Floor, Flat L-303 (Residence Clinic).</p>
+          </details>
+          <details>
+            <summary>What are the clinic timings and late-evening hours?</summary>
+            <p>Google Maps lists the clinic as open until 11:30 PM, and healthcare directories note extended daily hours
+              (7:00 AM – 11:30 PM, Monday to Sunday). Because schedules can vary, please call 085273 12555 before
+              visiting.</p>
+          </details>
+          <details>
+            <summary>What is the consultation fee at Agrawal Clinic?</summary>
+            <p>Healthcare directories (Practo and Lybrate) list an in-clinic consultation fee of approximately ₹800.
+              Please confirm the current fee directly with the clinic at 085273 12555 when scheduling.</p>
+          </details>
+          <details>
+            <summary>How can I book an appointment with Dr. Amit Agrawal?</summary>
+            <p>You can book online through Eka Care (ekacare.com) or call/message the clinic directly at 085273 12555 to
+              confirm same-day availability.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
     <div class="wrap">
-      <div class="section-head">
-        <h2>Frequently Asked Questions</h2>
-        <p>Practical information on reaching L-303, booking appointments, and verifying consultation fees.</p>
-      </div>
-
-      <div class="faq-list">
-        <details open>
-          <summary>How do I reach Agrawal Clinic inside Antriksh Golf View-1?</summary>
-          <p>Enter Antriksh Golf View-1 Society from Gate-1 (near Sector 101 Metro Station, Sector 78, Noida) and go to Tower L, 3rd Floor, Flat L-303 (Residence Clinic).</p>
-        </details>
-        <details>
-          <summary>What are the clinic timings and late-evening hours?</summary>
-          <p>Google Maps lists the clinic as open until 11:30 PM, and healthcare directories note extended daily hours (7:00 AM – 11:30 PM, Monday to Sunday). Because schedules can vary, please call 085273 12555 before visiting.</p>
-        </details>
-        <details>
-          <summary>What is the consultation fee at Agrawal Clinic?</summary>
-          <p>Healthcare directories (Practo and Lybrate) list an in-clinic consultation fee of approximately ₹800. Please confirm the current fee directly with the clinic at 085273 12555 when scheduling.</p>
-        </details>
-        <details>
-          <summary>How can I book an appointment with Dr. Amit Agrawal?</summary>
-          <p>You can book online through Eka Care (ekacare.com) or call/message the clinic directly at 085273 12555 to confirm same-day availability.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <h3>Agrawal Clinic — Dr. Amit Agrawal</h3>
-        <p>General Practitioner, Internal Medicine &amp; Diabetology</p>
-        <p>L-303 (Residence Clinic), Tower L, 3rd Floor, Antriksh Golf View-1 Society (Entry from Gate-1), Near Sector 101 Metro Station, Sector 78, Noida, Uttar Pradesh 201305</p>
-        <p><a href="tel:+918527312555">085273 12555</a></p>
-      </div>
-      <div>
-        <h3>Sections</h3>
-        <div class="foot-links">
-          <a href="#profile">Doctor Profile</a>
-          <a href="#specialties">Clinical Specialties</a>
-          <a href="#location">Hours &amp; Location</a>
-          <a href="#reviews">Patient Reviews</a>
-          <a href="#faq">FAQ</a>
+      <div class="foot-grid">
+        <div>
+          <h3>Agrawal Clinic - Dr. Amit Agrawal</h3>
+          <p>General Practitioner, Internal Medicine &amp; Diabetology</p>
+          <p>L-303 (Residence Clinic), Tower L, 3rd Floor, Antriksh Golf View-1 Society (Entry from Gate-1), Near Sector
+            101 Metro Station, Sector 78, Noida, Uttar Pradesh 201305</p>
+          <p><a href="tel:+918527312555">085273 12555</a></p>
+        </div>
+        <div>
+          <h3>Sections</h3>
+          <div class="foot-links">
+            <a href="#profile">Doctor Profile</a>
+            <a href="#specialties">Clinical Specialties</a>
+            <a href="#location">Hours &amp; Location</a>
+            <a href="#reviews">Patient Reviews</a>
+            <a href="#faq">FAQ</a>
+          </div>
+        </div>
+        <div>
+          <h3>Appointments &amp; Hours</h3>
+          <p>Open · Closes 11:30 PM</p>
+          <p>Online booking via <a href="https://www.eka.care/" target="_blank" rel="noopener">ekacare.com</a></p>
+          <p>Please call ahead to confirm slot timing and fees.</p>
         </div>
       </div>
-      <div>
-        <h3>Appointments &amp; Hours</h3>
-        <p>Open · Closes 11:30 PM</p>
-        <p>Online booking via <a href="https://www.eka.care/" target="_blank" rel="noopener">ekacare.com</a></p>
-        <p>Please call ahead to confirm slot timing and fees.</p>
+      <div class="foot-bottom">
+        <span>Preview website for Agrawal Clinic - Dr. Amit Agrawal, Sector 78, Noida</span>
+        <span>Information compiled from Google Maps and public healthcare directories; verify registration &amp; fees at
+          the clinic.</span>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>Preview website for Agrawal Clinic — Dr. Amit Agrawal, Sector 78, Noida</span>
-      <span>Information compiled from Google Maps and public healthcare directories; verify registration &amp; fees at the clinic.</span>
-    </div>
+  </footer>
+
+  <div class="mobile-bar" role="navigation" aria-label="Quick clinic actions">
+    <a class="btn btn-primary" href="tel:+918527312555">
+      <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
+      Call
+    </a>
+    <a class="btn btn-whatsapp"
+      href="https://api.whatsapp.com/send/?phone=%2B918527312555&text=Hello%20Dr.%20Amit%20Agrawal%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Agrawal%20Clinic."
+      target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+        <path
+          d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z" />
+      </svg>
+      WhatsApp
+    </a>
+    <a class="btn btn-tonal"
+      href="https://maps.google.com/?q=Agrawal+Clinic+Dr+Amit+Agrawal+Antriksh+Golf+View+1+Sector+78+Noida+201305"
+      target="_blank" rel="noopener">
+      <iconify-icon icon="lucide:navigation" width="16" height="16" aria-hidden="true"></iconify-icon>
+      Directions
+    </a>
   </div>
-</footer>
 
-<div class="mobile-bar" role="navigation" aria-label="Quick clinic actions">
-  <a class="btn btn-primary" href="tel:+918527312555">
-    <iconify-icon icon="lucide:phone" width="16" height="16" aria-hidden="true"></iconify-icon>
-    Call
-  </a>
-  <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B918527312555&text=Hello%20Dr.%20Amit%20Agrawal%2C%20I%20would%20like%20to%20book%20a%20consultation%20at%20Agrawal%20Clinic." target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg>
-    WhatsApp
-  </a>
-  <a class="btn btn-tonal" href="https://maps.google.com/?q=Agrawal+Clinic+Dr+Amit+Agrawal+Antriksh+Golf+View+1+Sector+78+Noida+201305" target="_blank" rel="noopener">
-    <iconify-icon icon="lucide:navigation" width="16" height="16" aria-hidden="true"></iconify-icon>
-    Directions
-  </a>
-</div>
+  <script>
+    (() => {
+      const toggle = document.getElementById("menuToggle");
+      const subnav = document.getElementById("clinicSubnav");
+      if (!toggle || !subnav) return;
 
-<script>
-  (() => {
-    const toggle = document.getElementById("menuToggle");
-    const subnav = document.getElementById("clinicSubnav");
-    if (!toggle || !subnav) return;
-
-    toggle.addEventListener("click", () => {
-      const expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!expanded));
-      subnav.classList.toggle("is-open", !expanded);
-    });
-
-    subnav.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        if (window.innerWidth <= 960) {
-          toggle.setAttribute("aria-expanded", "false");
-          subnav.classList.remove("is-open");
-        }
+      toggle.addEventListener("click", () => {
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!expanded));
+        subnav.classList.toggle("is-open", !expanded);
       });
-    });
-  })();
-</script>
+
+      subnav.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          if (window.innerWidth <= 960) {
+            toggle.setAttribute("aria-expanded", "false");
+            subnav.classList.remove("is-open");
+          }
+        });
+      });
+    })();
+  </script>
 </body>
+
 </html>

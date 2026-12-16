@@ -287,9 +287,11 @@
       .grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
+
       .card.tile-wide {
         flex-direction: column;
       }
+
       .card.tile-wide .thumb {
         flex: none;
         aspect-ratio: 16 / 10;
@@ -303,6 +305,7 @@
       .grid {
         grid-template-columns: 1fr;
       }
+
       .card.tile-hero,
       .card.tile-wide,
       .card.tile-tall {
@@ -531,7 +534,7 @@
         slug.className = "slug";
         slug.textContent = `/${item.slug}/`;
 
-        metaRow.append(tag, slug);
+        // metaRow.append(tag, slug);
 
         const h2 = document.createElement("h2");
         h2.textContent = item.title;

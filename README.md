@@ -1,4 +1,4 @@
-# Web Previews — Usage & Skill Guide
+# Web Previews - Usage & Skill Guide
 
 Static web page previews hosted at `https://devravik.github.io/previews/`, built using the `preview-generator` skill and governed by [AGENTS.md](AGENTS.md).
 

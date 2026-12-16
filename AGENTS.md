@@ -1,6 +1,6 @@
-# Previews Workspace — Engineering & UI Quality Rules
+# Previews Workspace - Engineering & UI Quality Rules
 
-This repository hosts static single-page web previews for local businesses, clinics, and professionals. Every preview must look like a **bespoke, domain-authentic website**—never a generic AI-generated landing page.
+This repository hosts static single-page web previews for local businesses, clinics, and professionals. Every preview must look like a **bespoke, domain-authentic website**-never a generic AI-generated landing page.
 
 ## 1. Anti-AI-Slop Rules (Strict)
 
