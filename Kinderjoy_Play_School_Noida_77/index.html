@@ -140,7 +140,7 @@
     gap: 8px;
     padding: 11px 18px;
     min-block-size: 44px;
-    border-radius: 12px;
+    border-radius: 999px;
     font-weight: 600;
     font-size: 0.92rem;
     white-space: nowrap;
@@ -216,45 +216,68 @@
     position: absolute;
     left: 10px;
     bottom: 10px;
-    background: rgba(23, 43, 77, 0.84);
-    color: #fff;
+    background: rgba(255, 253, 248, 0.92);
+    backdrop-filter: blur(8px);
+    color: var(--navy);
     font-size: 0.76rem;
-    font-weight: 600;
-    padding: 4px 10px;
+    font-weight: 700;
+    padding: 5px 12px;
     border-radius: 999px;
+    box-shadow: 0 2px 8px rgba(23, 43, 77, 0.12);
   }
 
-  /* Visual Campus & Activity Gallery */
+  /* Modern Bento Campus & Activity Gallery */
   .gallery-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(12, 1fr);
     gap: 18px;
   }
   .gal-card {
-    background: #fff;
-    border-radius: var(--radius-lg);
+    position: relative;
+    border-radius: 22px;
     overflow: hidden;
-    box-shadow: var(--shadow-sm);
+    min-height: 280px;
+    background: #e2e8f0;
+    box-shadow: var(--shadow-md);
+    grid-column: span 6;
+  }
+  .gal-card.gal-wide { grid-column: span 7; }
+  .gal-card.gal-narrow { grid-column: span 5; }
+  .gal-img { position: absolute; inset: 0; }
+  .gal-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.35s ease; }
+  .gal-card:hover .gal-img img { transform: scale(1.04); }
+  .gal-body {
+    position: relative;
+    z-index: 2;
+    height: 100%;
     display: flex;
     flex-direction: column;
+    justify-content: flex-end;
+    padding: 24px;
+    background: linear-gradient(180deg, rgba(15, 29, 54, 0) 35%, rgba(15, 29, 54, 0.82) 100%);
+    color: #fff;
   }
-  .gal-img { aspect-ratio: 4/3; overflow: hidden; background: #e2e8f0; }
-  .gal-body { padding: 16px 18px; }
-  .gal-body h3 { font-size: 1rem; margin-bottom: 4px; }
-  .gal-body p { font-size: 0.86rem; color: var(--ink-soft); }
+  .gal-body h3 { font-size: 1.18rem; color: #fff; margin-bottom: 4px; }
+  .gal-body p { font-size: 0.9rem; color: rgba(255, 255, 255, 0.88); max-width: 42ch; }
 
   /* Programs Grid */
   .prog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
   .prog-card {
     background: #fff;
-    border-radius: var(--radius-lg);
-    padding: 24px;
+    border-radius: 22px;
+    padding: 26px;
     box-shadow: var(--shadow-sm);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    gap: 16px;
+    gap: 18px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
+  .prog-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+  .prog-coral { background: #fef4ef; }
+  .prog-sky { background: #eff6ff; }
+  .prog-sun { background: #fef9e7; }
+  .prog-sage { background: #eef8f4; }
   .prog-card h3 { font-size: 1.14rem; margin-bottom: 8px; }
   .prog-card p { font-size: 0.92rem; color: var(--ink-soft); }
   .prog-tag {
@@ -378,7 +401,8 @@
     .nav-links, .nav-call { display: none; }
     .menu-toggle { display: inline-flex; }
     .hero-grid, .visit-grid, .split-grid { grid-template-columns: 1fr; }
-    .gallery-grid, .prog-grid { grid-template-columns: repeat(2, 1fr); }
+    .prog-grid { grid-template-columns: repeat(2, 1fr); }
+    .gal-card, .gal-card.gal-wide, .gal-card.gal-narrow { grid-column: span 6; min-height: 240px; }
     .review-grid { grid-template-columns: 1fr; }
   }
   @media (max-width: 640px) {
@@ -387,6 +411,7 @@
     .hero { padding: 34px 0 44px; }
     .hero-actions .btn { flex: 1 1 100%; }
     .gallery-grid, .prog-grid, .foot-grid { grid-template-columns: 1fr; }
+    .gal-card, .gal-card.gal-wide, .gal-card.gal-narrow { grid-column: auto; min-height: 230px; }
     .mobile-bar { display: flex; }
     body { padding-bottom: 72px; }
   }
@@ -452,7 +477,7 @@
             Opens 8:30 AM · Ages 1.5 – 6 Yrs
           </span>
         </div>
-        <h1>Kinderjoy Play School and Day Care</h1>
+        <h1>Kinderjoy Play School <span style="color:var(--primary)">and Day Care</span></h1>
         <p class="hero-role">Preschool, Early Childhood Learning &amp; Day Care · Sector 77, Noida</p>
         <p class="hero-bio">Neighborhood preschool and supervised day care center inside Prateek Wisteria, Sector 77, Noida, offering Playgroup, Nursery, Kindergarten, creative painting, fun learning activities, and summer camp.</p>
         <div class="hero-address">
@@ -500,7 +525,7 @@
         <p>A look at the everyday environment: bright classrooms, arts and crafts, sensory play corners, and active outdoor play.</p>
       </div>
       <div class="gallery-grid">
-        <article class="gal-card">
+        <article class="gal-card gal-wide">
           <div class="gal-img">
             <img src="images/hero-still.jpg" alt="Child-friendly preschool classroom interior" width="600" height="450" loading="lazy">
           </div>
@@ -509,7 +534,7 @@
             <p>Child-sized seating, sunlit rooms, and organized learning stations.</p>
           </div>
         </article>
-        <article class="gal-card">
+        <article class="gal-card gal-narrow">
           <div class="gal-img">
             <img src="images/gallery-1.jpg" alt="Children painting and doing art activities" width="600" height="450" loading="lazy">
           </div>
@@ -518,7 +543,7 @@
             <p>Guided color exploration, brushwork, and fine-motor craft projects.</p>
           </div>
         </article>
-        <article class="gal-card">
+        <article class="gal-card gal-narrow">
           <div class="gal-img">
             <img src="images/gallery-2.jpg" alt="Wooden Montessori learning blocks and toys" width="600" height="450" loading="lazy">
           </div>
@@ -527,7 +552,7 @@
             <p>Tactile wooden toys, puzzles, and early numeracy discovery.</p>
           </div>
         </article>
-        <article class="gal-card">
+        <article class="gal-card gal-wide">
           <div class="gal-img">
             <img src="images/gallery-3.jpg" alt="Outdoor children play area and playground" width="600" height="450" loading="lazy">
           </div>
@@ -547,28 +572,28 @@
         <p>Age-appropriate early childhood programs and supervised day care for children aged roughly 1.5 to 6 years.</p>
       </div>
       <div class="prog-grid">
-        <article class="prog-card">
+        <article class="prog-card prog-coral">
           <div>
             <h3 class="ico-heading"><iconify-icon icon="lucide:shapes" aria-hidden="true"></iconify-icon> Playgroup</h3>
             <p>Gentle first-school transition focused on sensory play, motor coordination, sharing, and interactive routines.</p>
           </div>
           <span class="prog-tag tag-coral">Early Years</span>
         </article>
-        <article class="prog-card">
+        <article class="prog-card prog-sky">
           <div>
             <h3 class="ico-heading"><iconify-icon icon="lucide:book-open" aria-hidden="true"></iconify-icon> Nursery</h3>
             <p>Foundational storytelling, songs, early phonics readiness, number recognition, and hands-on classroom discovery.</p>
           </div>
           <span class="prog-tag tag-sky">Foundation</span>
         </article>
-        <article class="prog-card">
+        <article class="prog-card prog-sun">
           <div>
             <h3 class="ico-heading"><iconify-icon icon="lucide:sparkles" aria-hidden="true"></iconify-icon> Kindergarten (KG)</h3>
             <p>Structured pre-writing, early math concepts, communication skills, and confidence building for formal schooling.</p>
           </div>
           <span class="prog-tag tag-sun">School Readiness</span>
         </article>
-        <article class="prog-card">
+        <article class="prog-card prog-sage">
           <div>
             <h3 class="ico-heading"><iconify-icon icon="lucide:home" aria-hidden="true"></iconify-icon> Day Care</h3>
             <p>Supervised, homelike care for children of working parents with structured play, rest routines, and caring staff.</p>
