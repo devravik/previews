@@ -4,7 +4,15 @@
     "title": "Dr. Khushboo Singh Clinic",
     "category": "Medical Clinic",
     "description": "General Physician, Family Medicine Specialist & Diabetologist in Sector 116, Noida - credentials, specialties, timings, fees, and map.",
-    "thumbnail": "Dr_Khushboo_Singh/images/hero-still.png",
+    "thumbnail": "Dr_Khushboo_Singh/images/hero-still.jpg",
     "thumbnailAlt": "Preview thumbnail for Dr. Khushboo Singh Clinic website"
+  },
+  {
+    "slug": "Dr_Rajan_Jaiswal",
+    "title": "Dr. Rajan Jaiswal — Advance Poly Clinic",
+    "category": "Medical Clinic",
+    "description": "General Physician, Family Physician & Diabetologist in Sector 77, Noida — credentials, 21 services, ECG & Path Care, timings, and ₹600 fee.",
+    "thumbnail": "Dr_Rajan_Jaiswal/images/hero-still.jpg",
+    "thumbnailAlt": "Preview thumbnail for Dr. Rajan Jaiswal — Advance Poly Clinic & Path Care website"
   }
 ]
