@@ -1075,7 +1075,16 @@
         border: 1px solid ButtonText;
       }
     }
-  </style>
+    /* mobile-hardened */
+  @media (max-width: 720px) {
+    .nav, .masthead-inner, .main-nav { min-block-size: 60px; padding-top: 8px; padding-bottom: 8px; gap: 10px; }
+    .brand-mark { width: 34px; height: 34px; flex: 0 0 34px; font-size: 0.88rem; }
+    .brand-text strong, .masthead-title strong, .brand-lockup strong { font-size: 0.92rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .brand-text span, .masthead-title span { display: none; }
+    header .btn { padding: 8px 14px; min-block-size: 38px; font-size: 0.84rem; white-space: nowrap; }
+    .hero-actions .btn { padding: 11px 12px; font-size: 0.85rem; white-space: nowrap; }
+  }
+</style>
 
   <script type="application/ld+json">
 {
