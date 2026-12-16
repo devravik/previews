@@ -73,11 +73,20 @@
   },
   {
     "slug": "Dr_Rajni_Dhingra",
-    "title": "Dr. Rajni Dhingra — Pediatrician",
+    "title": "Dr. Rajni Dhingra - Pediatrician",
     "category": "Pediatrics & Child Care",
     "tile": "standard",
     "description": "Senior Child Consultant & Pediatrician (MBBS, DNB Pediatrics) at Minocha Clinic, Civitech Sampriti, Sector 77, Noida. 5.0★ (30 Google reviews).",
     "thumbnail": "Dr_Rajni_Dhingra/images/hero-still.jpg",
     "thumbnailAlt": "Preview thumbnail for Dr. Rajni Dhingra pediatric clinic website"
+  },
+  {
+    "slug": "Dr_Sugandh_Aggarwal",
+    "title": "Dr. Sugandh Aggarwal",
+    "category": "Pediatric Surgery",
+    "tile": "standard",
+    "description": "Paediatric & Neonatal Surgeon (MBBS, DNB Paediatric Surgery) at Virtue Clinic, Ajnara Central Plaza, Sector 74, Noida. 5.0★ (277 Google reviews).",
+    "thumbnail": "Dr_Sugandh_Aggarwal/images/hero-still.jpg",
+    "thumbnailAlt": "Preview thumbnail for Dr. Sugandh Aggarwal pediatric surgery clinic website"
   }
 ]
