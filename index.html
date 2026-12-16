@@ -1,282 +1,451 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Previews — Ravi K. Gupta | Senior Backend Engineer</title>
-<meta name="description" content="Live web page previews curated by Ravi K. Gupta — Senior Backend Engineer based in Delhi, India.">
-<meta name="author" content="Ravi K. Gupta">
-<meta property="og:title" content="Previews — Ravi K. Gupta">
-<meta property="og:description" content="Live web page previews hosted on GitHub Pages by Ravi K. Gupta.">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://devravik.github.io/avatar.png">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23090A0F'/><path d='M30 70 V30 H55 C65 30 70 35 70 42 C70 49 65 54 55 54 H30 M50 54 L70 70' stroke='%23F08A5D' stroke-width='10' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
-<style>
-  :root {
-    --bg: #090a0f;
-    --bg-elevated: #11141d;
-    --bg-soft: #171b28;
-    --border-subtle: rgba(240, 138, 93, 0.14);
-    --border-strong: rgba(240, 138, 93, 0.35);
-    --text: #f5f6fa;
-    --muted: #a0a6be;
-    --faint: #636b85;
-    --accent: #f08a5d;
-    --accent-soft: rgba(240, 138, 93, 0.14);
-    --accent-2: #e2b714;
-    --radius-lg: 20px;
-    --radius-md: 14px;
-    --radius-sm: 10px;
-    --shadow-soft: 0 24px 60px rgba(0, 0, 0, 0.7);
-    --shadow-lift: 0 18px 40px rgba(0, 0, 0, 0.6);
-    --maxw: 1120px;
-    --font: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
-    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
-  }
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  html { scroll-behavior: smooth; }
-  body {
-    min-height: 100dvh;
-    font-family: var(--font);
-    background:
-      radial-gradient(1200px 800px at 78% -10%, rgba(124, 244, 255, 0.10), transparent 60%),
-      radial-gradient(1000px 700px at 8% 8%, rgba(167, 139, 250, 0.12), transparent 55%),
-      radial-gradient(1200px 900px at 50% 120%, rgba(91, 139, 255, 0.10), transparent 60%),
-      #06070c;
-    background-attachment: fixed;
-    color: var(--text);
-    line-height: 1.6;
-    display: flex;
-    flex-direction: column;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-  }
-  a { color: inherit; text-decoration: none; }
-  img { display: block; max-width: 100%; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .wrap { max-width: var(--maxw); width: 100%; margin: 0 auto; padding: 0 24px; }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Previews - Ravi K. Gupta | Senior Backend Engineer</title>
+  <meta name="description"
+    content="Live web previews curated by Ravi K. Gupta - Senior Backend Engineer based in Delhi, India.">
+  <meta name="author" content="Ravi K. Gupta">
+  <meta property="og:title" content="Previews - Ravi K. Gupta">
+  <meta property="og:description" content="Live web previews hosted on GitHub Pages by Ravi K. Gupta.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://devravik.github.io/avatar.png">
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23090A0F'/><path d='M30 70 V30 H55 C65 30 70 35 70 42 C70 49 65 54 55 54 H30 M50 54 L70 70' stroke='%23F08A5D' stroke-width='10' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+  <style>
+    :root {
+      --bg: #090a0f;
+      --bg-elevated: #11141d;
+      --bg-soft: #171b28;
+      --border-subtle: rgba(240, 138, 93, 0.14);
+      --border-strong: rgba(240, 138, 93, 0.35);
+      --text: #f5f6fa;
+      --muted: #a0a6be;
+      --faint: #636b85;
+      --accent: #f08a5d;
+      --accent-soft: rgba(240, 138, 93, 0.14);
+      --accent-2: #e2b714;
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --shadow-soft: 0 24px 60px rgba(0, 0, 0, 0.7);
+      --shadow-lift: 0 18px 40px rgba(0, 0, 0, 0.6);
+      --maxw: 1120px;
+      --font: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", sans-serif;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    }
 
-  /* Topbar */
-  .topbar {
-    position: sticky;
-    top: 0;
-    z-index: 50;
-    padding: 14px 0;
-    background: rgba(8, 10, 16, 0.72);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border-bottom: 1px solid var(--border-subtle);
-  }
-  .topbar-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-  }
-  .topbar-brand { display: flex; align-items: center; gap: 12px; min-width: 0; }
-  .topbar-dot {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: radial-gradient(circle at 30% 30%, var(--accent-2), var(--accent));
-    box-shadow: 0 0 12px rgba(240, 138, 93, 0.6);
-    flex-shrink: 0;
-  }
-  .topbar-brand-text { display: flex; flex-direction: column; line-height: 1.25; min-width: 0; }
-  .topbar-name { font-weight: 700; font-size: 0.98rem; color: var(--text); letter-spacing: -0.01em; }
-  .topbar-role { font-size: 0.74rem; color: var(--muted); }
-  .topbar-nav { display: flex; align-items: center; gap: 6px; font-size: 0.84rem; }
-  .topbar-nav a {
-    padding: 8px 14px;
-    border-radius: 999px;
-    color: var(--muted);
-    transition: background 0.15s ease, color 0.15s ease;
-  }
-  .topbar-nav a:hover { background: rgba(255, 255, 255, 0.06); color: var(--text); }
-  .topbar-nav a.accent-pill {
-    background: var(--accent-soft);
-    color: var(--accent);
-    font-weight: 600;
-  }
-  .topbar-nav a.accent-pill:hover { background: rgba(240, 138, 93, 0.22); }
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-  /* Main */
-  main { flex: 1; padding: 64px 0 80px; }
-  .hero { margin-bottom: 48px; max-width: 66ch; }
-  .kicker {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    font-family: var(--mono);
-    font-size: 0.78rem;
-    color: var(--accent);
-    background: var(--accent-soft);
-    border: 1px solid var(--border-subtle);
-    padding: 5px 12px;
-    border-radius: 999px;
-    margin-bottom: 16px;
-  }
-  .hero h1 {
-    font-size: clamp(2rem, 1.5rem + 2.2vw, 3rem);
-    font-weight: 700;
-    line-height: 1.12;
-    letter-spacing: -0.03em;
-    margin-bottom: 12px;
-  }
-  .hero h1 span {
-    background: linear-gradient(90deg, var(--accent), var(--accent-2));
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-  }
-  .hero p { color: var(--muted); font-size: 1.04rem; }
+    html {
+      scroll-behavior: smooth;
+    }
 
-  /* Grid & Cards */
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
-    gap: 24px;
-  }
-  .card {
-    background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg-elevated) 100%);
-    border: 1px solid var(--border-subtle);
-    border-radius: var(--radius-lg);
-    overflow: hidden;
-    box-shadow: var(--shadow-soft);
-    display: flex;
-    flex-direction: column;
-    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-  }
-  .card:hover {
-    transform: translateY(-4px);
-    border-color: var(--border-strong);
-    box-shadow: var(--shadow-lift);
-  }
-  .thumb { aspect-ratio: 16 / 10; overflow: hidden; background: #05070d; border-bottom: 1px solid var(--border-subtle); }
-  .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.3s ease; }
-  .card:hover .thumb img { transform: scale(1.03); }
-  .card-body { padding: 24px; display: flex; flex-direction: column; flex: 1; gap: 10px; }
-  .meta-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
-  .tag {
-    font-family: var(--mono);
-    font-size: 0.74rem;
-    color: var(--accent-2);
-    background: rgba(226, 183, 20, 0.14);
-    padding: 4px 10px;
-    border-radius: 999px;
-  }
-  .slug { font-family: var(--mono); font-size: 0.75rem; color: var(--faint); }
-  .card-body h2 { font-size: 1.24rem; font-weight: 700; letter-spacing: -0.015em; color: var(--text); }
-  .card-body p { color: var(--muted); font-size: 0.92rem; flex: 1; }
-  .card-actions { display: flex; gap: 10px; margin-top: 10px; }
-  .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 10px 18px;
-    min-block-size: 42px;
-    border-radius: var(--radius-sm);
-    font-weight: 600;
-    font-size: 0.88rem;
-    transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease, border-color 0.15s ease;
-  }
-  .btn-primary {
-    background: linear-gradient(90deg, var(--accent), var(--accent-2));
-    color: #090a0f;
-  }
-  .btn-primary:hover { opacity: 0.92; transform: translateY(-1px); }
-  .btn-ghost {
-    border: 1px solid var(--border-subtle);
-    color: var(--text);
-    background: rgba(255, 255, 255, 0.03);
-  }
-  .btn-ghost:hover { border-color: var(--border-strong); background: rgba(255, 255, 255, 0.06); }
+    body {
+      min-height: 100dvh;
+      font-family: var(--font);
+      background:
+        radial-gradient(1200px 800px at 78% -10%, rgba(124, 244, 255, 0.10), transparent 60%),
+        radial-gradient(1000px 700px at 8% 8%, rgba(167, 139, 250, 0.12), transparent 55%),
+        radial-gradient(1200px 900px at 50% 120%, rgba(91, 139, 255, 0.10), transparent 60%),
+        #06070c;
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
 
-  /* Footer */
-  footer {
-    border-top: 1px solid var(--border-subtle);
-    padding: 24px 0;
-    font-size: 0.84rem;
-    color: var(--muted);
-  }
-  .foot-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-    flex-wrap: wrap;
-  }
-  .foot-links { display: flex; gap: 18px; }
-  .foot-links a:hover { color: var(--accent); }
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
 
-  @media (max-width: 640px) {
-    .topbar-role { display: none; }
-    main { padding: 44px 0 60px; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    * { transition: none !important; }
-  }
-</style>
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    .wrap {
+      max-width: var(--maxw);
+      width: 100%;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      padding: 14px 0;
+      background: rgba(8, 10, 16, 0.72);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .topbar-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .topbar-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, var(--accent-2), var(--accent));
+      box-shadow: 0 0 12px rgba(240, 138, 93, 0.6);
+      flex-shrink: 0;
+    }
+
+    .topbar-brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+      min-width: 0;
+    }
+
+    .topbar-name {
+      font-weight: 700;
+      font-size: 0.98rem;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
+
+    .topbar-role {
+      font-size: 0.74rem;
+      color: var(--muted);
+    }
+
+    .topbar-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.84rem;
+    }
+
+    .topbar-nav a {
+      padding: 8px 14px;
+      border-radius: 999px;
+      color: var(--muted);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .topbar-nav a:hover {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+    }
+
+    .topbar-nav a.accent-pill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .topbar-nav a.accent-pill:hover {
+      background: rgba(240, 138, 93, 0.22);
+    }
+
+    /* Main */
+    main {
+      flex: 1;
+      padding: 64px 0 80px;
+    }
+
+    .hero {
+      margin-bottom: 48px;
+      max-width: 66ch;
+    }
+
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--mono);
+      font-size: 0.78rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid var(--border-subtle);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 1.5rem + 2.2vw, 3rem);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.03em;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+
+    /* Grid & Cards */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: linear-gradient(180deg, var(--bg-soft) 0%, var(--bg-elevated) 100%);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-lift);
+    }
+
+    .thumb {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: #05070d;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .thumb img {
+      transform: scale(1.03);
+    }
+
+    .card-body {
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .tag {
+      font-family: var(--mono);
+      font-size: 0.74rem;
+      color: var(--accent-2);
+      background: rgba(226, 183, 20, 0.14);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .slug {
+      font-family: var(--mono);
+      font-size: 0.75rem;
+      color: var(--faint);
+    }
+
+    .card-body h2 {
+      font-size: 1.24rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--text);
+    }
+
+    .card-body p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      flex: 1;
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      min-block-size: 42px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      font-size: 0.88rem;
+      transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      color: #090a0f;
+    }
+
+    .btn-primary:hover {
+      opacity: 0.92;
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost {
+      border: 1px solid var(--border-subtle);
+      color: var(--text);
+      background: rgba(255, 255, 255, 0.03);
+    }
+
+    .btn-ghost:hover {
+      border-color: var(--border-strong);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 24px 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    .foot-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .foot-links {
+      display: flex;
+      gap: 18px;
+    }
+
+    .foot-links a:hover {
+      color: var(--accent);
+    }
+
+    @media (max-width: 640px) {
+      .topbar-role {
+        display: none;
+      }
+
+      main {
+        padding: 44px 0 60px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        transition: none !important;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header class="topbar">
-  <div class="wrap topbar-inner">
-    <a class="topbar-brand" href="https://devravik.github.io/">
-      <span class="topbar-dot" aria-hidden="true"></span>
-      <span class="topbar-brand-text">
-        <span class="topbar-name">Ravi K. Gupta</span>
-        <span class="topbar-role">Senior Backend Engineer · Delhi, India</span>
-      </span>
-    </a>
-    <nav class="topbar-nav" aria-label="Links">
-      <a href="https://devravik.github.io/">Portfolio</a>
-      <a href="https://www.linkedin.com/in/ravi-k-dev" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="accent-pill" href="https://devravik.github.io/assets/Ravi-K-Gupta-Resume.pdf" download="Ravi-K-Gupta-Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-  <div class="wrap">
-    <section class="hero">
-      <span class="kicker">devravik.github.io/previews</span>
-      <h1>Web Page <span>Previews</span></h1>
-      <p>Hosted static web page previews and client drafts by Ravi K. Gupta.</p>
-    </section>
-
-    <section aria-label="Available Previews">
-      <div class="grid">
-        <article class="card">
-          <a class="thumb" href="Dr_Khushboo_Singh/">
-            <img src="Dr_Khushboo_Singh/images/hero-still.png" alt="Preview thumbnail for Dr. Khushboo Singh Clinic website" width="800" height="500" loading="lazy">
-          </a>
-          <div class="card-body">
-            <div class="meta-row">
-              <span class="tag">Medical Clinic</span>
-              <span class="slug">/Dr_Khushboo_Singh/</span>
-            </div>
-            <h2>Dr. Khushboo Singh Clinic</h2>
-            <p>General Physician, Family Medicine Specialist &amp; Diabetologist in Sector 116, Noida — credentials, specialties, timings, fees, and map.</p>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="Dr_Khushboo_Singh/">Open Preview →</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-  </div>
-</main>
-
-<footer>
-  <div class="wrap foot-inner">
-    <span>© 2026 Ravi K. Gupta · Hosted on GitHub Pages</span>
-    <div class="foot-links">
-      <a href="https://devravik.github.io/">devravik.github.io</a>
-      <a href="https://github.com/devravik" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://www.linkedin.com/in/ravi-k-dev" target="_blank" rel="noopener">LinkedIn</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="topbar-brand" href="https://devravik.github.io/">
+        <span class="topbar-dot" aria-hidden="true"></span>
+        <span class="topbar-brand-text">
+          <span class="topbar-name">Ravi K. Gupta</span>
+          <span class="topbar-role">Senior Backend Engineer · Delhi, India</span>
+        </span>
+      </a>
+      <nav class="topbar-nav" aria-label="Links">
+        <a href="https://devravik.github.io/">Portfolio</a>
+        <a href="https://www.linkedin.com/in/ravi-k-dev" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="accent-pill" href="https://devravik.github.io/assets/Ravi-K-Gupta-Resume.pdf"
+          download="Ravi-K-Gupta-Resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+      </nav>
     </div>
-  </div>
-</footer>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <span class="kicker">devravik.github.io/previews</span>
+        <h1>Web Page <span>Previews</span></h1>
+        <p>Hosted static web page previews and client drafts by Ravi K. Gupta.</p>
+      </section>
+
+      <section aria-label="Available Previews">
+        <div class="grid">
+          <article class="card">
+            <a class="thumb" href="Dr_Khushboo_Singh/" target="_blank" rel="noopener">
+              <img src="Dr_Khushboo_Singh/images/hero-still.png"
+                alt="Preview thumbnail for Dr. Khushboo Singh Clinic website" width="800" height="500" loading="lazy">
+            </a>
+            <div class="card-body">
+              <div class="meta-row">
+                <span class="tag">Medical Clinic</span>
+                <span class="slug">/Dr_Khushboo_Singh/</span>
+              </div>
+              <h2>Dr. Khushboo Singh Clinic</h2>
+              <p>General Physician, Family Medicine Specialist &amp; Diabetologist in Sector 116, Noida - credentials,
+                specialties, timings, fees, and map.</p>
+              <div class="card-actions">
+                <a class="btn btn-primary" href="Dr_Khushboo_Singh/" target="_blank" rel="noopener">Open Preview →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap foot-inner">
+      <span>© 2026 Ravi K. Gupta · Hosted on GitHub Pages</span>
+      <div class="foot-links">
+        <a href="https://devravik.github.io/">devravik.github.io</a>
+        <a href="https://github.com/devravik" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/ravi-k-dev" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
 </body>
+
 </html>
