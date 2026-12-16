@@ -1,0 +1,47 @@
+# Previews Workspace — Engineering & UI Quality Rules
+
+This repository hosts static single-page web previews for local businesses, clinics, and professionals. Every preview must look like a **bespoke, domain-authentic website**—never a generic AI-generated landing page.
+
+## 1. Anti-AI-Slop Rules (Strict)
+
+### Visual & Layout Restraint
+- **No unnecessary grey borders:** Do not wrap every card, section, image, or table in `1px solid #cbd5e1` boxes. Use **tonal surface contrast** (`#ffffff` vs. `#f4f8fc`) and subtle layered shadows (`0 1px 3px rgba(11,34,57,0.05), 0 6px 18px -8px rgba(11,34,57,0.08)`).
+- **No icon backdrops:** Never place icons inside tinted square/circle boxes (`.ico-chip`, `.q-stat-ico`, `.diag-ico`). Embed icons **inline** directly inside headings, labels, or buttons (`width: 1em; height: 1em; vertical-align: -0.125em; flex-shrink: 0`).
+- **No decorative template clichés:**
+  - No `01`, `02`, `03`, `04` giant serif numbers on service cards.
+  - No `::before` dash eyebrows above every `<h2>`.
+  - No ambient radial gradient blobs behind light sections.
+  - No redundant post-hero stat strips that repeat hero metadata.
+  - No stacked full-bleed dark CTA bands directly above a dark footer.
+  - No buzzword pill rows below testimonials.
+- **No repetitive clones:** Each preview in the same domain (e.g., multiple doctors) must use a **distinct page structure** tailored to its actual data (e.g., single-clinic asymmetric hero vs. dual-branch comparison + filterable services vs. compact residential clinic schedule), rather than cloning the exact same layout.
+
+### Copy & Content Integrity
+- **Never invent facts:** Only publish verified degrees, registration numbers, hospital affiliations, fees, timings, and reviews found in the user's input or verified web search results. If a fee or degree is not publicly listed, state clearly to confirm with the clinic rather than fabricating it.
+- **Cut AI prose:** Avoid em-dash-heavy marketing fluff (`"Care that looks for the cause, not just the symptom"`), vague superlatives, and repetitive filler. Write concise, practical, scannable copy.
+
+## 2. Taxonomy & Domain Language
+- Match headings and navigation to real-world domain taxonomy:
+  - **Medical / Doctor:** `Doctor Profile`, `Qualifications & Training`, `Clinical Specialties`, `Conditions Treated`, `Consultation Hours`, `Clinic Location`, `Patient Reviews`, `FAQ` (avoid generic SaaS labels like `Features`, `Solutions`, `Patient Voices`).
+  - **Local Business:** Use the industry's actual service and booking terminology.
+- Group services logically by clinical or functional area rather than dumping an unstructured 20-item wall of text.
+
+## 3. Typography, Sizing & Iconography
+- **Fonts:** Use clean, legible pairings (`Plus Jakarta Sans` + `Inter` for medical/professional sites; avoid quirky editorial serifs like `Fraunces` with italic surname flourishes unless explicitly requested).
+- **Units & Fluid Scale:** Use `rem` for font sizes and `clamp()` for headings (keeping `max <= 2.5 * min` for WCAG 1.4.4 zoom support). Use unitless `line-height` (`1.2` headings, `1.6` body).
+- **Numeric Alignment:** Set `font-variant-numeric: tabular-nums` on `body` so timings, phone numbers, fees, and registration numbers align cleanly.
+- **Readable Line Lengths & Wrapping:** Cap body paragraphs at `54ch–68ch`, apply `text-wrap: balance` on `h1–h4`, and `text-wrap: pretty` on `p`.
+- **Icons & Brand Logos:**
+  - Use the lightweight **Iconify** CDN (`https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js` with `defer`) for UI icons (`lucide:*`), keeping sizes proportional (`14px` in small stat labels, `16px` in buttons, `1.08em` in headings).
+  - Use crisp inline SVGs for **Google "G"** (next to Google ratings, review headings, and reviewer citations) and **WhatsApp** (inside WhatsApp booking buttons).
+- **Button Layout:** Keep primary hero action rows balanced on one line on desktop (`white-space: nowrap`, compact padding `11px 18px`) so a lone button never wraps awkwardly onto a second row.
+
+## 4. Technical & SEO Standards
+- **Non-indexable previews:** Every preview page and the root index must include `<meta name="robots" content="noindex, nofollow, noarchive">`.
+- **Structured Data:** Include valid JSON-LD (`Physician`, `MedicalClinic`, `LocalBusiness`, etc.) inside `<script type="application/ld+json">`.
+- **Accessibility:** Maintain WCAG AA contrast (`>= 4.5:1` normal text, `>= 3:1` UI), visible `:focus-visible` outlines, `@media (prefers-reduced-motion: reduce)`, and `@media (forced-colors: active)`.
+- **Engineering Intelligence Loop:** Before finishing any preview, run `detect → attribute → prioritize → repair → verify`:
+  - Validate `previews.json` (`python3 -m json.tool`).
+  - Validate JSON-LD (`json.loads`).
+  - Validate inline JS (`node --check`).
+  - Check all internal links, images, and responsive breakpoints.
