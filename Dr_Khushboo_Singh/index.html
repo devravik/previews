@@ -269,120 +269,7 @@
             flex: 0 0 16px
         }
 
-        .hero {
-            padding: 56px 0 68px;
-            background: linear-gradient(180deg, #f2f7fd 0%, #ffffff 100%)
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1.15fr 0.85fr;
-            gap: 48px;
-            align-items: center
-        }
-
-        .hero-kicker {
-            display: inline-block;
-            font-size: 0.84rem;
-            font-weight: 600;
-            color: var(--blue);
-            margin-bottom: 10px
-        }
-
-        .hero h1 {
-            font-size: clamp(2.1rem, 1.5rem + 2.3vw, 3.1rem);
-            margin-bottom: 8px
-        }
-
-        .hero-role {
-            font-size: 1.06rem;
-            font-weight: 600;
-            color: var(--ink);
-            margin-bottom: 14px
-        }
-
-        .hero-bio {
-            font-size: 1.02rem;
-            color: var(--ink-soft);
-            max-width: 56ch;
-            margin-bottom: 26px
-        }
-
-        .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-bottom: 30px
-        }
-
-        .hero-facts {
-            display: grid;
-            grid-template-columns: repeat(4, minmax(0, 1fr));
-            gap: 16px;
-            padding: 18px 20px;
-            background: #fff;
-            border-radius: var(--radius);
-            box-shadow: var(--shadow-sm)
-        }
-
-        .hero-facts dt {
-            font-size: 0.76rem;
-            color: var(--ink-soft);
-            margin-bottom: 2px
-        }
-
-        .hero-facts dd {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-size: 1rem;
-            font-weight: 700;
-            color: var(--navy)
-        }
-
-        .hero-media {
-            margin: 0
-        }
-
-        .hero-photo {
-            border-radius: var(--radius-lg);
-            overflow: hidden;
-            aspect-ratio: 4/4.2;
-            background: #e2e8f0;
-            box-shadow: var(--shadow-md)
-        }
-
-        .hero-photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover
-        }
-
-        .hero-media figcaption {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 12px;
-            padding-top: 12px;
-            font-size: 0.86rem;
-            color: var(--ink-soft)
-        }
-
-        .hero-media figcaption strong {
-            color: var(--navy)
-        }
-
-        .rating-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 5px;
-            background: #fef3c7;
-            color: #92400e;
-            font-weight: 600;
-            font-size: 0.82rem;
-            padding: 4px 10px;
-            border-radius: 999px
-        }
-
-        .about-grid {
+        .hero{padding:64px 0 76px;background:linear-gradient(180deg,#f2f7fd 0%,#ffffff 100%);overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:56px;align-items:center}.hero-kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:14px}.hero-kicker::before{content:"";width:20px;height:2px;background:var(--blue);border-radius:2px}.hero h1{font-size:clamp(2.35rem,1.6rem + 2.6vw,3.5rem);margin-bottom:10px;letter-spacing:-.025em}.hero h1 span{color:var(--blue)}.hero-role{font-size:1.05rem;font-weight:600;color:var(--navy);margin-bottom:16px}.hero-role span{color:var(--blue);margin:0 8px}.hero-bio{font-size:1.02rem;color:var(--ink-soft);max-width:54ch;margin-bottom:28px}.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px}.hero-actions .btn{padding:13px 24px;border-radius:999px;font-size:.94rem}.hero-meta{display:flex;flex-wrap:wrap;gap:32px;padding-top:24px;border-top:1px solid var(--line-subtle)}.hero-meta div{display:flex;flex-direction:column;gap:2px}.hero-meta strong{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.25rem;font-weight:700;color:var(--navy)}.hero-meta span{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}.hero-visual{position:relative}.hero-photo{position:relative;border-radius:200px 200px 20px 20px;overflow:hidden;aspect-ratio:4/5;background:#e2e8f0;box-shadow:var(--shadow-md);border:8px solid #fff}.hero-photo img{width:100%;height:100%;object-fit:cover}.badge-pill{position:absolute;right:-12px;top:36px;background:linear-gradient(135deg,var(--blue) 0%,var(--blue-hover) 100%);color:#fff;padding:10px 18px;border-radius:999px;font-size:.8rem;font-weight:600;box-shadow:0 10px 24px -8px rgba(15,94,196,.55)}.rating-card{position:absolute;left:-24px;bottom:30px;background:#fff;border-radius:16px;padding:16px 22px;box-shadow:0 18px 42px -14px rgba(11,34,57,.22);display:flex;align-items:center;gap:14px}.rating-card .score{font-family:'Plus Jakarta Sans',sans-serif;font-size:1.95rem;font-weight:700;color:var(--navy);line-height:1}.rating-card .stars{color:#d97706;font-size:.86rem;letter-spacing:2px}.rating-card small{display:block;font-size:.76rem;color:var(--ink-soft);margin-top:2px}.about-grid {
             display: grid;
             grid-template-columns: 1.05fr 0.95fr;
             gap: 48px;
@@ -893,9 +780,7 @@
                 gap: 32px
             }
 
-            .hero-media {
-                max-width: 440px
-            }
+            .hero-visual{max-width:440px;margin:0 auto;width:100%}
 
             .facilities-bar,
             .review-grid,
@@ -921,10 +806,7 @@
                 flex: 1 1 100%
             }
 
-            .hero-facts {
-                grid-template-columns: 1fr 1fr;
-                gap: 14px
-            }
+            .hero-meta{gap:20px}.rating-card{left:8px;bottom:14px;padding:12px 16px}.badge-pill{right:6px;top:18px}
 
             .fee-row,
             .foot-grid {
@@ -981,60 +863,7 @@
         </div>
     </header>
     <main>
-        <section class="hero" id="top">
-            <div class="wrap hero-grid">
-                <div>
-                    <p class="hero-kicker">Sector 116, Noida · In-Clinic &amp; Online Consultations</p>
-                    <h1>Dr. Khushboo Singh</h1>
-                    <p class="hero-role">General Physician · Family Medicine Specialist · Diabetologist</p>
-                    <p class="hero-bio">Evidence-based primary care and diabetes management in Sector 116, Noida.
-                        Focused on accurate diagnosis, clear patient guidance, and minimal, necessary medication.</p>
-                    <div class="hero-actions"><a class="btn btn-primary" href="tel:+918130692630"><svg
-                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path
-                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-                            </svg> Call +91 81306 92630 </a> <a class="btn btn-whatsapp"
-                            href="https://wa.me/918130692630?text=Hello%20Dr.%20Khushboo%2C%20I%20would%20like%20to%20book%20a%20consultation."
-                            target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path
-                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                            </svg> WhatsApp Appointment </a> <a class="btn btn-tonal"
-                            href="https://www.google.com/maps/search/?api=1&query=Dr+Khushboo+Singh+BLK-37+Sector+116+Noida+Uttar+Pradesh+201316"
-                            target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-                                <circle cx="12" cy="10" r="3" />
-                            </svg> Directions </a></div>
-                    <dl class="hero-facts">
-                        <div>
-                            <dt>Qualifications</dt>
-                            <dd>MBBS, DNB</dd>
-                        </div>
-                        <div>
-                            <dt>Experience</dt>
-                            <dd>10+ Years</dd>
-                        </div>
-                        <div>
-                            <dt>Registration</dt>
-                            <dd>DMC-R-07814</dd>
-                        </div>
-                        <div>
-                            <dt>Languages</dt>
-                            <dd>English, Hindi</dd>
-                        </div>
-                    </dl>
-                </div>
-                <figure class="hero-media">
-                    <div class="hero-photo"><img src="images/hero-still.png"
-                            alt="Stethoscope and medical notebook at Dr. Khushboo Singh Clinic, Sector 116 Noida"
-                            width="800" height="840"></div>
-                    <figcaption><span><strong>Dr. Khushboo Singh Clinic</strong>, Sector 116</span> <span
-                            class="rating-badge">★ 4.9 · 344+ Reviews</span></figcaption>
-                </figure>
-            </div>
-        </section>
+        <section class="hero" id="top"><div class="wrap hero-grid"><div><span class="hero-kicker">Sector 116, Noida · Family Medicine</span><h1>Dr. Khushboo <span>Singh</span></h1><p class="hero-role">General Physician<span>·</span>Family Medicine Specialist<span>·</span>Diabetologist</p><p class="hero-bio">Evidence-based primary care and diabetes management in Sector 116, Noida. Focused on accurate diagnosis, clear patient guidance, and minimal, necessary medication.</p><div class="hero-actions"><a class="btn btn-primary" href="tel:+918130692630"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call +91 81306 92630</a><a class="btn btn-whatsapp" href="https://wa.me/918130692630?text=Hello%20Dr.%20Khushboo%2C%20I%20would%20like%20to%20book%20a%20consultation." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>WhatsApp Booking</a><a class="btn btn-tonal" href="https://www.google.com/maps/search/?api=1&query=Dr+Khushboo+Singh+BLK-37+Sector+116+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>Get Directions</a></div><div class="hero-meta"><div><strong>MBBS, DNB</strong><span>Family Medicine</span></div><div><strong>10+ Years</strong><span>Clinical Experience</span></div><div><strong>4.9 / 5.0</strong><span>344+ Google Reviews</span></div></div></div><div class="hero-visual"><div class="hero-photo"><img src="images/hero-still.png" alt="Stethoscope and medical notebook at Dr. Khushboo Singh Clinic, Sector 116 Noida" width="800" height="1000"></div><div class="badge-pill">Sector 116, Noida</div><div class="rating-card"><span class="score">4.9</span><div><div class="stars" aria-label="4.9 out of 5 stars">★★★★★</div><small>344+ Google reviews · 389+ Justdial ratings</small></div></div></div></div></section>
         <section class="section" id="about">
             <div class="wrap">
                 <div class="section-head">
