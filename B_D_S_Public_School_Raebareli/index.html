@@ -16,28 +16,31 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js" defer></script>
 <style>
   :root {
-    --ink: #0f172a;
-    --ink-soft: #475569;
-    --navy: #10243e;
-    --navy-deep: #091729;
-    --accent: #9a2f2a;
-    --accent-hover: #7d231f;
-    --accent-tint: #fcedeb;
-    --accent-tint-hover: #f9dcd8;
-    --slate-tint: #eaeff5;
-    --slate-tint-hover: #dce4ee;
-    --bg: #ffffff;
-    --surface: #f7f6f2;
-    --line-subtle: rgba(16, 36, 62, 0.08);
-    --shadow-sm: 0 1px 3px rgba(16, 36, 62, 0.05), 0 6px 18px -8px rgba(16, 36, 62, 0.08);
-    --shadow-md: 0 6px 16px rgba(16, 36, 62, 0.06), 0 20px 40px -16px rgba(16, 36, 62, 0.14);
-    --radius: 12px;
-    --radius-lg: 16px;
-    --maxw: 1120px;
+    --ink: #111827;
+    --ink-soft: #4b5563;
+    --navy: #0f213a;
+    --navy-mid: #1a3356;
+    --navy-deep: #081324;
+    --accent: #a6342c;
+    --accent-hover: #87261f;
+    --accent-tint: #fdf0ee;
+    --gold-tint: #fef6e6;
+    --gold-ink: #92400e;
+    --slate-tint: #e8eef5;
+    --slate-tint-hover: #dae3ee;
+    --bg: #faf9f6;
+    --surface: #ffffff;
+    --surface-warm: #f3f0e8;
+    --line-subtle: rgba(15, 33, 58, 0.08);
+    --shadow-sm: 0 2px 6px rgba(15, 33, 58, 0.04), 0 10px 24px -10px rgba(15, 33, 58, 0.08);
+    --shadow-md: 0 10px 26px rgba(15, 33, 58, 0.08), 0 26px 52px -18px rgba(15, 33, 58, 0.16);
+    --radius: 14px;
+    --radius-lg: 20px;
+    --maxw: 1160px;
   }
 
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -50,17 +53,17 @@
     font-size: 1rem;
     font-variant-numeric: tabular-nums;
     -webkit-font-smoothing: antialiased;
-    overflow-x: hidden;
+    overflow-x: clip;
   }
-  img { max-width: 100%; display: block; }
+  img { max-inline-size: 100%; display: block; }
   a { color: inherit; text-decoration: none; }
-  iconify-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; flex-shrink: 0; }
+  iconify-icon { display: inline-block; inline-size: 1em; block-size: 1em; vertical-align: -0.125em; flex-shrink: 0; }
 
   h1, h2, h3, h4 {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
     font-weight: 700;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
+    line-height: 1.18;
+    letter-spacing: -0.025em;
     color: var(--navy);
     text-wrap: balance;
   }
@@ -69,30 +72,30 @@
   a:focus-visible, button:focus-visible, summary:focus-visible {
     outline: 3px solid var(--accent);
     outline-offset: 2px;
-    border-radius: 6px;
+    border-radius: 8px;
   }
 
   .skip-link {
     position: absolute;
-    left: -9999px;
-    top: 0;
+    inset-inline-start: -9999px;
+    inset-block-start: 0;
     background: var(--navy);
     color: #fff;
     padding: 0.625rem 1rem;
     font-weight: 600;
     z-index: 100;
   }
-  .skip-link:focus { left: 1rem; top: 1rem; }
+  .skip-link:focus { inset-inline-start: 1rem; inset-block-start: 1rem; }
 
-  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
+  .wrap { max-inline-size: var(--maxw); margin-inline: auto; padding-inline: 1.35rem; }
 
-  /* Academic Header with Boxed Tab Group */
+  /* Sticky Glass Header */
   header {
     position: sticky;
-    top: 0;
-    z-index: 40;
-    background: rgba(255, 255, 255, 0.96);
-    backdrop-filter: blur(10px);
+    inset-block-start: 0;
+    z-index: 50;
+    background: rgba(250, 249, 246, 0.9);
+    backdrop-filter: blur(14px);
     box-shadow: 0 1px 0 var(--line-subtle);
   }
   .school-nav {
@@ -100,19 +103,20 @@
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    min-height: 4.35rem;
+    min-block-size: 4.5rem;
   }
   .brand-lockup {
     display: flex;
     flex-direction: column;
-    min-width: 0;
+    min-inline-size: 0;
   }
   .brand-lockup strong {
     font-family: 'Plus Jakarta Sans', sans-serif;
-    font-size: 1.09375rem;
+    font-size: 1.125rem;
+    font-weight: 800;
     color: var(--navy);
-    line-height: 1.2;
-    letter-spacing: -0.02em;
+    line-height: 1.15;
+    letter-spacing: -0.025em;
   }
   .brand-lockup span {
     font-size: 0.78125rem;
@@ -120,27 +124,27 @@
     line-height: 1.3;
   }
 
-  .nav-box {
+  .nav-pills {
     display: flex;
     align-items: center;
     gap: 0.25rem;
     background: var(--surface);
-    padding: 0.28rem;
-    border-radius: 10px;
+    padding: 0.3rem;
+    border-radius: 999px;
+    box-shadow: var(--shadow-sm);
   }
-  .nav-box a {
-    padding: 0.4rem 0.75rem;
-    border-radius: 7px;
+  .nav-pills a {
+    padding: 0.44rem 0.9rem;
+    border-radius: 999px;
     font-size: 0.85625rem;
     font-weight: 600;
     color: var(--ink-soft);
     white-space: nowrap;
-    transition: background-color 0.15s ease, color 0.15s ease;
+    transition: background-color 0.16s ease, color 0.16s ease;
   }
-  .nav-box a:hover {
-    background: var(--bg);
+  .nav-pills a:hover {
+    background: var(--slate-tint);
     color: var(--navy);
-    box-shadow: 0 1px 3px rgba(16, 36, 62, 0.08);
   }
 
   .header-cta-group {
@@ -153,9 +157,10 @@
     align-items: center;
     gap: 0.35rem;
     padding: 8px 12px;
-    border-radius: 9px;
+    border-radius: 999px;
     border: none;
     background: var(--surface);
+    box-shadow: var(--shadow-sm);
     color: var(--navy);
     font-family: inherit;
     font-weight: 600;
@@ -165,7 +170,7 @@
   .mobile-drawer {
     display: none;
     padding: 0.5rem 0 0.9rem;
-    border-top: 1px solid var(--line-subtle);
+    border-block-start: 1px solid var(--line-subtle);
   }
   .mobile-drawer.is-open { display: block; }
   .mobile-drawer-links {
@@ -173,8 +178,8 @@
     gap: 0.25rem;
   }
   .mobile-drawer-links a {
-    padding: 0.52rem 0.65rem;
-    border-radius: 8px;
+    padding: 0.55rem 0.75rem;
+    border-radius: 10px;
     font-size: 0.9375rem;
     font-weight: 600;
     color: var(--navy);
@@ -187,100 +192,94 @@
     align-items: center;
     justify-content: center;
     gap: 0.45rem;
-    padding: 11px 18px;
-    border-radius: 10px;
+    padding: 12px 20px;
+    border-radius: 11px;
     font-weight: 600;
     font-size: 0.90625rem;
     line-height: 1.2;
     white-space: nowrap;
     cursor: pointer;
-    transition: background-color 0.16s ease, transform 0.14s ease;
+    border: none;
+    transition: background-color 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
   }
   .btn:active { transform: translateY(1px); }
-  .btn-primary { background: var(--accent); color: #ffffff; }
+  .btn-primary {
+    background: var(--accent);
+    color: #ffffff;
+    box-shadow: 0 6px 16px -6px rgba(166, 52, 44, 0.55);
+  }
   .btn-primary:hover { background: var(--accent-hover); }
   .btn-navy { background: var(--navy); color: #ffffff; }
-  .btn-navy:hover { background: var(--navy-deep); }
+  .btn-navy:hover { background: var(--navy-mid); }
   .btn-tonal { background: var(--slate-tint); color: var(--navy); }
   .btn-tonal:hover { background: var(--slate-tint-hover); }
-  .btn-sm { padding: 9px 14px; font-size: 0.84375rem; }
+  .btn-sm { padding: 9px 15px; font-size: 0.84375rem; border-radius: 999px; }
 
-  /* Hero */
+  /* Hero: Modern Editorial Split with Floating Campus Dock */
   .hero {
-    padding: 3rem 0 3.25rem;
-    background: var(--bg);
+    padding-block: 3rem 3.75rem;
   }
   .hero-grid {
     display: grid;
-    grid-template-columns: 1.08fr 0.92fr;
-    gap: 2.5rem;
+    grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+    gap: 2.75rem;
     align-items: center;
   }
-  .hero-badges {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 0.5rem 0.85rem;
-    font-size: 0.84375rem;
-    font-weight: 600;
-    color: var(--navy);
-    margin-bottom: 0.9rem;
-  }
-  .udise-pill {
+  .hero-status {
     display: inline-flex;
     align-items: center;
-    gap: 0.35rem;
-    padding: 0.25rem 0.7rem;
-    border-radius: 999px;
-    background: var(--accent-tint);
-    color: var(--accent);
+    gap: 0.5rem;
     font-size: 0.8125rem;
     font-weight: 700;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-block-end: 0.75rem;
   }
-  .open-reg-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    padding: 0.25rem 0.7rem;
+  .status-dot {
+    inline-size: 8px;
+    block-size: 8px;
     border-radius: 999px;
-    background: var(--slate-tint);
-    color: var(--navy);
-    font-size: 0.8125rem;
-    font-weight: 600;
+    background: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.18);
   }
   .hero h1 {
-    font-size: clamp(2rem, 3.6vw, 2.85rem);
-    margin-bottom: 0.45rem;
+    font-size: clamp(2.25rem, 4.1vw, 3.25rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-block-end: 0.55rem;
   }
-  .hero-role {
-    font-size: clamp(1rem, 1.5vw, 1.15rem);
+  .hero-subtitle {
+    font-size: clamp(1.05rem, 1.5vw, 1.2rem);
     font-weight: 600;
-    color: var(--accent);
-    margin-bottom: 1rem;
+    color: var(--navy-mid);
+    margin-block-end: 0.95rem;
   }
   .hero-bio {
     color: var(--ink-soft);
     font-size: 1.015rem;
-    max-width: 58ch;
-    margin-bottom: 1.3rem;
+    max-inline-size: 54ch;
+    margin-block-end: 1.35rem;
   }
-  .hero-address {
+  .hero-facts {
     display: flex;
-    align-items: flex-start;
-    gap: 0.55rem;
-    padding: 0.85rem 1rem;
-    border-radius: var(--radius);
-    background: var(--surface);
+    flex-wrap: wrap;
+    gap: 0.65rem 1.5rem;
+    padding-block: 0.9rem;
+    border-block: 1px solid var(--line-subtle);
+    margin-block-end: 1.5rem;
+    max-inline-size: 54ch;
+    font-size: 0.875rem;
     color: var(--navy);
-    font-size: 0.90625rem;
-    max-width: 58ch;
-    margin-bottom: 1.45rem;
+    font-weight: 500;
   }
-  .hero-address iconify-icon {
-    color: var(--accent);
-    margin-top: 0.22rem;
-    font-size: 1.05rem;
+  .hero-facts span {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.42rem;
   }
+  .hero-facts iconify-icon { color: var(--accent); font-size: 1rem; }
+
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
@@ -288,49 +287,75 @@
     align-items: center;
   }
 
-  .hero-media {
-    background: var(--navy);
-    border-radius: var(--radius-lg);
-    padding: 0.85rem;
-    box-shadow: var(--shadow-md);
-    color: #f1f5f9;
+  .hero-visual {
+    position: relative;
+    padding-block-end: 1.75rem;
   }
   .hero-photo {
-    border-radius: var(--radius);
+    border-radius: var(--radius-lg);
     overflow: hidden;
-    background: var(--surface);
+    background: var(--navy);
+    box-shadow: var(--shadow-md);
   }
   .hero-photo img {
-    width: 100%;
-    height: auto;
+    inline-size: 100%;
+    block-size: auto;
     aspect-ratio: 3 / 2;
     object-fit: cover;
   }
-  .hero-caption {
-    padding: 0.85rem 0.35rem 0.25rem;
-    display: flex;
-    justify-content: space-between;
-    gap: 0.75rem;
-    flex-wrap: wrap;
-    font-size: 0.84375rem;
-    color: #cbd5e1;
+  .hero-dock {
+    position: relative;
+    margin-block-start: -2.5rem;
+    margin-inline: 1rem;
+    background: rgba(255, 255, 255, 0.96);
+    backdrop-filter: blur(12px);
+    border-radius: var(--radius);
+    padding: 0.95rem 1.15rem;
+    box-shadow: var(--shadow-md);
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.85rem;
   }
-  .hero-caption strong { color: #ffffff; }
+  .dock-cell strong {
+    display: block;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-soft);
+    font-weight: 700;
+    margin-block-end: 0.12rem;
+  }
+  .dock-cell span {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
 
   /* Sections */
-  .section { padding: 3.75rem 0; }
-  .section-alt { background: var(--surface); }
+  .section { padding-block: 4rem; }
+  .section-surface { background: var(--surface); }
+  .section-warm { background: var(--surface-warm); }
   .section-head {
-    max-width: 64ch;
-    margin-bottom: 2rem;
+    max-inline-size: 62ch;
+    margin-block-end: 2.1rem;
+  }
+  .section-kicker {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-block-end: 0.45rem;
   }
   .section-head h2 {
-    font-size: clamp(1.5rem, 2.6vw, 2.05rem);
-    margin-bottom: 0.55rem;
+    font-size: clamp(1.6rem, 2.7vw, 2.2rem);
+    margin-block-end: 0.55rem;
   }
   .section-head p {
     color: var(--ink-soft);
-    font-size: 0.9875rem;
+    font-size: 1rem;
   }
   .ico-heading {
     display: inline-flex;
@@ -342,76 +367,228 @@
     font-size: 1.08em;
   }
 
-  /* Academic Stages */
-  .stages-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 1.75rem;
+  /* Academics: Interactive Wing Tabs + Bento Grid */
+  .academics-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem;
+    margin-block-end: 2rem;
   }
-  .stage-card {
-    background: var(--bg);
-    border-radius: var(--radius-lg);
-    padding: 1.75rem;
+  .academics-top .section-head { margin-block-end: 0; }
+
+  .wing-tabs {
+    display: inline-flex;
+    background: var(--surface-warm);
+    padding: 0.3rem;
+    border-radius: 999px;
+    gap: 0.25rem;
+  }
+  .wing-tab {
+    border: none;
+    background: transparent;
+    color: var(--ink-soft);
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 0.55rem 1.05rem;
+    border-radius: 999px;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+  }
+  .wing-tab[aria-selected="true"] {
+    background: var(--navy);
+    color: #ffffff;
     box-shadow: var(--shadow-sm);
   }
-  .stage-card h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.5rem;
+  .wing-tab:hover:not([aria-selected="true"]) {
+    color: var(--navy);
   }
-  .stage-card > p {
+
+  .bento-academics {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+    gap: 1.5rem;
+    align-items: stretch;
+  }
+  .wing-stage-card {
+    background: var(--bg);
+    border-radius: var(--radius-lg);
+    padding: 2rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+  .wing-stage-card[hidden] { display: none; }
+  .wing-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.38rem;
+    font-size: 0.78125rem;
+    font-weight: 700;
+    color: var(--accent);
+    background: var(--accent-tint);
+    padding: 0.28rem 0.72rem;
+    border-radius: 999px;
+    margin-block-end: 0.85rem;
+  }
+  .wing-stage-card h3 {
+    font-size: 1.35rem;
+    margin-block-end: 0.55rem;
+  }
+  .wing-stage-card > div > p {
     color: var(--ink-soft);
-    font-size: 0.9375rem;
-    max-width: 56ch;
-    margin-bottom: 1rem;
+    font-size: 0.96875rem;
+    max-inline-size: 56ch;
+    margin-block-end: 1.25rem;
   }
   .stage-list {
     list-style: none;
     display: grid;
-    gap: 0.55rem;
+    gap: 0.7rem;
   }
   .stage-list li {
     display: flex;
     align-items: flex-start;
-    gap: 0.5rem;
-    font-size: 0.925rem;
+    gap: 0.6rem;
+    font-size: 0.95rem;
     color: var(--ink);
   }
   .stage-list iconify-icon {
     color: var(--accent);
-    margin-top: 0.25rem;
-    font-size: 0.98rem;
+    margin-block-start: 0.25rem;
+    font-size: 1rem;
+  }
+  .wing-foot-note {
+    padding-block-start: 1rem;
+    border-block-start: 1px solid var(--line-subtle);
+    font-size: 0.875rem;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
   }
 
-  /* Record & Leadership */
-  .record-grid {
+  .grade-ladder {
+    background: var(--navy);
+    color: #e2e8f0;
+    border-radius: var(--radius-lg);
+    padding: 1.75rem;
+    box-shadow: var(--shadow-md);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.15rem;
+  }
+  .grade-ladder h3 {
+    color: #ffffff;
+    font-size: 1.125rem;
+  }
+  .grade-ladder .ico-heading iconify-icon { color: #fda4af; }
+  .ladder-list {
+    list-style: none;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    gap: 0.7rem;
+  }
+  .ladder-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.85rem 1rem;
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.07);
+  }
+  .ladder-row strong {
+    color: #ffffff;
+    font-size: 0.95rem;
+    display: block;
+  }
+  .ladder-row small {
+    color: #cbd5e1;
+    font-size: 0.8125rem;
+    display: block;
+  }
+  .ladder-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #ffffff;
+    background: rgba(166, 52, 44, 0.85);
+    padding: 0.24rem 0.65rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+
+  /* Official School Dossier */
+  .dossier-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
     gap: 1.75rem;
     align-items: stretch;
   }
   .record-card {
     background: var(--surface);
     border-radius: var(--radius-lg);
-    padding: 1.75rem;
+    padding: 1.85rem;
     box-shadow: var(--shadow-sm);
   }
   .record-card h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.85rem;
+    font-size: 1.18rem;
+    margin-block-end: 1rem;
   }
   .facts-dl { display: grid; }
   .fact-row {
     display: grid;
-    grid-template-columns: 9rem 1fr;
+    grid-template-columns: 9.5rem 1fr;
     gap: 0.75rem;
-    padding: 0.76rem 0;
-    border-bottom: 1px solid var(--line-subtle);
-    font-size: 0.925rem;
+    padding-block: 0.82rem;
+    border-block-end: 1px solid var(--line-subtle);
+    font-size: 0.9375rem;
   }
-  .fact-row:first-child { padding-top: 0; }
-  .fact-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .fact-row:first-child { padding-block-start: 0; }
+  .fact-row:last-child { border-block-end: none; padding-block-end: 0; }
   .fact-row dt { color: var(--ink-soft); font-weight: 500; }
   .fact-row dd { color: var(--navy); font-weight: 600; }
+
+  .leadership-card {
+    background: var(--surface-warm);
+    border-radius: var(--radius-lg);
+    padding: 1.85rem;
+    box-shadow: var(--shadow-sm);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1.25rem;
+  }
+  .leadership-card h3 {
+    font-size: 1.18rem;
+    margin-block-end: 0.4rem;
+  }
+  .leadership-intro {
+    font-size: 0.9125rem;
+    color: var(--ink-soft);
+    max-inline-size: 46ch;
+    margin-block-end: 0.85rem;
+  }
+  .leader-dl { display: grid; }
+  .leader-row {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 0.75rem;
+    padding-block: 0.75rem;
+    border-block-end: 1px solid rgba(15, 33, 58, 0.08);
+    font-size: 0.9375rem;
+  }
+  .leader-row:first-child { padding-block-start: 0; }
+  .leader-row:last-child { border-block-end: none; padding-block-end: 0; }
+  .leader-row dt { color: var(--ink-soft); font-weight: 500; }
+  .leader-row dd { color: var(--navy); font-weight: 600; }
   .inline-link {
     color: var(--accent);
     font-weight: 600;
@@ -420,17 +597,17 @@
   }
   .inline-link:hover { color: var(--accent-hover); }
 
-  /* Admissions, Clarification & Map */
+  /* Admissions, Verification & Campus Map */
   .visit-grid {
     display: grid;
-    grid-template-columns: 0.98fr 1.02fr;
+    grid-template-columns: minmax(0, 0.96fr) minmax(0, 1.04fr);
     gap: 1.75rem;
     align-items: stretch;
   }
   .admit-card {
     background: var(--bg);
     border-radius: var(--radius-lg);
-    padding: 1.75rem;
+    padding: 1.85rem;
     box-shadow: var(--shadow-sm);
     display: flex;
     flex-direction: column;
@@ -438,28 +615,53 @@
     gap: 1.25rem;
   }
   .admit-card h3 {
-    font-size: 1.15rem;
-    margin-bottom: 0.65rem;
+    font-size: 1.18rem;
+    margin-block-end: 0.65rem;
   }
-  .admit-card p {
+  .admit-card > div > p {
     color: var(--ink-soft);
-    font-size: 0.9375rem;
-    max-width: 58ch;
-    margin-bottom: 0.9rem;
+    font-size: 0.95rem;
+    max-inline-size: 56ch;
+    margin-block-end: 1rem;
+  }
+  .enquiry-steps {
+    list-style: none;
+    display: grid;
+    gap: 0.72rem;
+    margin-block-end: 1.2rem;
+  }
+  .enquiry-steps li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    font-size: 0.925rem;
+    color: var(--ink);
+  }
+  .enquiry-steps iconify-icon {
+    color: var(--accent);
+    margin-block-start: 0.24rem;
+    font-size: 1rem;
   }
   .clarify-box {
-    background: var(--surface);
+    background: var(--gold-tint);
     border-radius: var(--radius);
-    padding: 1rem 1.1rem;
+    padding: 1rem 1.15rem;
     font-size: 0.875rem;
-    color: var(--ink-soft);
+    color: var(--ink);
   }
-  .clarify-box strong { color: var(--navy); display: block; margin-bottom: 0.35rem; }
+  .clarify-box strong {
+    color: var(--gold-ink);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    margin-block-end: 0.35rem;
+  }
   .clarify-box ul {
     list-style: disc;
-    padding-left: 1.15rem;
+    padding-inline-start: 1.15rem;
     display: grid;
     gap: 0.35rem;
+    color: var(--ink-soft);
   }
   .admit-actions {
     display: flex;
@@ -480,13 +682,13 @@
     border-radius: var(--radius);
     overflow: hidden;
     flex: 1;
-    min-height: 325px;
-    background: var(--surface);
+    min-block-size: 350px;
+    background: var(--surface-warm);
   }
   .map-frame iframe {
-    width: 100%;
-    height: 100%;
-    min-height: 325px;
+    inline-size: 100%;
+    block-size: 100%;
+    min-block-size: 350px;
     border: 0;
     display: block;
   }
@@ -505,12 +707,12 @@
   .faq-list {
     display: grid;
     gap: 0.85rem;
-    max-width: 78ch;
+    max-inline-size: 78ch;
   }
   .faq-list details {
     background: var(--surface);
     border-radius: var(--radius);
-    padding: 1.1rem 1.35rem;
+    padding: 1.15rem 1.4rem;
     box-shadow: var(--shadow-sm);
   }
   .faq-list summary {
@@ -522,49 +724,71 @@
     list-style: none;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
+    gap: 0.65rem;
   }
   .faq-list summary::-webkit-details-marker { display: none; }
-  .faq-list summary::after {
-    content: "+";
-    font-size: 1.25rem;
-    font-weight: 500;
-    color: var(--accent);
-    line-height: 1;
+  .faq-list summary::before {
+    content: "";
+    inline-size: 0.55rem;
+    block-size: 0.55rem;
     flex-shrink: 0;
+    border-inline-end: 2px solid var(--accent);
+    border-block-end: 2px solid var(--accent);
+    transform: rotate(-45deg);
+    margin-inline-end: 0.15rem;
   }
-  .faq-list details[open] summary::after { content: "−"; }
+  .faq-list details[open] > summary::before {
+    transform: rotate(45deg);
+  }
+  .faq-list details::details-content {
+    interpolate-size: allow-keywords;
+    overflow: clip;
+    contain: layout;
+  }
+  .faq-list details:not([open])::details-content {
+    block-size: 0;
+  }
   .faq-list details p {
-    margin-top: 0.75rem;
+    margin-block-start: 0.75rem;
+    padding-inline-start: 1.35rem;
     font-size: 0.9375rem;
     color: var(--ink-soft);
-    max-width: 66ch;
+    max-inline-size: 66ch;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .faq-list summary::before {
+      transition: transform 0.2s ease;
+    }
+    .faq-list details::details-content {
+      transition: block-size 0.28s ease-in-out, content-visibility 0.28s ease-in-out;
+      transition-behavior: allow-discrete;
+    }
   }
 
   /* Footer */
   footer {
     background: var(--navy-deep);
     color: #cbd5e1;
-    padding: 3rem 0 2rem;
+    padding-block: 3.25rem 2.25rem;
     font-size: 0.875rem;
   }
   .foot-grid {
     display: grid;
     grid-template-columns: 1.35fr 0.9fr 1fr;
     gap: 2rem;
-    padding-bottom: 2rem;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-block-end: 2rem;
+    border-block-end: 1px solid rgba(255, 255, 255, 0.1);
   }
   footer h3 {
     color: #ffffff;
     font-size: 1rem;
-    margin-bottom: 0.7rem;
+    margin-block-end: 0.7rem;
   }
   footer p {
     color: #cbd5e1;
-    margin-bottom: 0.45rem;
-    max-width: 46ch;
+    margin-block-end: 0.45rem;
+    max-inline-size: 46ch;
   }
   .foot-links {
     display: grid;
@@ -576,7 +800,7 @@
     text-underline-offset: 2px;
   }
   .foot-bottom {
-    padding-top: 1.25rem;
+    padding-block-start: 1.25rem;
     display: flex;
     justify-content: space-between;
     flex-wrap: wrap;
@@ -589,13 +813,12 @@
   .mobile-bar {
     display: none;
     position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
+    inset-inline: 0;
+    inset-block-end: 0;
     z-index: 45;
-    background: rgba(255, 255, 255, 0.97);
-    backdrop-filter: blur(8px);
-    box-shadow: 0 -2px 14px rgba(16, 36, 62, 0.1);
+    background: rgba(250, 249, 246, 0.96);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 -2px 14px rgba(15, 33, 58, 0.12);
     padding: 0.65rem 0.9rem;
     gap: 0.55rem;
   }
@@ -606,11 +829,11 @@
   }
 
   @media (max-width: 960px) {
-    .nav-box { display: none; }
+    .nav-pills { display: none; }
     .menu-toggle { display: inline-flex; }
     .hero-grid,
-    .stages-grid,
-    .record-grid,
+    .bento-academics,
+    .dossier-grid,
     .visit-grid {
       grid-template-columns: 1fr;
     }
@@ -620,23 +843,30 @@
     }
   }
 
-  /* mobile-hardened */
   @media (max-width: 720px) {
-    .school-nav { min-block-size: 60px; padding-top: 8px; padding-bottom: 8px; gap: 10px; }
+    .school-nav { min-block-size: 60px; padding-block: 8px; gap: 10px; }
     .brand-lockup strong { font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
     .brand-lockup span { display: none; }
     header .btn { padding: 8px 14px; min-block-size: 38px; font-size: 0.84rem; white-space: nowrap; }
+    .hero-dock {
+      margin-block-start: -1.5rem;
+      margin-inline: 0.65rem;
+      grid-template-columns: 1fr;
+      gap: 0.6rem;
+    }
+    .wing-tabs { width: 100%; }
+    .wing-tab { flex: 1; text-align: center; padding: 0.5rem 0.65rem; font-size: 0.82rem; }
     .hero-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-actions .btn-primary { grid-column: 1 / -1; }
     .hero-actions .btn { padding: 11px 12px; font-size: 0.85rem; white-space: nowrap; }
   }
 
   @media (max-width: 640px) {
-    body { padding-bottom: 4.5rem; }
+    body { padding-block-end: 4.5rem; }
     .header-call { display: none; }
-    .hero { padding: 2rem 0 2.5rem; }
-    .section { padding: 2.75rem 0; }
-    .fact-row { grid-template-columns: 1fr; gap: 0.2rem; }
+    .hero { padding-block: 2rem 2.75rem; }
+    .section { padding-block: 3rem; }
+    .fact-row, .leader-row { grid-template-columns: 1fr; gap: 0.2rem; }
     .mobile-bar { display: flex; }
   }
 
@@ -646,7 +876,7 @@
   }
 
   @media (forced-colors: active) {
-    .hero-address, .hero-media, .stage-card, .record-card, .admit-card, .map-panel, .faq-list details, .btn {
+    .hero-dock, .wing-stage-card, .grade-ladder, .record-card, .leadership-card, .admit-card, .map-panel, .faq-list details, .btn {
       border: 1px solid ButtonText;
     }
   }
@@ -698,9 +928,9 @@
         <span>Nevada, Babuganj, Unchahar · Raebareli (Est. 2022)</span>
       </a>
 
-      <nav class="nav-box" aria-label="Primary">
-        <a href="#academics">Classes</a>
-        <a href="#record">School Record</a>
+      <nav class="nav-pills" aria-label="Primary">
+        <a href="#academics">Academics</a>
+        <a href="#record">School Profile</a>
         <a href="#admissions">Admissions &amp; Map</a>
         <a href="#faq">FAQ</a>
       </nav>
@@ -719,8 +949,8 @@
 
     <nav class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation">
       <div class="mobile-drawer-links">
-        <a href="#academics">Classes &amp; Curriculum</a>
-        <a href="#record">School Record &amp; Leadership</a>
+        <a href="#academics">Academics &amp; Classes</a>
+        <a href="#record">School Profile &amp; Leadership</a>
         <a href="#admissions">Admissions, Timings &amp; Map</a>
         <a href="#faq">FAQ</a>
       </div>
@@ -732,24 +962,24 @@
   <section class="hero" id="top">
     <div class="wrap hero-grid">
       <div>
-        <div class="hero-badges">
-          <span class="udise-pill">
-            <iconify-icon icon="lucide:shield-check" width="14" height="14" aria-hidden="true"></iconify-icon>
-            UDISE: 09281305108 · Est. 2022
-          </span>
-          <span class="open-reg-pill">
-            <iconify-icon icon="lucide:clock-3" width="14" height="14" aria-hidden="true"></iconify-icon>
-            Mon–Sat · 9:00 AM – 3:00 PM
-          </span>
+        <div class="hero-status">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Admissions Open · Nursery to Grade 5</span>
         </div>
 
         <h1>B.D.S. Public School</h1>
-        <p class="hero-role">Co-Educational English-Medium Primary School · Nursery to Grade 5</p>
-        <p class="hero-bio">Private unaided (recognized) primary school in Nevada, Babuganj (Unchahar block), Raebareli, led by Principal Abhishek Singh and Manager Baldev Singh. Registration is open for Nursery, LKG/UKG, and Grades 1–5.</p>
+        <p class="hero-subtitle">Co-Educational English-Medium Primary School · Unchahar, Raebareli</p>
+        <p class="hero-bio">A recognized private unaided primary school established in 2022 in Nevada, Babuganj, led by Principal Abhishek Singh and Manager Baldev Singh. Focused on strong early literacy, numeracy, and attentive parent communication.</p>
 
-        <div class="hero-address">
-          <iconify-icon icon="lucide:map-pin" aria-hidden="true"></iconify-icon>
-          <span><strong>Nevada, Babuganj, Unchahar</strong>, Raebareli, Uttar Pradesh 229401</span>
+        <div class="hero-facts">
+          <span>
+            <iconify-icon icon="lucide:map-pin" aria-hidden="true"></iconify-icon>
+            Nevada, Babuganj, Unchahar 229401
+          </span>
+          <span>
+            <iconify-icon icon="lucide:clock-3" aria-hidden="true"></iconify-icon>
+            Mon–Sat · 9:00 AM – 3:00 PM
+          </span>
         </div>
 
         <div class="hero-actions">
@@ -768,51 +998,113 @@
         </div>
       </div>
 
-      <figure class="hero-media">
+      <figure class="hero-visual">
         <div class="hero-photo">
-          <img src="images/hero-still.jpg" alt="Organized primary school classroom with wooden desks, chairs, and green chalkboard" width="1200" height="800">
+          <img src="images/hero-still.jpg" alt="Organized primary school classroom with wooden desks, chairs, and green chalkboard" fetchpriority="high" width="1200" height="800">
         </div>
-        <figcaption class="hero-caption">
-          <span><strong>Babuganj, Unchahar · PIN 229401</strong></span>
-          <span>Mon–Sat: 9:00 AM – 3:00 PM</span>
+        <figcaption class="hero-dock">
+          <div class="dock-cell">
+            <strong>UDISE Code</strong>
+            <span>09281305108</span>
+          </div>
+          <div class="dock-cell">
+            <strong>Medium</strong>
+            <span>English · Co-Ed</span>
+          </div>
+          <div class="dock-cell">
+            <strong>Established</strong>
+            <span>2022 · Recognized</span>
+          </div>
         </figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="section section-alt" id="academics">
+  <section class="section section-surface" id="academics">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Classes Offered &amp; Academic Focus</h2>
-        <p>Structured English-medium early childhood and primary education from Nursery through Grade 5.</p>
+      <div class="academics-top">
+        <div class="section-head">
+          <span class="section-kicker">Academic Pathway</span>
+          <h2>Classes Offered &amp; Learning Wings</h2>
+          <p>Structured English-medium early childhood and primary education from Nursery through Grade 5.</p>
+        </div>
+
+        <div class="wing-tabs" role="tablist" aria-label="Academic wings">
+          <button type="button" class="wing-tab" role="tab" id="tab-preprimary" aria-selected="true" aria-controls="panel-preprimary">Pre-Primary (Nursery–UKG)</button>
+          <button type="button" class="wing-tab" role="tab" id="tab-primary" aria-selected="false" aria-controls="panel-primary">Primary (Grades 1–5)</button>
+        </div>
       </div>
 
-      <div class="stages-grid">
-        <article class="stage-card">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:blocks" aria-hidden="true"></iconify-icon>
-            Pre-Primary Wing (Nursery, LKG &amp; UKG)
-          </h3>
-          <p>Early childhood development focused on joyful classroom routines, phonics, and school readiness.</p>
-          <ul class="stage-list">
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Nursery, Lower KG (LKG) &amp; Upper KG (UKG) sections</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Foundational English reading, writing &amp; numeracy skills</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Guided classroom activities and social development</span></li>
-          </ul>
+      <div class="bento-academics">
+        <article class="wing-stage-card" id="panel-preprimary" role="tabpanel" aria-labelledby="tab-preprimary">
+          <div>
+            <span class="wing-badge">
+              <iconify-icon icon="lucide:blocks" aria-hidden="true"></iconify-icon>
+              Pre-Primary Wing
+            </span>
+            <h3>Nursery, LKG &amp; UKG</h3>
+            <p>Early childhood learning centered on joyful classroom routines, phonics, and confident school readiness.</p>
+            <ul class="stage-list">
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Nursery, Lower KG (LKG) &amp; Upper KG (UKG) sections</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Foundational English reading, writing &amp; early numeracy</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Guided classroom activities and social development</span></li>
+            </ul>
+          </div>
+          <div class="wing-foot-note">
+            <span>Co-educational · English Medium</span>
+            <a class="inline-link" href="#admissions">Enquire for Pre-Primary</a>
+          </div>
         </article>
 
-        <article class="stage-card">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:book-open" aria-hidden="true"></iconify-icon>
-            Primary Wing (Grades 1 to 5 · English Medium)
-          </h3>
-          <p>Core primary education building strong comprehension, arithmetic, and co-curricular participation.</p>
-          <ul class="stage-list">
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Classes 1 through 5 in co-educational English medium</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Foundational languages, mathematics &amp; environmental studies</span></li>
-            <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Extracurricular activities and regular parent communication</span></li>
-          </ul>
+        <article class="wing-stage-card" id="panel-primary" role="tabpanel" aria-labelledby="tab-primary" hidden>
+          <div>
+            <span class="wing-badge">
+              <iconify-icon icon="lucide:book-open" aria-hidden="true"></iconify-icon>
+              Primary Wing
+            </span>
+            <h3>Grades 1 to 5 (English Medium)</h3>
+            <p>Core primary education building comprehension, arithmetic fluency, and co-curricular participation.</p>
+            <ul class="stage-list">
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Classes 1 through 5 in co-educational English medium</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Foundational languages, mathematics &amp; environmental studies</span></li>
+              <li><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon><span>Extracurricular activities and regular parent communication</span></li>
+            </ul>
+          </div>
+          <div class="wing-foot-note">
+            <span>Co-educational · English Medium</span>
+            <a class="inline-link" href="#admissions">Enquire for Grades 1–5</a>
+          </div>
         </article>
+
+        <aside class="grade-ladder" aria-label="Class progression">
+          <h3 class="ico-heading">
+            <iconify-icon icon="lucide:graduation-cap" aria-hidden="true"></iconify-icon>
+            Class Progression
+          </h3>
+          <ul class="ladder-list">
+            <li class="ladder-row">
+              <div>
+                <strong>Nursery</strong>
+                <small>Early classroom readiness</small>
+              </div>
+              <span class="ladder-tag">Pre-Primary</span>
+            </li>
+            <li class="ladder-row">
+              <div>
+                <strong>LKG &amp; UKG</strong>
+                <small>Phonics &amp; early numeracy</small>
+              </div>
+              <span class="ladder-tag">Pre-Primary</span>
+            </li>
+            <li class="ladder-row">
+              <div>
+                <strong>Grades 1 to 5</strong>
+                <small>Core English-medium primary</small>
+              </div>
+              <span class="ladder-tag">Primary</span>
+            </li>
+          </ul>
+        </aside>
       </div>
     </div>
   </section>
@@ -820,15 +1112,16 @@
   <section class="section" id="record">
     <div class="wrap">
       <div class="section-head">
-        <h2>Official School Record &amp; Leadership</h2>
-        <p>Verified recognition, UDISE identifier, leadership, and school office contact numbers for Nevada, Babuganj.</p>
+        <span class="section-kicker">Institutional Dossier</span>
+        <h2>Official School Profile &amp; Leadership</h2>
+        <p>Verified recognition, UDISE identifier, leadership, and direct office contact numbers for Nevada, Babuganj.</p>
       </div>
 
-      <div class="record-grid">
+      <div class="dossier-grid">
         <article class="record-card">
           <h3 class="ico-heading">
             <iconify-icon icon="lucide:file-badge" aria-hidden="true"></iconify-icon>
-            Recognition &amp; School Profile
+            Recognition &amp; UDISE Record
           </h3>
           <dl class="facts-dl">
             <div class="fact-row">
@@ -848,35 +1141,42 @@
               <dd>English Medium · Nursery, LKG/UKG &amp; Grades 1–5</dd>
             </div>
             <div class="fact-row">
+              <dt>School Hours</dt>
+              <dd>Monday – Saturday · 9:00 AM – 3:00 PM</dd>
+            </div>
+            <div class="fact-row">
               <dt>Block &amp; District</dt>
               <dd>Unchahar Block, Raebareli, Uttar Pradesh 229401</dd>
             </div>
           </dl>
         </article>
 
-        <article class="record-card">
-          <h3 class="ico-heading">
-            <iconify-icon icon="lucide:users" aria-hidden="true"></iconify-icon>
-            School Leadership &amp; Office Contacts
-          </h3>
-          <dl class="facts-dl">
-            <div class="fact-row">
+        <article class="leadership-card">
+          <div>
+            <h3 class="ico-heading">
+              <iconify-icon icon="lucide:users" aria-hidden="true"></iconify-icon>
+              Leadership &amp; School Office
+            </h3>
+            <p class="leadership-intro">Speak directly with the school office for admission enquiries, registration documents, fees, and local transport routes.</p>
+          </div>
+          <dl class="leader-dl">
+            <div class="leader-row">
               <dt>Principal</dt>
               <dd>Abhishek Singh</dd>
             </div>
-            <div class="fact-row">
+            <div class="leader-row">
               <dt>Manager</dt>
               <dd>Baldev Singh</dd>
             </div>
-            <div class="fact-row">
+            <div class="leader-row">
               <dt>Primary Phone</dt>
               <dd><a class="inline-link" href="tel:+918299020981">+91 82990 20981</a></dd>
             </div>
-            <div class="fact-row">
+            <div class="leader-row">
               <dt>Alternate Phone</dt>
               <dd><a class="inline-link" href="tel:+918090598424">+91 80905 98424</a></dd>
             </div>
-            <div class="fact-row">
+            <div class="leader-row">
               <dt>Office Email</dt>
               <dd><a class="inline-link" href="mailto:info@bdspublicschool.in">info@bdspublicschool.in</a></dd>
             </div>
@@ -886,10 +1186,11 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="admissions">
+  <section class="section section-surface" id="admissions">
     <div class="wrap">
       <div class="section-head">
-        <h2>Admissions, School Timings &amp; Campus Map</h2>
+        <span class="section-kicker">Campus &amp; Admissions</span>
+        <h2>Admissions, Timings &amp; Campus Map</h2>
         <p>Located in Nevada, Babuganj (Unchahar block), Raebareli. Registration is open; contact the school office for fees and transport routes.</p>
       </div>
 
@@ -900,10 +1201,28 @@
               <iconify-icon icon="lucide:clipboard-list" aria-hidden="true"></iconify-icon>
               Enrollment, Fees &amp; Transport Enquiries
             </h3>
-            <p>The school operates <strong>Monday to Saturday, 9:00 AM – 3:00 PM</strong>, with admissions open for Nursery, LKG/UKG, and Grades 1–5. Because class-wise fee schedules and local transport routes vary by village/stop, please call <strong>+91 82990 20981</strong> or <strong>+91 80905 98424</strong>, or email <strong>info@bdspublicschool.in</strong> before visiting.</p>
+            <p>The school operates <strong>Monday to Saturday, 9:00 AM – 3:00 PM</strong>, with admissions open for Nursery, LKG/UKG, and Grades 1–5.</p>
+
+            <ul class="enquiry-steps">
+              <li>
+                <iconify-icon icon="lucide:phone-call" aria-hidden="true"></iconify-icon>
+                <span>Call <strong>+91 82990 20981</strong> or <strong>+91 80905 98424</strong> (or email <strong>info@bdspublicschool.in</strong>) with your child's target grade.</span>
+              </li>
+              <li>
+                <iconify-icon icon="lucide:bus" aria-hidden="true"></iconify-icon>
+                <span>Confirm class-wise fee schedules and transport route availability for your village or stop directly with the office.</span>
+              </li>
+              <li>
+                <iconify-icon icon="lucide:calendar-check" aria-hidden="true"></iconify-icon>
+                <span>Visit the Nevada, Babuganj campus during school hours (9:00 AM – 3:00 PM) to complete registration.</span>
+              </li>
+            </ul>
 
             <div class="clarify-box">
-              <strong>Campus Verification Note (Unchahar, Raebareli):</strong>
+              <strong>
+                <iconify-icon icon="lucide:info" aria-hidden="true"></iconify-icon>
+                Campus Verification Note (Unchahar, Raebareli)
+              </strong>
               <ul>
                 <li>This page is for <strong>B.D.S. Public School, Nevada, Babuganj, Unchahar, Raebareli (UP 229401)</strong>, UDISE <code>09281305108</code>.</li>
                 <li>Do not confuse with <em>B D S Public School</em> in Baba Ganj, Pratapgarh (UP 230143) or <em>B.S.S. Public School</em> in Amol Vihar / Indira Nagar, Raebareli (UP 229001).</li>
@@ -945,24 +1264,25 @@
   <section class="section" id="faq">
     <div class="wrap">
       <div class="section-head">
+        <span class="section-kicker">Parent Guide</span>
         <h2>Frequently Asked Questions</h2>
         <p>Key details on classes, timings, UDISE code, and contacting the Babuganj school office.</p>
       </div>
 
       <div class="faq-list">
-        <details open>
+        <details name="school-faq" open>
           <summary>Which classes are taught at B.D.S. Public School, Unchahar?</summary>
           <p>B.D.S. Public School is a co-educational English-medium primary school offering Nursery, LKG/UKG, and Grades 1 through 5.</p>
         </details>
-        <details>
+        <details name="school-faq">
           <summary>What are the school timings and open days?</summary>
           <p>The school is open Monday through Saturday from 9:00 AM to 3:00 PM.</p>
         </details>
-        <details>
+        <details name="school-faq">
           <summary>What is the UDISE code and leadership of the school?</summary>
           <p>Recognized as a private unaided school established in 2022 under UDISE code 09281305108, the school is led by Principal Abhishek Singh and Manager Baldev Singh.</p>
         </details>
-        <details>
+        <details name="school-faq">
           <summary>How can parents enquire about fees, transport, or registration?</summary>
           <p>Call the school office at +91 82990 20981 or +91 80905 98424, or email info@bdspublicschool.in with your child's target grade to confirm current fees, transport routes, and campus visit timings.</p>
         </details>
@@ -984,8 +1304,8 @@
       <div>
         <h3>Sections</h3>
         <div class="foot-links">
-          <a href="#academics">Classes Offered</a>
-          <a href="#record">School Record</a>
+          <a href="#academics">Academics &amp; Classes</a>
+          <a href="#record">School Profile</a>
           <a href="#admissions">Admissions &amp; Map</a>
           <a href="#faq">FAQ</a>
         </div>
@@ -1023,20 +1343,52 @@
   (() => {
     const toggle = document.getElementById("menuToggle");
     const drawer = document.getElementById("mobileDrawer");
-    if (!toggle || !drawer) return;
+    if (toggle && drawer) {
+      toggle.addEventListener("click", () => {
+        const expanded = toggle.getAttribute("aria-expanded") === "true";
+        toggle.setAttribute("aria-expanded", String(!expanded));
+        drawer.classList.toggle("is-open", !expanded);
+      });
 
-    toggle.addEventListener("click", () => {
-      const expanded = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", String(!expanded));
-      drawer.classList.toggle("is-open", !expanded);
-    });
+      drawer.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          toggle.setAttribute("aria-expanded", "false");
+          drawer.classList.remove("is-open");
+        });
+      });
+    }
 
-    drawer.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => {
-        toggle.setAttribute("aria-expanded", "false");
-        drawer.classList.remove("is-open");
+    const tabs = Array.from(document.querySelectorAll('.wing-tab[role="tab"]'));
+    const panels = tabs.map((tab) => document.getElementById(tab.getAttribute("aria-controls")));
+    const activateTab = (index) => {
+      tabs.forEach((tab, i) => {
+        const active = i === index;
+        tab.setAttribute("aria-selected", String(active));
+        if (panels[i]) panels[i].hidden = !active;
+      });
+    };
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activateTab(index));
+      tab.addEventListener("keydown", (event) => {
+        if (event.key === "ArrowRight" || event.key === "ArrowLeft") {
+          event.preventDefault();
+          const next = (index + (event.key === "ArrowRight" ? 1 : -1) + tabs.length) % tabs.length;
+          activateTab(next);
+          tabs[next].focus();
+        }
       });
     });
+
+    if (!Object.hasOwn(HTMLDetailsElement.prototype, "name")) {
+      document.addEventListener("toggle", (event) => {
+        const details = event.target;
+        if (!(details instanceof HTMLDetailsElement) || !details.open || !details.hasAttribute("name")) return;
+        const name = CSS.escape(details.getAttribute("name"));
+        for (const other of document.querySelectorAll(`details[name="${name}"]`)) {
+          if (other !== details) other.open = false;
+        }
+      }, { capture: true });
+    }
   })();
 </script>
 </body>
