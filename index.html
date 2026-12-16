@@ -407,31 +407,12 @@
     <div class="wrap">
       <section class="hero">
         <span class="kicker">devravik.github.io/previews</span>
-        <h1>Web Page <span>Previews</span></h1>
+        <h1>Apps <span>& Web Previews</span></h1>
         <p>Client and project web previews by Ravi K. Gupta.</p>
       </section>
 
       <section aria-label="Available Previews">
-        <div class="grid">
-          <article class="card">
-            <a class="thumb" href="Dr_Khushboo_Singh/" target="_blank" rel="noopener">
-              <img src="Dr_Khushboo_Singh/images/hero-still.png"
-                alt="Preview thumbnail for Dr. Khushboo Singh Clinic website" width="800" height="500" loading="lazy">
-            </a>
-            <div class="card-body">
-              <div class="meta-row">
-                <span class="tag">Medical Clinic</span>
-                <span class="slug">/Dr_Khushboo_Singh/</span>
-              </div>
-              <h2>Dr. Khushboo Singh Clinic</h2>
-              <p>General Physician, Family Medicine Specialist &amp; Diabetologist in Sector 116, Noida - credentials,
-                specialties, timings, fees, and map.</p>
-              <div class="card-actions">
-                <a class="btn btn-primary" href="Dr_Khushboo_Singh/" target="_blank" rel="noopener">Open Preview →</a>
-              </div>
-            </div>
-          </article>
-        </div>
+        <div class="grid" id="previews-grid"></div>
       </section>
     </div>
   </main>
@@ -446,6 +427,87 @@
       </div>
     </div>
   </footer>
+
+  <script>
+    (function () {
+      const grid = document.getElementById("previews-grid");
+      if (!grid) return;
+
+      function createCard(item) {
+        const href = item.url || `${item.slug}/`;
+        const article = document.createElement("article");
+        article.className = "card";
+
+        const thumbLink = document.createElement("a");
+        thumbLink.className = "thumb";
+        thumbLink.href = href;
+        thumbLink.target = "_blank";
+        thumbLink.rel = "noopener";
+
+        const img = document.createElement("img");
+        img.src = item.thumbnail;
+        img.alt = item.thumbnailAlt || `Preview thumbnail for ${item.title}`;
+        img.width = 800;
+        img.height = 500;
+        img.loading = "lazy";
+        thumbLink.appendChild(img);
+
+        const body = document.createElement("div");
+        body.className = "card-body";
+
+        const metaRow = document.createElement("div");
+        metaRow.className = "meta-row";
+
+        const tag = document.createElement("span");
+        tag.className = "tag";
+        tag.textContent = item.category;
+
+        const slug = document.createElement("span");
+        slug.className = "slug";
+        slug.textContent = `/${item.slug}/`;
+
+        metaRow.append(tag, slug);
+
+        const h2 = document.createElement("h2");
+        h2.textContent = item.title;
+
+        const desc = document.createElement("p");
+        desc.textContent = item.description;
+
+        const actions = document.createElement("div");
+        actions.className = "card-actions";
+
+        const cta = document.createElement("a");
+        cta.className = "btn btn-primary";
+        cta.href = href;
+        cta.target = "_blank";
+        cta.rel = "noopener";
+        cta.textContent = "Open Preview →";
+
+        actions.appendChild(cta);
+        body.append(metaRow, h2, desc, actions);
+        article.append(thumbLink, body);
+        return article;
+      }
+
+      fetch("previews.json")
+        .then((res) => {
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          return res.json();
+        })
+        .then((items) => {
+          const frag = document.createDocumentFragment();
+          items.forEach((item) => frag.appendChild(createCard(item)));
+          grid.appendChild(frag);
+        })
+        .catch(() => {
+          const msg = document.createElement("p");
+          msg.style.color = "var(--muted)";
+          msg.textContent = "Unable to load previews list.";
+          grid.appendChild(msg);
+        });
+    })();
+  </script>
 </body>
 
 </html>
