@@ -3,56 +3,27 @@
     "slug": "Dr_Khushboo_Singh",
     "title": "Dr. Khushboo Singh Clinic",
     "category": "Medical Clinic",
+    "tile": "wide",
     "description": "General Physician, Family Medicine Specialist & Diabetologist in Sector 116, Noida - credentials, specialties, timings, fees, and map.",
-    "thumbnail": "Dr_Khushboo_Singh/images/hero-still.jpg",
+    "thumbnail": "Dr_Khushboo_Singh/images/hero-still.png",
     "thumbnailAlt": "Preview thumbnail for Dr. Khushboo Singh Clinic website"
   },
   {
     "slug": "Dr_Rajan_Jaiswal",
-    "title": "Dr. Rajan Jaiswal - Advance Poly Clinic",
+    "title": "Dr. Rajan Jaiswal — Advance Poly Clinic",
     "category": "Medical Clinic",
-    "description": "General Physician, Family Physician & Diabetologist in Sector 77, Noida - credentials, clinical services, ECG & Path Care, timings, and ₹600 fee.",
+    "tile": "tall",
+    "description": "General Physician, Family Physician & Diabetologist in Sector 77, Noida — credentials, clinical services, ECG & Path Care, timings, and ₹600 fee.",
     "thumbnail": "Dr_Rajan_Jaiswal/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Dr. Rajan Jaiswal - Advance Poly Clinic & Path Care website"
+    "thumbnailAlt": "Preview thumbnail for Dr. Rajan Jaiswal — Advance Poly Clinic & Path Care website"
   },
   {
     "slug": "Dr_Anurag_Maheshwari",
     "title": "Dr. Anurag Maheshwari",
     "category": "General & Pediatric Care",
-    "description": "General Practitioner & Pediatrician at Elite Homz, Sector 77, Noida - 4.9★ (157 Google reviews), OPD schedule, and direct appointment booking.",
+    "tile": "wide",
+    "description": "General Practitioner & Pediatrician at Elite Homz, Sector 77, Noida — 4.9★ (157 Google reviews), OPD schedule, and direct appointment booking.",
     "thumbnail": "Dr_Anurag_Maheshwari/images/hero-still.jpg",
     "thumbnailAlt": "Preview thumbnail for Dr. Anurag Maheshwari clinic website"
-  },
-  {
-    "slug": "Agrawal_Clinic_Dr_Amit_Agrawal",
-    "title": "Agrawal Clinic - Dr. Amit Agrawal",
-    "category": "General Practice & Diabetology",
-    "description": "General Practitioner & Diabetologist at Antriksh Golf View-1, Sector 78, Noida - 4.5★ (441 Google reviews), open till 11:30 PM, and Eka Care booking.",
-    "thumbnail": "Agrawal_Clinic_Dr_Amit_Agrawal/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Agrawal Clinic - Dr. Amit Agrawal website"
-  },
-  {
-    "slug": "Dr_Sunil_Goel",
-    "title": "Medical Clinic - Dr. Sunil Goel",
-    "category": "Internal Medicine & Diabetes",
-    "description": "Dr. Sunil Goel, MBBS, MD (Medicine) at H-7, Sector 116 Main Rd, Noida - 5.0★ (56 Google reviews), Diabetes & Internal Medicine care, open till 8:30 PM.",
-    "thumbnail": "Dr_Sunil_Goel/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Medical Clinic - Dr. Sunil Goel website"
-  },
-  {
-    "slug": "Dr_Amit_Sachdeva",
-    "title": "Dr. Amit Sachdeva",
-    "category": "General Physician & Diabetology",
-    "description": "General Physician & Diabetologist near Mahagun Moderne, Sector 78, Noida - 4.2★ (103 Google reviews), open till 9:30 PM, and GoMedii appointments.",
-    "thumbnail": "Dr_Amit_Sachdeva/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Dr. Amit Sachdeva clinic website"
-  },
-  {
-    "slug": "Dr_Anil_Minocha",
-    "title": "Dr. Anil Minocha - Cardiologist",
-    "category": "Cardiology & Heart Care",
-    "description": "Cardiologist & Heart Specialist (MBBS, DNB, FNIC, FACC) at Civitech Sampriti, Sector 77, Noida - 4.7★ (177 reviews), Consultation ₹900, ECG ₹450.",
-    "thumbnail": "Dr_Anil_Minocha/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Dr. Anil Minocha Cardiology Clinic website"
   }
 ]
