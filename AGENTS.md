@@ -18,7 +18,7 @@ This repository hosts static single-page web previews for local businesses, clin
 
 ### Copy & Content Integrity
 - **Never invent facts:** Only publish verified degrees, registration numbers, hospital affiliations, fees, timings, and reviews found in the user's input or verified web search results. If a fee or degree is not publicly listed, state clearly to confirm with the clinic rather than fabricating it.
-- **Cut AI prose:** Avoid em-dash-heavy marketing fluff (`"Care that looks for the cause, not just the symptom"`), vague superlatives, and repetitive filler. Write concise, practical, scannable copy.
+- **Cut AI prose & ban em-dashes:** Never use em-dashes (`—` or `&mdash;`) anywhere in HTML, `<title>`, meta descriptions, `previews.json`, or visible copy (use `·`, `,`, `:`, or `-` for separators, and `–` only for numeric/time ranges like `9:00 AM – 1:30 PM`). Avoid em-dash-heavy marketing fluff (`"Care that looks for the cause, not just the symptom"`), vague superlatives, and repetitive filler. Write concise, practical, scannable copy.
 - **Direct communication only (no external site/aggregator links):** Include phone (`tel:`), WhatsApp, email (`mailto:`), and Google Maps directions. Never add outbound links to existing clinic websites or third-party booking/directory portals (e.g., Eka Care, GoMedii, Practo, Lybrate, Justdial, Wix).
 
 ## 2. Taxonomy & Domain Language
