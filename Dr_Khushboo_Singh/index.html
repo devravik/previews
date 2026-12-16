@@ -331,16 +331,24 @@
         }
 
         .hero-actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            max-width: 440px;
             margin-bottom: 34px
         }
 
         .hero-actions .btn {
-            padding: 13px 24px;
+            padding: 13px 20px;
             border-radius: 999px;
-            font-size: .94rem
+            font-size: .94rem;
+            width: 100%
+        }
+
+        .hero-actions .btn-primary {
+            grid-column: 1 / -1;
+            min-block-size: 48px;
+            font-size: .98rem
         }
 
         .hero-meta {
@@ -975,8 +983,8 @@
                 padding: 36px 0 44px
             }
 
-            .hero-actions .btn {
-                flex: 1 1 100%
+            .hero-actions {
+                max-width: 100%
             }
 
             .hero-meta {
