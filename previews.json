@@ -10,12 +10,12 @@
   },
   {
     "slug": "Dr_Rajan_Jaiswal",
-    "title": "Dr. Rajan Jaiswal — Advance Poly Clinic",
+    "title": "Dr. Rajan Jaiswal - Advance Poly Clinic",
     "category": "Poly Clinic & Path Care",
     "tile": "tall",
     "description": "General Physician, Family Physician & Diabetologist in Sector 77, Noida. 4.9★ (257 Google reviews), ECG & Path Care, ₹600 fee.",
     "thumbnail": "Dr_Rajan_Jaiswal/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Dr. Rajan Jaiswal — Advance Poly Clinic & Path Care website"
+    "thumbnailAlt": "Preview thumbnail for Dr. Rajan Jaiswal - Advance Poly Clinic & Path Care website"
   },
   {
     "slug": "Dr_Anil_Minocha",
@@ -37,16 +37,16 @@
   },
   {
     "slug": "Agrawal_Clinic_Dr_Amit_Agrawal",
-    "title": "Agrawal Clinic — Dr. Amit Agrawal",
+    "title": "Agrawal Clinic - Dr. Amit Agrawal",
     "category": "General & Diabetes Care",
     "tile": "standard",
     "description": "General Practitioner & Diabetologist (MBBS, MD) at Antriksh Golf View-1, Sector 78, Noida. 4.5★ (441 Google reviews).",
     "thumbnail": "Agrawal_Clinic_Dr_Amit_Agrawal/images/hero-still.jpg",
-    "thumbnailAlt": "Preview thumbnail for Agrawal Clinic — Dr. Amit Agrawal website"
+    "thumbnailAlt": "Preview thumbnail for Agrawal Clinic - Dr. Amit Agrawal website"
   },
   {
     "slug": "Dr_Sunil_Goel",
-    "title": "Dr. Sunil Goel — Medical Clinic",
+    "title": "Dr. Sunil Goel - Medical Clinic",
     "category": "Internal Medicine",
     "tile": "standard",
     "description": "Senior Consultant Physician (MBBS, MD Medicine) at H-7, Sector 116 Main Rd, Noida. 5.0★ (56 Google reviews).",
@@ -70,5 +70,14 @@
     "description": "Senior Physician (MBBS, DTCD, MD) with 40+ years experience at Panchsheel Pratishtha, Sector 75, Noida & Medanta Noida. 5.0★ (8 Google reviews).",
     "thumbnail": "Dr_Rakesh_Kumar_Mishra/images/hero-still.jpg",
     "thumbnailAlt": "Preview thumbnail for Dr. Rakesh Kumar Mishra clinic website"
+  },
+  {
+    "slug": "Dr_Rajni_Dhingra",
+    "title": "Dr. Rajni Dhingra — Pediatrician",
+    "category": "Pediatrics & Child Care",
+    "tile": "standard",
+    "description": "Senior Child Consultant & Pediatrician (MBBS, DNB Pediatrics) at Minocha Clinic, Civitech Sampriti, Sector 77, Noida. 5.0★ (30 Google reviews).",
+    "thumbnail": "Dr_Rajni_Dhingra/images/hero-still.jpg",
+    "thumbnailAlt": "Preview thumbnail for Dr. Rajni Dhingra pediatric clinic website"
   }
 ]
