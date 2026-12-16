@@ -49,7 +49,9 @@
   img { max-width: 100%; display: block; }
   iconify-icon { display: inline-block; width: 1em; height: 1em; vertical-align: -0.125em; flex-shrink: 0; }
   .ico-title { display: inline-flex; align-items: center; gap: 8px; }
-  .ico-title iconify-icon { color: var(--emerald); font-size: 1.1em; }
+  .ico-title iconify-icon { color: var(--emerald); font-size: 1.08em; }
+  .btn-whatsapp { background: #e8f6f3; color: #095c4e; }
+  .btn-whatsapp:hover { background: #d5eee8; color: #064439; }
   a { color: inherit; text-decoration: none; }
   h1, h2, h3, h4 {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -155,8 +157,6 @@
   .btn-tonal:hover { background: var(--emerald-tint-hover); }
   .btn-dark { background: var(--pine); color: #fff; }
   .btn-dark:hover { background: var(--pine-deep); }
-  .btn-whatsapp { background: #e8f6f3; color: #095c4e; }
-  .btn-whatsapp:hover { background: #d5eee8; color: #064439; }
   .btn svg { width: 16px; height: 16px; flex: 0 0 16px; }
 
   /* Hero */
@@ -403,7 +403,135 @@
       <p class="hero-bio">Comprehensive primary care, diabetes and hypertension management, ECG, and in-house pathology at Advance Poly Clinic &amp; Path Care, Sector 77, Noida.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="tel:+919821784204">Call +91 98217 84204</a>
-        <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B919821784204&text=Hello%20Dr.%20Rajan%20Jaiswal%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="flex:0 0 16px" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg> WhatsApp</a>
+        <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B919821784204&text=Hello%20Dr.%20Rajan%20Jaiswal%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="flex:0 0 16px" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg> WhatsApp Appointment</a>
+        <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener"><iconify-icon icon="lucide:map-pin" width="16" height="16" aria-hidden="true"></iconify-icon> Directions</a>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="hero-photo">
+        <img src="images/hero-still.jpg" alt="Consultation desk at Advance Poly Clinic &amp; Path Care, Sector 77 Noida" width="800" height="500">
+      </div>
+      <div class="quick-stats">
+        <div class="q-stat"><span><iconify-icon icon="lucide:graduation-cap" aria-hidden="true"></iconify-icon>Qualifications</span><strong>MBBS, FAGE, PGDFM</strong></div>
+        <div class="q-stat"><span><iconify-icon icon="lucide:clock-3" aria-hidden="true"></iconify-icon>Experience</span><strong>12+ Years</strong></div>
+        <div class="q-stat"><span><iconify-icon icon="lucide:indian-rupee" aria-hidden="true"></iconify-icon>Consultation Fee</span><strong>₹600</strong></div>
+        <div class="q-stat"><span><iconify-icon icon="lucide:heart-pulse" aria-hidden="true"></iconify-icon>Diagnostics</span><strong>ECG &amp; In-House Lab</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Qualifications, Residency &amp; Credentials</h2>
+      <p>Trained at Kasturba Medical College (Manipal), CMC Vellore, and premier government hospitals in New Delhi.</p>
+    </div>
+    <div class="pedigree-grid">
+      <div class="ped-card">
+        <h3 class="ico-title"><iconify-icon icon="lucide:graduation-cap" aria-hidden="true"></iconify-icon> Education &amp; Diplomas</h3>
+        <ul>
+          <li><strong>MBBS (2014)</strong>Kasturba Medical College (KMC), Manipal</li>
+          <li><strong>FAGE (2015)</strong>Fellowship of the Academy of General Education, KMC Manipal</li>
+          <li><strong>PGDFM</strong>Post Graduate Diploma in Family Medicine, CMC Vellore</li>
+        </ul>
+      </div>
+      <div class="ped-card">
+        <h3 class="ico-title"><iconify-icon icon="lucide:award" aria-hidden="true"></iconify-icon> Specialty Certifications</h3>
+        <ul>
+          <li><strong>CCEBDM (2018)</strong>Evidence-Based Diabetes Management, PHFI</li>
+          <li><strong>CCCS / 1-Year Certifications</strong>Hypertension, Cardiac Diseases &amp; Stroke (PHFI / World Heart Federation)</li>
+          <li><strong>Recognition</strong>Best Paper Presentation on HIV (2010)</li>
+        </ul>
+      </div>
+      <div class="ped-card">
+        <h3 class="ico-title"><iconify-icon icon="lucide:building-2" aria-hidden="true"></iconify-icon> Prior Hospital Residency</h3>
+        <ul>
+          <li><strong>AIIMS, New Delhi</strong>Junior / Resident Doctor</li>
+          <li><strong>Dr. RML Hospital, New Delhi</strong>Resident Doctor</li>
+          <li><strong>GTB Hospital, New Delhi</strong>Resident Doctor</li>
+        </ul>
+      </div>
+    </div>
+    <div class="bio-strip">
+      <p>Dr. Rajan Jaiswal has been practicing in Noida since 2015 and is a lifetime member of the <strong>Association of Family Physicians of India (AFPI)</strong>. Beyond daily OPD consultations, he regularly organizes <strong>free community health camps</strong> across Sectors 75–79, Noida.</p>
+      <div class="reg-badges">
+        <div class="reg-item"><span>Delhi Medical Council</span><strong>Reg. No. 71205</strong></div>
+        <div class="reg-item"><span>Karnataka Medical Council</span><strong>Registered Practitioner</strong></div>
+        <div class="reg-item"><span>Languages Spoken</span><strong>English, Hindi</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" id="services">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Services &amp; Treatments</h2>
+      <p>Filter by clinical area to browse all outpatient treatments and in-house diagnostics.</p>
+    </div>
+    <div class="filter-bar" role="tablist" aria-label="Filter clinical services">
+      <button class="filter-btn active" type="button" data-filter="all">All</button>
+      <button class="filter-btn" type="button" data-filter="chronic">Chronic &amp; Lifestyle</button>
+      <button class="filter-btn" type="button" data-filter="respiratory">Respiratory &amp; Chest</button>
+      <button class="filter-btn" type="button" data-filter="infectious">Infectious &amp; General</button>
+      <button class="filter-btn" type="button" data-filter="gastro">Gastrointestinal</button>
+      <button class="filter-btn" type="button" data-filter="diagnostics">Diagnostics &amp; Lab</button>
+    </div>
+    <div class="service-pills" id="service-list">
+      <div class="svc-item" data-cat="chronic"><span class="svc-cat">Chronic &amp; Lifestyle</span><span class="svc-name">Diabetes Treatment &amp; Management</span></div>
+      <div class="svc-item" data-cat="chronic"><span class="svc-cat">Chronic &amp; Lifestyle</span><span class="svc-name">Hypertension (High BP) Treatment</span></div>
+      <div class="svc-item" data-cat="chronic"><span class="svc-cat">Chronic &amp; Lifestyle</span><span class="svc-name">Thyroid Disorder Treatment</span></div>
+      <div class="svc-item" data-cat="chronic"><span class="svc-cat">Chronic &amp; Lifestyle</span><span class="svc-name">Anemia Treatment</span></div>
+      <div class="svc-item" data-cat="respiratory"><span class="svc-cat">Respiratory &amp; Chest</span><span class="svc-name">COPD Treatment</span></div>
+      <div class="svc-item" data-cat="respiratory"><span class="svc-cat">Respiratory &amp; Chest</span><span class="svc-name">Asthma &amp; Breathlessness Treatment</span></div>
+      <div class="svc-item" data-cat="respiratory"><span class="svc-cat">Respiratory &amp; Chest</span><span class="svc-name">Cough &amp; Respiratory Tract Infection</span></div>
+      <div class="svc-item" data-cat="respiratory"><span class="svc-cat">Respiratory &amp; Chest</span><span class="svc-name">Tuberculosis (TB) Treatment</span></div>
+      <div class="svc-item" data-cat="infectious"><span class="svc-cat">Infectious &amp; General</span><span class="svc-name">Fever Treatment (Viral, Dengue, Typhoid)</span></div>
+      <div class="svc-item" data-cat="infectious"><span class="svc-cat">Infectious &amp; General</span><span class="svc-name">Infectious Disease Treatment</span></div>
+      <div class="svc-item" data-cat="infectious"><span class="svc-cat">Infectious &amp; General</span><span class="svc-name">Allergy Treatment</span></div>
+      <div class="svc-item" data-cat="infectious"><span class="svc-cat">Infectious &amp; General</span><span class="svc-name">Skin Rash Treatment</span></div>
+      <div class="svc-item" data-cat="gastro"><span class="svc-cat">Gastrointestinal</span><span class="svc-name">Abdominal Pain Treatment</span></div>
+      <div class="svc-item" data-cat="gastro"><span class="svc-cat">Gastrointestinal</span><span class="svc-name">Gastroenteritis Treatment</span></div>
+      <div class="svc-item" data-cat="gastro"><span class="svc-cat">Gastrointestinal</span><span class="svc-name">Acute Diarrhea Treatment</span></div>
+      <div class="svc-item" data-cat="gastro"><span class="svc-cat">Gastrointestinal</span><span class="svc-name">Peptic / Gastric Ulcer &amp; IBS Treatment</span></div>
+      <div class="svc-item" data-cat="diagnostics"><span class="svc-cat">Diagnostics &amp; Lab</span><span class="svc-name">Health Checkup (General)</span></div>
+      <div class="svc-item" data-cat="diagnostics"><span class="svc-cat">Diagnostics &amp; Lab</span><span class="svc-name">Family Physician Consultations</span></div>
+      <div class="svc-item" data-cat="diagnostics"><span class="svc-cat">Diagnostics &amp; Lab</span><span class="svc-name">Electrocardiography (ECG)</span></div>
+      <div class="svc-item" data-cat="diagnostics"><span class="svc-cat">Diagnostics &amp; Lab</span><span class="svc-name">In-House LAB Facilities (Path Care)</span></div>
+      <div class="svc-item" data-cat="diagnostics"><span class="svc-cat">Diagnostics &amp; Lab</span><span class="svc-name">Preventive &amp; Chronic Monitoring</span></div>
+    </div>
+    <div class="diag-banner">
+      <div>
+        <h3 class="ico-title"><iconify-icon icon="lucide:activity" style="color:#93c5fd" aria-hidden="true"></iconify-icon> In-House ECG &amp; Path Care Lab</h3>
+        <p>Same-visit Electrocardiography (ECG) and blood/pathology sample collection available at Advance Poly Clinic &amp; Path Care, Sector 77, Noida.</p>
+      </div>
+      <a class="btn btn-primary" href="tel:+919821784204">Call for Lab / ECG</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="visit">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Clinic Locations, Timings &amp; Facilities</h2>
+      <p>Serving Sector 77, Noida and Techzone-4, Greater Noida West seven days a week.</p>
+    </div>
+    <div class="branch-grid">
+      <div class="branch-card primary">
+        <span class="branch-tag">Primary Clinic · 4.9 ★ (257 Reviews)</span>
+        <h3>Advance Poly Clinic &amp; Path Care — Sector 77, Noida</h3>
+        <p class="branch-addr">Shop No. 108 (First Floor) / Shop No. 7 &amp; 10 (Ground Floor), Elite Mart, Elite Homes, Sector 77, Noida, UP 201316 (Opp. Grand Ajnara Heritage)</p>
+        <div class="branch-meta">
+          <div><span>Hours (Mon–Sun)</span><strong>8:00 AM – 9:00 PM</strong></div>
+          <div><span>Split OPD (Directories)</span><strong>9 AM – 1 PM &amp; 6 PM – 9 PM</strong></div>
+          <div><span>Consultation Fee</span><strong>₹600</strong></div>
+          <div><span>Phone / WhatsApp</span><strong>+91 98217 84204 / 84201 · 0120-4921333</strong></div>
+          <div><span>Email</span><strong>advancepolyclinic77@gmail.com</strong></div>
+        </div>
+        <div class="branch-actions">
+          <a class="btn btn-primary" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener"><iconify-icon icon="lucide:map-pin" width="16" height="16" aria-hidden="true"></iconify-icon> Open Maps</a>
+          <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B919821784204&text=Hello%20Dr.%20Rajan%20Jaiswal%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="flex:0 0 16px" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg> WhatsApp</a>
         </div>
       </div>
 
