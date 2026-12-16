@@ -61,5 +61,14 @@
     "description": "General Physician & Diabetologist (MD Physician) near Mahagun Moderne, Sector 78, Noida. 4.2★ (103 Google reviews).",
     "thumbnail": "Dr_Amit_Sachdeva/images/hero-still.jpg",
     "thumbnailAlt": "Preview thumbnail for Dr. Amit Sachdeva clinic website"
+  },
+  {
+    "slug": "Dr_Rakesh_Kumar_Mishra",
+    "title": "Dr. Rakesh Kumar Mishra (Sr. Physician)",
+    "category": "Internal Medicine & Chest Care",
+    "tile": "standard",
+    "description": "Senior Physician (MBBS, DTCD, MD) with 40+ years experience at Panchsheel Pratishtha, Sector 75, Noida & Medanta Noida. 5.0★ (8 Google reviews).",
+    "thumbnail": "Dr_Rakesh_Kumar_Mishra/images/hero-still.jpg",
+    "thumbnailAlt": "Preview thumbnail for Dr. Rakesh Kumar Mishra clinic website"
   }
 ]
