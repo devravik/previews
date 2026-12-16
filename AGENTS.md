@@ -35,7 +35,7 @@ This repository hosts static single-page web previews for local businesses, clin
 - **Icons & Brand Logos:**
   - Use the lightweight **Iconify** CDN (`https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js` with `defer`) for UI icons (`lucide:*`), keeping sizes proportional (`14px` in small stat labels, `16px` in buttons, `1.08em` in headings).
   - Use crisp inline SVGs for **Google "G"** (next to Google ratings, review headings, and reviewer citations) and **WhatsApp** (inside WhatsApp booking buttons).
-- **Button Layout:** Keep primary hero action rows balanced on one line on desktop (`white-space: nowrap`, compact padding `11px 18px`) so a lone button never wraps awkwardly onto a second row.
+- **Button Layout & Mobile-First Header:** Keep primary hero actions balanced (either single-row or 1 full-width primary CTA on Row 1 + 2 equal-width secondary CTAs on Row 2 with `white-space: nowrap` and concise labels like `WhatsApp` / `Directions` so button text never wraps on `360px` mobile). Keep `<header>` a single clean row on mobile (`min-block-size: 60px`, hide/truncate long subtitle text on `< 720px`, and keep the header CTA `white-space: nowrap`).
 
 ## 4. Technical & SEO Standards
 - **Non-indexable previews:** Every preview page and the root index must include `<meta name="robots" content="noindex, nofollow, noarchive">`.
