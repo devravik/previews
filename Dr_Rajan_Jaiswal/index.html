@@ -47,6 +47,11 @@
     overflow-x: hidden;
   }
   img { max-width: 100%; display: block; }
+  iconify-icon { display: inline-flex; align-items: center; justify-content: center; vertical-align: middle; flex-shrink: 0; }
+  .ico-title { display: inline-flex; align-items: center; gap: 9px; }
+  .ico-title iconify-icon { color: var(--emerald); }
+  .q-stat-head { display: flex; align-items: center; gap: 6px; font-size: 0.74rem; color: var(--ink-soft); margin-bottom: 2px; }
+  .q-stat-head iconify-icon { color: var(--emerald); }
   a { color: inherit; text-decoration: none; }
   h1, h2, h3, h4 {
     font-family: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -354,6 +359,7 @@
     .btn, .hero-panel, .ped-card, .svc-item, .branch-card, .review-item, details { border: 1px solid ButtonText; }
   }
 </style>
+<script src="https://cdn.jsdelivr.net/npm/iconify-icon@2.1.0/dist/iconify-icon.min.js" defer></script>
 </head>
 <body>
 <div class="utility-bar">
@@ -399,7 +405,7 @@
       <div class="hero-actions">
         <a class="btn btn-primary" href="tel:+919821784204">Call +91 98217 84204</a>
         <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B919821784204&text=Hello%20Dr.%20Rajan%20Jaiswal%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="flex:0 0 16px" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg> WhatsApp Appointment</a>
-        <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener">Directions</a>
+        <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener"><iconify-icon icon="lucide:map-pin" width="16" height="16" aria-hidden="true"></iconify-icon> Directions</a>
       </div>
     </div>
     <div class="hero-panel">
@@ -407,10 +413,10 @@
         <img src="images/hero-still.jpg" alt="Consultation desk at Advance Poly Clinic &amp; Path Care, Sector 77 Noida" width="800" height="500">
       </div>
       <div class="quick-stats">
-        <div class="q-stat"><span>Qualifications</span><strong>MBBS, FAGE, PGDFM</strong></div>
-        <div class="q-stat"><span>Experience</span><strong>12+ Years</strong></div>
-        <div class="q-stat"><span>Consultation Fee</span><strong>₹600</strong></div>
-        <div class="q-stat"><span>Diagnostics</span><strong>ECG &amp; In-House Lab</strong></div>
+        <div class="q-stat"><span class="q-stat-head"><iconify-icon icon="lucide:graduation-cap" width="14" height="14" aria-hidden="true"></iconify-icon>Qualifications</span><strong>MBBS, FAGE, PGDFM</strong></div>
+        <div class="q-stat"><span class="q-stat-head"><iconify-icon icon="lucide:clock-3" width="14" height="14" aria-hidden="true"></iconify-icon>Experience</span><strong>12+ Years</strong></div>
+        <div class="q-stat"><span class="q-stat-head"><iconify-icon icon="lucide:indian-rupee" width="14" height="14" aria-hidden="true"></iconify-icon>Consultation Fee</span><strong>₹600</strong></div>
+        <div class="q-stat"><span class="q-stat-head"><iconify-icon icon="lucide:heart-pulse" width="14" height="14" aria-hidden="true"></iconify-icon>Diagnostics</span><strong>ECG &amp; In-House Lab</strong></div>
       </div>
     </div>
   </div>
@@ -424,7 +430,7 @@
     </div>
     <div class="pedigree-grid">
       <div class="ped-card">
-        <h3>Education &amp; Diplomas</h3>
+        <h3 class="ico-title"><iconify-icon icon="lucide:graduation-cap" width="18" height="18" aria-hidden="true"></iconify-icon> Education &amp; Diplomas</h3>
         <ul>
           <li><strong>MBBS (2014)</strong>Kasturba Medical College (KMC), Manipal</li>
           <li><strong>FAGE (2015)</strong>Fellowship of the Academy of General Education, KMC Manipal</li>
@@ -432,7 +438,7 @@
         </ul>
       </div>
       <div class="ped-card">
-        <h3>Specialty Certifications</h3>
+        <h3 class="ico-title"><iconify-icon icon="lucide:award" width="18" height="18" aria-hidden="true"></iconify-icon> Specialty Certifications</h3>
         <ul>
           <li><strong>CCEBDM (2018)</strong>Evidence-Based Diabetes Management, PHFI</li>
           <li><strong>CCCS / 1-Year Certifications</strong>Hypertension, Cardiac Diseases &amp; Stroke (PHFI / World Heart Federation)</li>
@@ -440,7 +446,7 @@
         </ul>
       </div>
       <div class="ped-card">
-        <h3>Prior Hospital Residency</h3>
+        <h3 class="ico-title"><iconify-icon icon="lucide:building-2" width="18" height="18" aria-hidden="true"></iconify-icon> Prior Hospital Residency</h3>
         <ul>
           <li><strong>AIIMS, New Delhi</strong>Junior / Resident Doctor</li>
           <li><strong>Dr. RML Hospital, New Delhi</strong>Resident Doctor</li>
@@ -498,7 +504,7 @@
     </div>
     <div class="diag-banner">
       <div>
-        <h3>In-House ECG &amp; Path Care Lab</h3>
+        <h3 class="ico-title"><iconify-icon icon="lucide:activity" width="20" height="20" style="color:#93c5fd" aria-hidden="true"></iconify-icon> In-House ECG &amp; Path Care Lab</h3>
         <p>Same-visit Electrocardiography (ECG) and blood/pathology sample collection available at Advance Poly Clinic &amp; Path Care, Sector 77, Noida.</p>
       </div>
       <a class="btn btn-primary" href="tel:+919821784204">Call for Lab / ECG</a>
@@ -525,7 +531,7 @@
           <div><span>Email</span><strong>advancepolyclinic77@gmail.com</strong></div>
         </div>
         <div class="branch-actions">
-          <a class="btn btn-primary" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener">Open Maps</a>
+          <a class="btn btn-primary" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener"><iconify-icon icon="lucide:map-pin" width="16" height="16" aria-hidden="true"></iconify-icon> Open Maps</a>
           <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B919821784204&text=Hello%20Dr.%20Rajan%20Jaiswal%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="flex:0 0 16px" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg> WhatsApp</a>
         </div>
       </div>
@@ -540,7 +546,7 @@
         </div>
         <div class="branch-actions">
           <a class="btn btn-dark" href="tel:+919821784205">Call +91 98217 84205</a>
-          <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+Rise+Shoplex+Atul+Marg+Techzone-4+Greater+Noida+201318" target="_blank" rel="noopener">Open Maps</a>
+          <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+Rise+Shoplex+Atul+Marg+Techzone-4+Greater+Noida+201318" target="_blank" rel="noopener"><iconify-icon icon="lucide:map-pin" width="16" height="16" aria-hidden="true"></iconify-icon> Open Maps</a>
         </div>
       </div>
     </div>
@@ -551,7 +557,7 @@
       </div>
       <div class="amen-panel" id="amenities">
         <div>
-          <h3>Clinic Amenities</h3>
+          <h3 class="ico-title"><iconify-icon icon="lucide:accessibility" width="18" height="18" aria-hidden="true"></iconify-icon> Clinic Amenities</h3>
           <ul>
             <li>Wheelchair-accessible seating</li>
             <li>Restroom available</li>
@@ -560,7 +566,7 @@
           </ul>
         </div>
         <div>
-          <h3>Accepted Payments</h3>
+          <h3 class="ico-title"><iconify-icon icon="lucide:wallet" width="18" height="18" aria-hidden="true"></iconify-icon> Accepted Payments</h3>
           <ul>
             <li>UPI / Google Pay</li>
             <li>NFC mobile payments</li>
@@ -672,7 +678,7 @@
 <div class="mobile-bar">
   <a class="btn btn-primary" href="tel:+919821784204">Call Now</a>
   <a class="btn btn-whatsapp" href="https://api.whatsapp.com/send/?phone=%2B919821784204&text=Hello%20Dr.%20Rajan%20Jaiswal%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" style="flex:0 0 16px" aria-hidden="true"><path d="M12.04 2a9.94 9.94 0 0 0-8.46 15.16L2 22l4.98-1.54A9.96 9.96 0 1 0 12.04 2Zm5.8 14.12c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.14.11-1.84-.11-.42-.13-.97-.32-1.67-.62-2.93-1.27-4.84-4.23-4.99-4.43-.14-.2-1.19-1.58-1.19-3.02s.75-2.15 1.02-2.44c.27-.3.59-.37.78-.37h.56c.18 0 .42-.07.66.5.24.59.83 2.02.9 2.17.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.17-.31.39-.44.52-.15.15-.3.31-.13.61.18.3.78 1.29 1.68 2.09 1.15 1.03 2.13 1.35 2.43 1.5.3.15.47.12.64-.08.18-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.72.81 2.02.96.3.15.49.22.56.34.08.13.08.73-.17 1.41Z"/></svg> WhatsApp</a>
-  <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener">Directions</a>
+  <a class="btn btn-tonal" href="https://maps.google.com/?q=Advance+Poly+Clinic+and+Path+Care+Shop+No+108+Elite+Mart+Elite+Homes+Sector+77+Noida+Uttar+Pradesh+201316" target="_blank" rel="noopener"><iconify-icon icon="lucide:map-pin" width="16" height="16" aria-hidden="true"></iconify-icon> Directions</a>
 </div>
 
 <script>
