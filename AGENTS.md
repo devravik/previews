@@ -39,6 +39,7 @@ This repository hosts static single-page web previews for local businesses, clin
 
 ## 4. Technical & SEO Standards
 - **Non-indexable previews:** Every preview page and the root index must include `<meta name="robots" content="noindex, nofollow, noarchive">`.
+- **WhatsApp / Open Graph Previews:** Every preview must include `og:type`, `og:title` (`<Name> | Website Preview`), `og:description`, absolute `og:url` (`https://devravik.github.io/previews/<Slug>/`), absolute `og:image` (`https://devravik.github.io/previews/<Slug>/og-image.jpg`), `og:image:width` (`1200`), `og:image:height` (`630`), and `twitter:card` (`summary_large_image`), backed by a real `1200 × 630` `og-image.jpg` containing `"Website Concept by Ravi Gupta"`.
 - **Structured Data:** Include valid JSON-LD (`Physician`, `MedicalClinic`, `LocalBusiness`, etc.) inside `<script type="application/ld+json">`.
 - **Accessibility:** Maintain WCAG AA contrast (`>= 4.5:1` normal text, `>= 3:1` UI), visible `:focus-visible` outlines, `@media (prefers-reduced-motion: reduce)`, and `@media (forced-colors: active)`.
 - **Engineering Intelligence Loop:** Before finishing any preview, run `detect → attribute → prioritize → repair → verify`:

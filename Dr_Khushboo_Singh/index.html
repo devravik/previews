@@ -6,21 +6,21 @@
         data-tmly-media-guard="1">(function () { "use strict"; var T = window.__tmly || (window.__tmly = (function () { var o = {}, n = String(window.name || ""); if (n.slice(0, 5) === "tmly:") { n.slice(5).split("&").forEach(function (kv) { var i = kv.indexOf("="); if (i > 0) { o[kv.slice(0, i)] = kv.slice(i + 1) } }) } return o })()); if (T.presentation !== "preview") { return } var K = "tmly:media-muted:" + String(location.pathname).replace(/[^/]*$/, ""); var muted = false; try { muted = localStorage.getItem(K) === "1" } catch (e) { } var gestured = false;["pointerdown", "mousedown", "keydown", "touchstart"].forEach(function (t) { document.addEventListener(t, function () { gestured = true }, { capture: true, passive: true }) }); function remember(m) { muted = m; try { m ? localStorage.setItem(K, "1") : localStorage.removeItem(K) } catch (e) { } } function announcePaused(el) { try { el.dispatchEvent(new Event("pause")) } catch (e) { } } function harden(el) { el.autoplay = false; el.removeAttribute("autoplay"); if (el.getAttribute("preload") === "auto") { el.setAttribute("preload", "none") } if (muted) { el.muted = true } if (!gestured && !el.paused) { try { el.pause() } catch (e) { } } } var play = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { if (!gestured) { announcePaused(this); return Promise.reject(new DOMException("Artifact audio needs a user gesture", "NotAllowedError")) } if (muted) { remember(false); this.muted = false } return play.apply(this, arguments) }; var acProtos = []; function guardAC(n) { var N = window[n]; if (!N || !N.prototype) { return } if (acProtos.indexOf(N.prototype) < 0) { acProtos.push(N.prototype); var res = N.prototype.resume; if (typeof res === "function") { N.prototype.resume = function () { if (!gestured) { return Promise.reject(new DOMException("Artifact audio needs a user gesture", "NotAllowedError")) } if (muted) { remember(false) } return res.apply(this, arguments) } } } var W = function (o) { var c = arguments.length ? new N(o) : new N(); if (!gestured) { try { c.suspend() } catch (e) { } } return c }; W.prototype = N.prototype; try { window[n] = W } catch (e) { } } guardAC("AudioContext"); guardAC("webkitAudioContext"); document.addEventListener("play", function (e) { var el = e.target; if (el instanceof HTMLMediaElement && !gestured) { try { el.pause() } catch (err) { } } }, true); document.addEventListener("pause", function (e) { if (e.target instanceof HTMLMediaElement && gestured) { remember(true) } }, true); document.addEventListener("volumechange", function (e) { var el = e.target; if (el instanceof HTMLMediaElement && gestured) { remember(el.muted || el.volume === 0) } }, true); function sweep(n) { if (n && n.querySelectorAll) { var l = n.querySelectorAll("audio,video"); for (var i = 0; i < l.length; i++) { harden(l[i]) } } } new MutationObserver(function (rs) { for (var i = 0; i < rs.length; i++) { var a = rs[i].addedNodes; for (var j = 0; j < a.length; j++) { var n = a[j]; if (n instanceof HTMLMediaElement) { harden(n) } else { sweep(n) } } } }).observe(document.documentElement, { childList: true, subtree: true }); document.addEventListener("DOMContentLoaded", function () { sweep(document) }); sweep(document) })();</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dr. Khushboo Singh, MBBS, DNB - General Physician &amp; Diabetologist | Sector 116, Noida</title>
+    <title>Dr. Khushboo Singh | Website Preview</title>
     <meta name="description"
         content="Dr. Khushboo Singh, MBBS, DNB (Family Medicine) - General Physician, Family Medicine Specialist &amp; Diabetologist in Sector 116, Noida. 4.9★ across 344+ Google reviews. Diabetes, fever, dengue, TB, IBS and family healthcare. Call +91 81306 92630.">
     <meta name="keywords"
         content="General Physician in Sector 116 Noida, Diabetologist in Sector 116 Noida, Best Doctor near Sector 117 Noida, Diabetes Doctor in Noida, Fever &amp; Dengue Treatment Sector 116 Noida">
     <meta name="robots" content="noindex, nofollow, noarchive">
-    <link rel="canonical"
-        href="https://teamily.ai/sites/dc132799-7868-44cc-a8f5-e38c49c88506/webpages/dr-khushboo-singh-clinic/index.html?tk=c2l0ZTpkYzEzMjc5OS03ODY4LTQ0Y2MtYThmNS1lMzhjNDljODg1MDYvd2VicGFnZXMvZHIta2h1c2hib28tc2luZ2gtY2xpbmljOjE3OTc0MjI2NjE.NDBlMTU4NDk3M2Y3Mzc4NWI5NWMzY2FmODQwM2Y1ZTQ">
     <meta property="og:type" content="website">
-    <meta property="og:title"
-        content="Dr. Khushboo Singh, MBBS, DNB - General Physician &amp; Diabetologist, Sector 116 Noida">
-    <meta property="og:description"
-        content="Evidence-based family medicine and diabetes care in Sector 116, Noida. 4.9★ across 344+ Google reviews.">
-    <meta property="og:image" content="images/hero-still.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+<meta property="og:title" content="Dr. Khushboo Singh | Website Preview">
+<meta property="og:description" content="A website concept prepared for Dr. Khushboo Singh (General Physician · Family Medicine Specialist · Diabetologist). View services, timings, location, and contact details.">
+<meta property="og:url" content="https://devravik.github.io/previews/Dr_Khushboo_Singh/">
+<meta property="og:image" content="https://devravik.github.io/previews/Dr_Khushboo_Singh/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
